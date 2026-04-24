@@ -1,0 +1,798 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.94012851323727,
+          25.60581005000006
+        ]
+      },
+      "properties": {
+        "name": "Airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.96797588749281,
+          25.822858810500065
+        ]
+      },
+      "properties": {
+        "name": "Al Darbijaniyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.93599611120174,
+          25.75092697100004
+        ]
+      },
+      "properties": {
+        "name": "Al Dhait North"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.90891356078531,
+          25.710275700000068
+        ]
+      },
+      "properties": {
+        "name": "Al Dhait South"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.958878698966714,
+          25.736470222500145
+        ]
+      },
+      "properties": {
+        "name": "Al Duhaisah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99075993575886,
+          25.687867165000142
+        ]
+      },
+      "properties": {
+        "name": "Al Farlain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00221144332118,
+          25.8169288630001
+        ]
+      },
+      "properties": {
+        "name": "Al Ghubb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.820200813669686,
+          25.667280255500003
+        ]
+      },
+      "properties": {
+        "name": "Al Hamra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.7788162560067,
+          25.685633500000165
+        ]
+      },
+      "properties": {
+        "name": "Al Hamra Village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9831888562551,
+          25.801334381500112
+        ]
+      },
+      "properties": {
+        "name": "Al Hubaidah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.80178575012316,
+          25.708765059000058
+        ]
+      },
+      "properties": {
+        "name": "Al Jazirah Al Hamra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.97549364519591,
+          25.76884248550016
+        ]
+      },
+      "properties": {
+        "name": "Al Juwais"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9745708142325,
+          25.72873783150004
+        ]
+      },
+      "properties": {
+        "name": "Al Kharran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.969997701038395,
+          25.809665681000098
+        ]
+      },
+      "properties": {
+        "name": "Al Mamourah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00103682776258,
+          25.84881115000016
+        ]
+      },
+      "properties": {
+        "name": "Al Mataf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.97480335556793,
+          25.7888879140001
+        ]
+      },
+      "properties": {
+        "name": "Al Nakheel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.98720577602165,
+          25.829999924000106
+        ]
+      },
+      "properties": {
+        "name": "Al Nudood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.12290360931435,
+          26.04116821300005
+        ]
+      },
+      "properties": {
+        "name": "Al Qir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.95930793690282,
+          25.767566834000064
+        ]
+      },
+      "properties": {
+        "name": "Al Qurm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.97655583870852,
+          25.75784587850015
+        ]
+      },
+      "properties": {
+        "name": "Al Qusaidat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.037636684516414,
+          25.878298760000092
+        ]
+      },
+      "properties": {
+        "name": "Al Rams"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.8679617049101,
+          25.7150850000001
+        ]
+      },
+      "properties": {
+        "name": "Al Riffa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.98757710815421,
+          25.81769943250012
+        ]
+      },
+      "properties": {
+        "name": "Al Sall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.97703811489054,
+          25.796973229000116
+        ]
+      },
+      "properties": {
+        "name": "Al Seer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.01382074269617,
+          25.84976482400012
+        ]
+      },
+      "properties": {
+        "name": "Al Sharisha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00654764625784,
+          25.7944250110001
+        ]
+      },
+      "properties": {
+        "name": "Al Soor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.96390151260795,
+          25.75606155400007
+        ]
+      },
+      "properties": {
+        "name": "Al Turfa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.97545116590696,
+          25.77830335600015
+        ]
+      },
+      "properties": {
+        "name": "Al Uraibi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.01555723950878,
+          25.783043862000056
+        ]
+      },
+      "properties": {
+        "name": "Al Zahra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.740099509545914,
+          25.676292420000095
+        ]
+      },
+      "properties": {
+        "name": "Bab Al Bahr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.93208822178776,
+          25.776204013500063
+        ]
+      },
+      "properties": {
+        "name": "Dafran Al Khor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.04239246322959,
+          25.855027942500072
+        ]
+      },
+      "properties": {
+        "name": "Dhayah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.08905484760081,
+          25.978512763500106
+        ]
+      },
+      "properties": {
+        "name": "Ghalliah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.873980428852065,
+          25.604522705500074
+        ]
+      },
+      "properties": {
+        "name": "Hamraniyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.04318579217879,
+          25.450444000000118
+        ]
+      },
+      "properties": {
+        "name": "Idhn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1011806051707,
+          25.80882740050015
+        ]
+      },
+      "properties": {
+        "name": "Jebel Al Jais"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99368994397489,
+          25.638303756500108
+        ]
+      },
+      "properties": {
+        "name": "Khatt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.055589288227374,
+          25.934644699000103
+        ]
+      },
+      "properties": {
+        "name": "Khor Khwair"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.94671368549978,
+          25.75591373450004
+        ]
+      },
+      "properties": {
+        "name": "Khuzam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.03662414348115,
+          25.78667640750001
+        ]
+      },
+      "properties": {
+        "name": "Liwa Badr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.83187469769777,
+          25.720946500000053
+        ]
+      },
+      "properties": {
+        "name": "Mina Al Arab"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.96244568600865,
+          25.571013000000136
+        ]
+      },
+      "properties": {
+        "name": "Mudfuk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.949632948719845,
+          25.802665711500055
+        ]
+      },
+      "properties": {
+        "name": "RAK City"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.95597015895892,
+          25.808785439500042
+        ]
+      },
+      "properties": {
+        "name": "Ras Al Selaab"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00181359065653,
+          25.863216400000056
+        ]
+      },
+      "properties": {
+        "name": "Saraya Islands"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.01469725500076,
+          25.770852089500096
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Burairat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00938909878849,
+          25.8087387085001
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Ghubb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0186193349428,
+          25.72850608800016
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Harf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99272820331714,
+          25.78941553150011
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Hubaidah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99278198412357,
+          25.757111550000076
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Qusaidat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.00221980577315,
+          25.77818870600018
+        ]
+      },
+      "properties": {
+        "name": "Seih Al Uraibi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.98962015127552,
+          25.77681711050016
+        ]
+      },
+      "properties": {
+        "name": "Seih Shihyar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.089240456438134,
+          26.033263207500113
+        ]
+      },
+      "properties": {
+        "name": "Sha'am"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.03306107431912,
+          25.80032730100004
+        ]
+      },
+      "properties": {
+        "name": "Shamal Haqueel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.03904839137357,
+          25.83377170600005
+        ]
+      },
+      "properties": {
+        "name": "Shamal Julphar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.94259844220667,
+          25.78882789700009
+        ]
+      },
+      "properties": {
+        "name": "Sidroh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.08084012614809,
+          25.097729684000086
+        ]
+      },
+      "properties": {
+        "name": "South"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.94357279262478,
+          25.700242042500122
+        ]
+      },
+      "properties": {
+        "name": "Suburbia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.959892646194284,
+          25.789828300500034
+        ]
+      },
+      "properties": {
+        "name": "Suhaim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99952224402025,
+          25.829764366500086
+        ]
+      },
+      "properties": {
+        "name": "Wadi Ammar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.92305025047038,
+          25.465245000000152
+        ]
+      },
+      "properties": {
+        "name": "NA"
+      }
+    }
+  ]
+}

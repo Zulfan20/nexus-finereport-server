@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5612175271313,
+          26.13032990000005
+        ]
+      },
+      "properties": {
+        "name": "Abqaiq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.43325296359013,
+          22.966175100500124
+        ]
+      },
+      "properties": {
+        "name": "Al Ahsa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.32320257800429,
+          26.996048450000103
+        ]
+      },
+      "properties": {
+        "name": "Al Jubayl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.12356475517919,
+          28.094112000000052
+        ]
+      },
+      "properties": {
+        "name": "Al Khafji"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.17072001712424,
+          26.20650450000005
+        ]
+      },
+      "properties": {
+        "name": "Al Khubar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.41083502828003,
+          26.979544899500127
+        ]
+      },
+      "properties": {
+        "name": "Al Nuayriyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.91949718438586,
+          26.60830255050007
+        ]
+      },
+      "properties": {
+        "name": "Al Qatif"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.51879279586855,
+          22.26010384950007
+        ]
+      },
+      "properties": {
+        "name": "Al Udayd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.246970515812414,
+          28.070949900000187
+        ]
+      },
+      "properties": {
+        "name": "Hafar Al Batin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.86333248132727,
+          27.07671990050011
+        ]
+      },
+      "properties": {
+        "name": "Qaryah Al Ulya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.03417356037119,
+          26.743434000000093
+        ]
+      },
+      "properties": {
+        "name": "Ras Tannurah"
+      }
+    }
+  ]
+}

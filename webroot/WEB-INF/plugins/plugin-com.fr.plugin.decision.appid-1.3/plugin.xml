@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><plugin>
+    <id>com.fr.plugin.decision.appid</id>
+    <name><![CDATA[appid设置]]></name>
+    <active>yes</active>
+    <hidden>yes</hidden>
+    <version>1.3</version>
+    <env-version>10.0</env-version>
+    <jartime>2020-08-08</jartime>
+    <vendor>FRInternational</vendor>
+    <description><![CDATA[设置cloudOperationMaintenanceId]]></description>
+    <change-notes><![CDATA[
+      [2025-12-24]插件国际化更新<br/>
+      [2025-12-18]插件国际化更新<br/>
+      [2025-11-25]初始化插件<br/>
+    ]]></change-notes>
+    
+    <lifecycle-monitor class="com.fr.plugin.decision.cloud.app.MyPluginLifecycle"/>
+    <function-recorder class="com.fr.plugin.decision.cloud.app.MyPluginLifecycle"/>
+    <extra-core>
+        <LocaleFinder class="com.fr.plugin.decision.cloud.app.locale.LocaleFinder"/>
+    </extra-core>
+  <plugin-xml-i18n resource="fr-plugin-app-id-" location="com.fr.plugin.decision.cloud.app"> 
+    <name key="Plugin-Xml-I18n-APPID_Name"/> 
+    <description key="Plugin-Xml-I18n-APPID_Description"/> 
+    <change-notes key="Plugin-Xml-I18n-APPID_Change_Notes"/> 
+    </plugin-xml-i18n>
+</plugin>

@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkBook xmlVersion="20211223" releaseVersion="11.0.0">
+<TableDataMap>
+<TableData name="2020 Annual Oil Reserves of Different Countries" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Country,,.,,Reserve Volume]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String">
+<![CDATA['o]Aa3!\k5dleSbS:WOln9.\%S'FPH=pW+Nd&hjha^Y[TP"#G/Co'Q!YYe0+=jdpSJ(Z'8$,s
+"/-k/9N9$m#dhTK0qT]An!c)Gj94u#%YB_CThl&A=UWFDBB'I%MsOa);57H\#`<PZo2f"_(G6
+h~
+]]></RowData>
+</TableData>
+</TableDataMap>
+<ElementCaseMobileAttr>
+<ElementCaseMobileAttrProvider horizontal="1" vertical="1" zoom="true" refresh="false" isUseHTML="false" isMobileCanvasSize="false" appearRefresh="false" allowFullScreen="false" allowDoubleClickOrZoom="true" functionalWhenUnactivated="false"/>
+</ElementCaseMobileAttr>
+<Report class="com.fr.report.worksheet.WorkSheet" name="sheet1">
+<ReportPageAttr>
+<HR/>
+<FR/>
+<HC/>
+<FC/>
+<USE REPEAT="false" PAGE="false" WRITE="false"/>
+</ReportPageAttr>
+<ColumnPrivilegeControl/>
+<RowPrivilegeControl/>
+<RowHeight defaultValue="723900">
+<![CDATA[723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900]]></RowHeight>
+<ColumnWidth defaultValue="2743200">
+<![CDATA[2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200]]></ColumnWidth>
+<CellElementList>
+<C c="0" r="0" cs="11" rs="25">
+<O t="CC">
+<LayoutAttr selectedIndex="0"/>
+<ChangeAttr enable="false" changeType="button" timeInterval="5" showArrow="true">
+<TextAttr>
+<Attr alignText="0" themed="false">
+<FRFont name="PingFangSC-Regular" style="0" size="96">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</Attr>
+</TextAttr>
+<buttonColor>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</buttonColor>
+<carouselColor>
+<FineColor color="-8421505" hor="-1" ver="-1"/>
+</carouselColor>
+</ChangeAttr>
+<Chart name="" chartClass="com.fr.plugin.chart.column.ColumnMainTypeChart">
+<SubChart class="com.fr.plugin.chart.column.shapecolumn.ShapeColumnChart" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<ChartDataDefinitionProvider class="com.fr.chartx.data.DataSetDefinition">
+<AbstractColumnFieldCollection class="com.fr.plugin.chart.column.shapecolumn.ShapeColumnFieldCollection" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<category type="ColumnField">
+<ColumnField>
+<attr fieldName="Country"/>
+<DataFilterProperties>
+<attr useTop="false" top="0" merge="false" hideNull="false"/>
+</DataFilterProperties>
+</ColumnField>
+</category>
+<FieldCollectionAttr/>
+<SeriesValueCorrelationDefinition>
+<attr customFieldValue="false"/>
+<seriesValueFieldList>
+<SeriesValueField>
+<series>
+<ColumnField>
+<attr fieldName="Country"/>
+<DataFilterProperties>
+<attr useTop="false" top="0" merge="false" hideNull="false"/>
+</DataFilterProperties>
+</ColumnField>
+</series>
+<value>
+<ColumnField>
+<attr fieldName="Reserve Volume" function="com.fr.data.util.function.NoneFunction"/>
+<DataFilterProperties>
+<attr useTop="false" top="0" merge="false" hideNull="false"/>
+</DataFilterProperties>
+</ColumnField>
+</value>
+</SeriesValueField>
+</seriesValueFieldList>
+<DataFilterProperties>
+<attr useTop="false" top="0" merge="false" hideNull="false"/>
+</DataFilterProperties>
+</SeriesValueCorrelationDefinition>
+</AbstractColumnFieldCollection>
+<TableData class="com.fr.data.impl.NameTableData">
+<Name>
+<![CDATA[2020 Annual Oil Reserves of Different Countries]]></Name>
+</TableData>
+</ChartDataDefinitionProvider>
+<ETitle>
+<attr align="center" title="=&quot;2020 Annual Oil Reserves of Different Countries&quot;"/>
+<moreAttr isShow="true" useHtml="false" floating="false" x="0.0" y="0.0" limitSize="false" maxPro="15.0"/>
+<GI>
+<AttrBackground>
+<Background name="NullBackground"/>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+<FRFont name="Arial" style="0" size="80">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</ETitle>
+<ShapeColumnLegend visible="false" layout="aligned" highlight="true" auto="false" number="15.0">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-4604473" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<GI>
+<AttrBackground>
+<Background name="NullBackground"/>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+<PositionAttr align="right" customPos="false" x="0.0" y="0.0"/>
+</ShapeColumnLegend>
+<ShapeColumnLabel>
+<LabelAttr visible="false" adjust="true"/>
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<LabelContentAttr customHtml="false">
+<LabelItems>
+<itemList>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+<Format class="com.fr.base.CoreDecimalFormat" roundingMode="6">
+<![CDATA[#.##%]]></Format>
+</ETooltipItem>
+</item>
+</itemList>
+</LabelItems>
+<HtmlLabel customText="function(){ return this.value;}" useHtml="false" isCustomWidth="false" isCustomHeight="false" width="50" height="50"/>
+</LabelContentAttr>
+</ShapeColumnLabel>
+<ShapeColumnGraphic shapeType="column_3d" customGradient="false" categoryGap="20.0" seriesGap="-100.0" auto="false" number="40.0">
+<color0>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</color0>
+<color1>
+<FineColor color="-9375601" hor="-1" ver="-1"/>
+</color1>
+<ColorInfoAttr colorType="server_pre_style" name="Classic Highlight"/>
+</ShapeColumnGraphic>
+<xAxis>
+<ShapeColumnAxis align="bottom" reverse="false" auto="false" number="15.0">
+<AxisTitleAttr visible="false" useHtml="false" align="center" rotate="0.0" title="">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-4604473" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AxisTitleAttr>
+<AxisLabelAttr visible="true" rotate="0.0" auto="true" number="=1">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-4604473" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AxisLabelAttr>
+<AxisLineAttr mainTick="true" subTick="false" width="1" arrow="false" color="-10982783" colorhor="-1" colorver="-1"/>
+<AxisLabelContentAttr customHtml="false">
+<HtmlLabel customText="function(){return this;}" useHtml="false" isCustomWidth="false" isCustomHeight="false" width="50" height="50"/>
+</AxisLabelContentAttr>
+<AxisValueDefinitionAttr>
+<min auto="true" number=""/>
+<max auto="true" number=""/>
+<mainTick auto="true" number=""/>
+<subTick auto="true" number=""/>
+<log auto="true" number=""/>
+</AxisValueDefinitionAttr>
+</ShapeColumnAxis>
+</xAxis>
+<yAxis>
+<ShapeColumnAxis align="left" reverse="false" auto="false" number="15.0">
+<AxisTitleAttr visible="false" useHtml="false" align="center" rotate="-90.0" title="">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-4604473" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AxisTitleAttr>
+<AxisLabelAttr visible="true" rotate="0.0" auto="true" number="=1">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-4604473" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AxisLabelAttr>
+<AxisLineAttr mainTick="false" subTick="false" width="0" arrow="false" color="-10982783" colorhor="-1" colorver="-1"/>
+<AxisLabelContentAttr customHtml="false">
+<HtmlLabel customText="function(){return this;}" useHtml="false" isCustomWidth="false" isCustomHeight="false" width="50" height="50"/>
+</AxisLabelContentAttr>
+<AxisValueDefinitionAttr>
+<min auto="true" number=""/>
+<max auto="true" number="=3500"/>
+<mainTick auto="true" number=""/>
+<subTick auto="true" number=""/>
+<log auto="true" number=""/>
+</AxisValueDefinitionAttr>
+</ShapeColumnAxis>
+</yAxis>
+<ShapeColumnBackground>
+<chartBack>
+<GI>
+<AttrBackground>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-15329992" hor="-1" ver="-1"/>
+</color>
+</Background>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+</chartBack>
+<plotBack>
+<GI>
+<AttrBackground>
+<Background name="NullBackground"/>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+</plotBack>
+<horizontalLine>
+<LineAttr lineType="solid" color="-13219745" colorhor="-1" colorver="-1"/>
+</horizontalLine>
+<verticalLine>
+<LineAttr lineType="NONE" color="-13219745" colorhor="-1" colorver="-1"/>
+</verticalLine>
+</ShapeColumnBackground>
+<ShapeColumnTooltip>
+<TooltipAttr visible="true" followMouse="false" duration="4.0" showAllSeries="false"/>
+<AutoCustomTextFont>
+<textFontAutoCustom auto="false"/>
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AutoCustomTextFont>
+<GI>
+<AttrBackground>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</color>
+</Background>
+<Attr gradientType="normal" shadow="true" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="2"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="0.5"/>
+</AttrAlpha>
+</GI>
+<LabelContentAttr customHtml="false">
+<LabelItems>
+<itemList>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+<Format class="com.fr.base.CoreDecimalFormat" roundingMode="6">
+<![CDATA[#0Number of Barrels (in Billion)]]></Format>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+<Format class="com.fr.base.CoreDecimalFormat" roundingMode="6">
+<![CDATA[#.##%]]></Format>
+</ETooltipItem>
+</item>
+</itemList>
+</LabelItems>
+<HtmlLabel customText="function(){ return this.category + this.seriesName + this.value;}" useHtml="false" isCustomWidth="false" isCustomHeight="false" width="50" height="50"/>
+</LabelContentAttr>
+</ShapeColumnTooltip>
+<ShapeColumnInteractiveAttr axisReverse="false" zoomWidget="false" animate="true" zoomResize="true" zoomDirection="xy" left="" right="" auto="false" number="6.0">
+<ShapeColumnTooltip>
+<TooltipAttr visible="true" followMouse="false" duration="4.0" showAllSeries="false"/>
+<AutoCustomTextFont>
+<textFontAutoCustom auto="true"/>
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AutoCustomTextFont>
+<GI>
+<AttrBackground>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</color>
+</Background>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="1" isRoundBorder="false" roundRadius="4"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-15395563" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="0.8"/>
+</AttrAlpha>
+</GI>
+<LabelContentAttr customHtml="false">
+<LabelItems>
+<itemList>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+<Format class="com.fr.base.CoreDecimalFormat" roundingMode="6">
+<![CDATA[#.##%]]></Format>
+</ETooltipItem>
+</item>
+<item>
+<ETooltipItem>
+<Attr enable="false"/>
+<Format class="com.fr.base.CoreDecimalFormat" roundingMode="6">
+<![CDATA[#.##%]]></Format>
+</ETooltipItem>
+</item>
+</itemList>
+</LabelItems>
+<HtmlLabel customText="function(){ return this.category + this.seriesName + this.value + this.changedValue;}" useHtml="false" isCustomWidth="false" isCustomHeight="false" width="50" height="50"/>
+</LabelContentAttr>
+</ShapeColumnTooltip>
+</ShapeColumnInteractiveAttr>
+<ConditionCollection>
+<DefaultAttr class="com.fr.chart.chartglyph.ConditionAttr">
+<ConditionAttr name=""/>
+</DefaultAttr>
+</ConditionCollection>
+</SubChart>
+</Chart>
+</O>
+<PrivilegeControl/>
+<Expand>
+<cellSortAttr/>
+</Expand>
+</C>
+</CellElementList>
+<ReportAttrSet>
+<ReportSettings headerHeight="0" footerHeight="0">
+<PaperSetting>
+<PaperSize width="42768000" height="60480000"/>
+<Margin top="986400" left="2743200" bottom="986400" right="2743200"/>
+</PaperSetting>
+<FollowingTheme background="false"/>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</color>
+</Background>
+</ReportSettings>
+</ReportAttrSet>
+<PrivilegeControl/>
+</Report>
+<ReportParameterAttr>
+<Attributes showWindow="true" delayPlaying="true" windowPosition="1" align="0" useParamsTemplate="true" currentIndex="0"/>
+<PWTitle>
+<![CDATA[Parameter]]></PWTitle>
+</ReportParameterAttr>
+<StyleList/>
+<DesensitizationList/>
+<DesignerVersion DesignerVersion="LAA"/>
+<PreviewType PreviewType="0"/>
+<TemplateThemeAttrMark class="com.fr.base.iofile.attr.TemplateThemeAttrMark">
+<TemplateThemeAttrMark name="Compatible Theme" dark="false"/>
+</TemplateThemeAttrMark>
+<ForkIdAttrMark class="com.fr.base.iofile.attr.ForkIdAttrMark">
+<ForkIdAttrMark forkId="75d97e68-4bba-4f77-9ff5-885ebd2561b3"/>
+</ForkIdAttrMark>
+<TemplateIdAttMark class="com.fr.base.iofile.attr.TemplateIdAttrMark">
+<TemplateIdAttMark TemplateId="75d97e68-4bba-4f77-9ff5-885ebd2561b3"/>
+</TemplateIdAttMark>
+</WorkBook>

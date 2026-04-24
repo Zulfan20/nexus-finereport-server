@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2189563063755,
+          26.783060799500078
+        ]
+      },
+      "properties": {
+        "name": "Al Ghazalah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.48579482862119,
+          26.02206990000019
+        ]
+      },
+      "properties": {
+        "name": "Al Hait"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.489628716637974,
+          26.076705899500126
+        ]
+      },
+      "properties": {
+        "name": "As Sulaymi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.22771452315796,
+          26.915484900500047
+        ]
+      },
+      "properties": {
+        "name": "Ash Shamli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.550479451123046,
+          27.101516899500126
+        ]
+      },
+      "properties": {
+        "name": "Ash Shinan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.16721991017768,
+          28.28032489900002
+        ]
+      },
+      "properties": {
+        "name": "Baqa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.817390903037946,
+          27.832604900000092
+        ]
+      },
+      "properties": {
+        "name": "Hail"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.91797722674143,
+          27.402167599500046
+        ]
+      },
+      "properties": {
+        "name": "Mawqaq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.17248097122885,
+          26.51821245000005
+        ]
+      },
+      "properties": {
+        "name": "Simira"
+      }
+    }
+  ]
+}

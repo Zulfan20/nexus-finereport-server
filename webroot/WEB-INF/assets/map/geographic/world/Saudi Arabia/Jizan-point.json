@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.795396570805465,
+          16.996802099500087
+        ]
+      },
+      "properties": {
+        "name": "Abu Arish"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.161238217795415,
+          17.39405510050014
+        ]
+      },
+      "properties": {
+        "name": "Ad Dair"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.14505131513336,
+          17.75472550000009
+        ]
+      },
+      "properties": {
+        "name": "Ad Darb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.863443935223415,
+          16.75126405050011
+        ]
+      },
+      "properties": {
+        "name": "Ahad Al Masarihah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.06936817471653,
+          17.018388651000095
+        ]
+      },
+      "properties": {
+        "name": "Al Aridah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.96320848001166,
+          17.28037505000006
+        ]
+      },
+      "properties": {
+        "name": "Al Aydabi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.150583094223535,
+          16.782777800000105
+        ]
+      },
+      "properties": {
+        "name": "Al Harth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.823586587756274,
+          17.651045000500147
+        ]
+      },
+      "properties": {
+        "name": "Ar Rayth"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.90800983169554,
+          16.491924450000056
+        ]
+      },
+      "properties": {
+        "name": "At Tuwal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.37643609402397,
+          17.294460000000072
+        ]
+      },
+      "properties": {
+        "name": "Baysh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.82031671252541,
+          17.124390050000017
+        ]
+      },
+      "properties": {
+        "name": "Damad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.91125087828493,
+          16.737557500000094
+        ]
+      },
+      "properties": {
+        "name": "Farasan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.096420966069836,
+          17.24017510000013
+        ]
+      },
+      "properties": {
+        "name": "Fayfa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.90384471897138,
+          17.449920049500093
+        ]
+      },
+      "properties": {
+        "name": "Harub"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.50346090720769,
+          17.67306350000007
+        ]
+      },
+      "properties": {
+        "name": "Jazan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.65507976203198,
+          17.231354999500127
+        ]
+      },
+      "properties": {
+        "name": "Sabya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.02227353348283,
+          16.621501000000166
+        ]
+      },
+      "properties": {
+        "name": "Samtah"
+      }
+    }
+  ]
+}

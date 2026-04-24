@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.15650717237479,
+          24.85062320100002
+        ]
+      },
+      "properties": {
+        "name": "Al Hinakiyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.234855762987515,
+          25.361709949500153
+        ]
+      },
+      "properties": {
+        "name": "Al Is"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.71284193600718,
+          24.49861989900009
+        ]
+      },
+      "properties": {
+        "name": "Al Madinah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.74413955277585,
+          23.508605100000125
+        ]
+      },
+      "properties": {
+        "name": "Al Mahd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.95916052030081,
+          26.60913000000008
+        ]
+      },
+      "properties": {
+        "name": "Al Ula"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.93453265102859,
+          23.915755099500103
+        ]
+      },
+      "properties": {
+        "name": "Badr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.43176763980378,
+          25.853219899500147
+        ]
+      },
+      "properties": {
+        "name": "Khaybar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.55218445268498,
+          23.37686510000009
+        ]
+      },
+      "properties": {
+        "name": "Wadi Al Fara"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.25588195150054,
+          24.253845500000182
+        ]
+      },
+      "properties": {
+        "name": "Yanbu"
+      }
+    }
+  ]
+}

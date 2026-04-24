@@ -1,0 +1,577 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.49220431061349,
+          25.4338769900001
+        ]
+      },
+      "properties": {
+        "name": "Ajman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.49332829870403,
+          25.40401077350012
+        ]
+      },
+      "properties": {
+        "name": "Ajman Cental"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.489583876100156,
+          25.384685516500127
+        ]
+      },
+      "properties": {
+        "name": "Ajman Industrial 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.48052505678869,
+          25.384465217500093
+        ]
+      },
+      "properties": {
+        "name": "Ajman Industrial 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.56773763941962,
+          25.391605377000104
+        ]
+      },
+      "properties": {
+        "name": "Al Alia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.582358788812215,
+          25.390384675000064
+        ]
+      },
+      "properties": {
+        "name": "Al Amerah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.575340873356765,
+          25.419435501500118
+        ]
+      },
+      "properties": {
+        "name": "Al Bahia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.44946203133293,
+          25.41270732999999
+        ]
+      },
+      "properties": {
+        "name": "Al Bustan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.45201087750569,
+          25.422458648500054
+        ]
+      },
+      "properties": {
+        "name": "Al Butain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.539053498553024,
+          25.397537231500138
+        ]
+      },
+      "properties": {
+        "name": "Al Hamidiya 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.53610785474483,
+          25.415252686500054
+        ]
+      },
+      "properties": {
+        "name": "Al Hamidiya 2 "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.515689705820634,
+          25.403189660000066
+        ]
+      },
+      "properties": {
+        "name": "Al Hamidiya 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.505159246054525,
+          25.41383648050015
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.510198728704246,
+          25.42660999250009
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.52291121486624,
+          25.420853614000094
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.523617274629586,
+          25.430814741500086
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf Industrial 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.545006607434374,
+          25.437946404000115
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf Industrial 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.547937432027155,
+          25.426124572500157
+        ]
+      },
+      "properties": {
+        "name": "Al Jerf Industrial 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.539996148606576,
+          25.38635253950011
+        ]
+      },
+      "properties": {
+        "name": "Al Muntaz 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.546014817640355,
+          25.374797821500096
+        ]
+      },
+      "properties": {
+        "name": "Al Muntaz 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.51803916889274,
+          25.381312370000103
+        ]
+      },
+      "properties": {
+        "name": "Al Muwaihat 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.50032601577522,
+          25.378171921500126
+        ]
+      },
+      "properties": {
+        "name": "Al Muwaihat 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.48761669594033,
+          25.365789414000147
+        ]
+      },
+      "properties": {
+        "name": "Al Muwaihat 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.43772506650011,
+          25.409401893500018
+        ]
+      },
+      "properties": {
+        "name": "Al Nakil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.45350289942371,
+          25.38655090300003
+        ]
+      },
+      "properties": {
+        "name": "Al Nuaimia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.549150404369755,
+          25.408624650000064
+        ]
+      },
+      "properties": {
+        "name": "Al Raqaib 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.56223559507209,
+          25.404186249500157
+        ]
+      },
+      "properties": {
+        "name": "Al Raqaib 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.4633229808242,
+          25.393156052000137
+        ]
+      },
+      "properties": {
+        "name": "Al Rashidiya 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.44799891290025,
+          25.405076981500116
+        ]
+      },
+      "properties": {
+        "name": "Al Rashidiya 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.44121677516881,
+          25.395952224500093
+        ]
+      },
+      "properties": {
+        "name": "Al Rashidiya 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.52260326702222,
+          25.39007473050006
+        ]
+      },
+      "properties": {
+        "name": "Al Rawda 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.5115366721047,
+          25.391084671000073
+        ]
+      },
+      "properties": {
+        "name": "Al Rawda 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.500387961767856,
+          25.38957023550006
+        ]
+      },
+      "properties": {
+        "name": "Al Rawda 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.431404264233876,
+          25.401080132500113
+        ]
+      },
+      "properties": {
+        "name": "Al Rumailah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.52128070037532,
+          25.368555069500133
+        ]
+      },
+      "properties": {
+        "name": "Al Talla 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.502778903180165,
+          25.364831925000146
+        ]
+      },
+      "properties": {
+        "name": "Al Talla 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.58021873435774,
+          25.374313355000112
+        ]
+      },
+      "properties": {
+        "name": "Al Yasmeen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.60629720106041,
+          25.416668842500087
+        ]
+      },
+      "properties": {
+        "name": "Al Zahya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.610972421803,
+          25.405632019500047
+        ]
+      },
+      "properties": {
+        "name": "Helio 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.6015076116456,
+          25.387205125000065
+        ]
+      },
+      "properties": {
+        "name": "Helio 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.99208930436657,
+          25.31477460500014
+        ]
+      },
+      "properties": {
+        "name": "Manama"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.05329306141445,
+          24.825006485500097
+        ]
+      },
+      "properties": {
+        "name": "Masfut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.47351373059654,
+          25.410737992000122
+        ]
+      },
+      "properties": {
+        "name": "Meshairef"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.472493496605395,
+          25.378893124000058
+        ]
+      },
+      "properties": {
+        "name": "South Ajman"
+      }
+    }
+  ]
+}

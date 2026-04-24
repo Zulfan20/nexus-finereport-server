@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.841269371998784,
+          20.424731500000064
+        ]
+      },
+      "properties": {
+        "name": "Adam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.70246205320696,
+          19.434854600500074
+        ]
+      },
+      "properties": {
+        "name": "Al Ardiyat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.21454883354621,
+          21.997690100000142
+        ]
+      },
+      "properties": {
+        "name": "Al Jumum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.90145075806693,
+          22.438930099500084
+        ]
+      },
+      "properties": {
+        "name": "Al Kamil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.76016819523856,
+          22.14540009950008
+        ]
+      },
+      "properties": {
+        "name": "Al Khurmah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.260132084702384,
+          20.34286107200012
+        ]
+      },
+      "properties": {
+        "name": "Al Lith"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.30670136862421,
+          19.19935250000006
+        ]
+      },
+      "properties": {
+        "name": "Al Qunfudhah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.59823305088851,
+          22.28486510050007
+        ]
+      },
+      "properties": {
+        "name": "Al Taif"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.78048236869091,
+          21.112635050000137
+        ]
+      },
+      "properties": {
+        "name": "Bahrah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.464418722660504,
+          19.614410100500095
+        ]
+      },
+      "properties": {
+        "name": "Farat Ghamid Az Zinad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.23950461827967,
+          21.60726000000011
+        ]
+      },
+      "properties": {
+        "name": "Jiddah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.452701670957865,
+          22.337835050000166
+        ]
+      },
+      "properties": {
+        "name": "Khulays"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.928547390689786,
+          21.48727010000016
+        ]
+      },
+      "properties": {
+        "name": "Makkah Al Mukarramah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.98589046905393,
+          20.84137005000011
+        ]
+      },
+      "properties": {
+        "name": "Maysan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.407109427980544,
+          22.90578800000017
+        ]
+      },
+      "properties": {
+        "name": "Rabigh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.74972019732056,
+          21.173915100000016
+        ]
+      },
+      "properties": {
+        "name": "Ranyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.58827812116998,
+          21.215715100000097
+        ]
+      },
+      "properties": {
+        "name": "Turubah"
+      }
+    }
+  ]
+}

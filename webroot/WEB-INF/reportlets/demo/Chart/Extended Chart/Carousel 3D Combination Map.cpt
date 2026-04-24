@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkBook xmlVersion="20211223" releaseVersion="11.0.0">
+<TableDataMap>
+<TableData name="Point-Map Data" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Longitude,,.,,Latitude,,.,,Region Name,,.,,Description,,.,,Series Name,,.,,Value]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[FcWd7_CuOUkMN3$W6:<.'%>'1";(e6!a0>7aq[A7p!lLZ;O8?:TC9NVCH^>VB&\K]AUdK5$Nb
+qico+'s(FHpJ`gAK,*fJFrn8""I/D'V#YM+g5h=`:$7a..ZcA[3U(i@JueV.:T=Q:bF*\59_
+J:Eb6%KbdtigisVU.XB.og\Ku>^k%G7TB2>\jo*^0hZ%oY~
+]]></RowData>
+</TableData>
+<TableData name="Line-Map Data" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Region Name,,.,,Series Name,,.,,Value,,.,,Start Region,,.,,Start Longitude,,.,,Start Latitude,,.,,End Longitude,,.,,End Latitude]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[IF,e;_CuB&i,a:'*VC'!XBiI(L*2:"I=Zu[NJpQ%6Qb4Q\5BpB!m*t3*-u>*j'9$8A-k>r`d
+ss(L2?n#2fe$3phW3Zb"g`7g^@'jhcO(/g7WUSKN(]A@J[pQK7.3&N%Pj$>.EYSR6W3Na>#FH
+"UlBqT==.I=7cPWC88`.lEQ\*EB@7ZG!`K8+$WNknX,MVe62l@n.".[e5SfVfLgL~
+]]></RowData>
+</TableData>
+<TableData name="Column-Map Data" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Longitude,,.,,Latitude,,.,,Region Name,,.,,Series Name,,.,,Value]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[A^7Oj_CuB$d+NdM9-m[kgJ+,ImXiB/7";uS9#BMdmD/0(`)%_FS"B&.fc^S35tQ$`/K_0g3/
+sc'T&I-'H$sKJUspEP!t%>dO:k5em9+9BOdZhN(SGE*!;E4RMq4F-6R+F\pE0cjKX%nhV-<k
+tM;K4I+<JY@V"LSXs!YhR%0~
+]]></RowData>
+</TableData>
+<TableData name="Region-Map Data" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Region Name,,.,,Series Name,,.,,Value]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[o>o6N=7?D+)U94gH&7u[Of=1+\up<-$L[_H3Lkg.#-(oOR>H2lR<`IDQ9^krN5WC$N5SD+\s
+tR,`YN1KV5*@_"Ib^F=e;"9_bLRI<<*~
+]]></RowData>
+</TableData>
+</TableDataMap>
+<ReportFitAttr fitStateInPC="2" fitFont="true" minFontSize="0"/>
+<ElementCaseMobileAttr>
+<ElementCaseMobileAttrProvider horizontal="1" vertical="1" zoom="true" refresh="false" isUseHTML="false" isMobileCanvasSize="false" appearRefresh="false" allowFullScreen="false" allowDoubleClickOrZoom="true" functionalWhenUnactivated="false"/>
+</ElementCaseMobileAttr>
+<Report class="com.fr.report.worksheet.WorkSheet" name="sheet1">
+<ReportPageAttr>
+<HR/>
+<FR/>
+<HC/>
+<FC/>
+<USE REPEAT="false" PAGE="false" WRITE="false"/>
+</ReportPageAttr>
+<ColumnPrivilegeControl/>
+<RowPrivilegeControl/>
+<RowHeight defaultValue="723900">
+<![CDATA[723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900]]></RowHeight>
+<ColumnWidth defaultValue="2743200">
+<![CDATA[2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200,2743200]]></ColumnWidth>
+<CellElementList>
+<C c="0" r="0" cs="9" rs="20">
+<O t="CC">
+<LayoutAttr selectedIndex="0"/>
+<ChangeAttr enable="false" changeType="button" timeInterval="5" showArrow="true">
+<TextAttr>
+<Attr alignText="0" themed="false">
+<FRFont name="PingFangSC-Regular" style="0" size="96">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</Attr>
+</TextAttr>
+<buttonColor>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</buttonColor>
+<carouselColor>
+<FineColor color="-8421505" hor="-1" ver="-1"/>
+</carouselColor>
+</ChangeAttr>
+<Chart name="" chartClass="com.fr.plugin.chart.map.MapMainTypeChart">
+<SubChart class="com.fr.plugin.chart.map.groupmap.GroupMapChart" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<attr refreshEnabled="false" refreshTime="60.0"/>
+<DataSet class="com.fr.plugin.chart.multidata.ExtendedMultiDataSet" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<pointMapTag class="com.fr.extended.chart.ExtendedTableDataSet">
+<TableData class="com.fr.data.impl.NameTableData">
+<Name>
+<![CDATA[Point-Map Data]]></Name>
+</TableData>
+<AbstractDataConfig class="com.fr.plugin.chart.map.groupmap.GroupMapPointDataConfig" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<attr geographicLocationType="longAndLat" longitude="Longitude" longitude_customName="" latitude="Latitude" latitude_customName="" areaName="Region Name" areaName_customName="" title="Profit Analysis" customName="false" customField_0="Series Name" customField_0_customName="" customField_1="Value" customField_1_function="com.fr.plugin.chart.base.FirstFunction" customField_1_customName=""/>
+</AbstractDataConfig>
+</pointMapTag>
+<lineMapTag class="com.fr.extended.chart.ExtendedTableDataSet">
+<TableData class="com.fr.data.impl.NameTableData">
+<Name>
+<![CDATA[Line-Map Data]]></Name>
+</TableData>
+<AbstractDataConfig class="com.fr.plugin.chart.map.groupmap.GroupMapLineDataConfig" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<attr geographicLocationType="longAndLat" fromLng="Start Longitude" fromLng_customName="" fromLat="Start Latitude" fromLat_customName="" fromAreaName="Region Name" fromAreaName_customName="" toLng="End Longitude" toLng_customName="" toLat="End Latitude" toLat_customName="" toAreaName="Start Region" toAreaName_customName="" title="Business Expenditure Analysis" customName="false" customField_0="Series Name" customField_0_customName="" customField_1="Value" customField_1_function="com.fr.plugin.chart.base.FirstFunction" customField_1_customName=""/>
+</AbstractDataConfig>
+</lineMapTag>
+<areaMapTag class="com.fr.extended.chart.ExtendedTableDataSet">
+<TableData class="com.fr.data.impl.NameTableData">
+<Name>
+<![CDATA[Region-Map Data]]></Name>
+</TableData>
+<AbstractDataConfig class="com.fr.plugin.chart.map.groupmap.GroupMapAreaDataConfig" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<attr areaName="Region Name" areaName_customName="" title="Year-End Goal Display" customName="false" customField_0="Series Name" customField_0_customName="" customField_1="Value" customField_1_function="com.fr.plugin.chart.base.FirstFunction" customField_1_customName=""/>
+</AbstractDataConfig>
+</areaMapTag>
+<columnMapTag class="com.fr.extended.chart.ExtendedTableDataSet">
+<TableData class="com.fr.data.impl.NameTableData">
+<Name>
+<![CDATA[Column-Map Data]]></Name>
+</TableData>
+<AbstractDataConfig class="com.fr.plugin.chart.map.groupmap.GroupMapPointDataConfig" pluginID="com.fr.plugin.bigScreen.v11" plugin-version="4.6.16">
+<attr geographicLocationType="longAndLat" longitude="Longitude" longitude_customName="" latitude="Latitude" latitude_customName="" areaName="Region Name" areaName_customName="" title="Progress Analysis" customName="false" customField_0="Series Name" customField_0_customName="" customField_1="Value" customField_1_function="com.fr.plugin.chart.base.FirstFunction" customField_1_customName=""/>
+</AbstractDataConfig>
+</columnMapTag>
+</DataSet>
+<ETitle>
+<attr align="left" title=""/>
+<moreAttr isShow="false" useHtml="false" floating="false" x="0.0" y="0.0" limitSize="false" maxPro="15.0"/>
+<GI>
+<AttrBackground>
+<Background name="NullBackground"/>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+<FRFont name="Microsoft YaHei" style="0" size="128">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</ETitle>
+<ELegend>
+<GI>
+<AttrBackground>
+<Background name="NullBackground"/>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+</GI>
+<attr visible="true" type="gradual" layout="vertical" horizontalAlign="left" verticalAlign="bottom"/>
+<GradualIntervalConfig>
+<IntervalConfigAttr divStage="2.0">
+<subColor>
+<FineColor color="-14374913" hor="-1" ver="-1"/>
+</subColor>
+</IntervalConfigAttr>
+<ValueRange IsCustomMin="false" IsCustomMax="false"/>
+<ColorDistList>
+<ColorDist dist="0.0">
+<color>
+<FineColor color="-4791553" hor="-1" ver="-1"/>
+</color>
+</ColorDist>
+<ColorDist dist="0.5">
+<color>
+<FineColor color="-9583361" hor="-1" ver="-1"/>
+</color>
+</ColorDist>
+<ColorDist dist="1.0">
+<color>
+<FineColor color="-14374913" hor="-1" ver="-1"/>
+</color>
+</ColorDist>
+</ColorDistList>
+</GradualIntervalConfig>
+<MapHotAreaColor>
+<MC_Attr minValue="0.0" maxValue="100.0" useType="0" areaNumber="5">
+<mainColor>
+<FineColor color="-14374913" hor="-1" ver="-1"/>
+</mainColor>
+</MC_Attr>
+</MapHotAreaColor>
+<FRFont name="Microsoft YaHei" style="0" size="88">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</ELegend>
+<ETooltip>
+<GI>
+<AttrBackground>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</color>
+</Background>
+<Attr gradientType="normal" shadow="true" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="2"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="0.5"/>
+</AttrAlpha>
+</GI>
+<attr show="true" fixed="true" follow="true" textStyleAuto="false"/>
+<FRFont name="Adelle Basic" style="0" size="72">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<itemList>
+<item>
+<ETooltipItem>
+<Attr enable="true"/>
+</ETooltipItem>
+</item>
+</itemList>
+</ETooltip>
+<EGraphics>
+<Attr timeUnit="HH:mm:ss" fontScale="1.0" showIndex="true">
+<themeColorFirst>
+<FineColor color="-16712452" hor="-1" ver="-1"/>
+</themeColorFirst>
+<themeColorSecond>
+<FineColor color="-16712452" hor="-1" ver="-1"/>
+</themeColorSecond>
+<fontColor>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</fontColor>
+</Attr>
+<title>
+<AutoCustomTextFont>
+<textFontAutoCustom auto="true"/>
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AutoCustomTextFont>
+</title>
+<value>
+<AutoCustomTextFont>
+<textFontAutoCustom auto="true"/>
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AutoCustomTextFont>
+</value>
+</EGraphics>
+<Label>
+<attr useLabel="true" intervalAuto="true" intervalValue="1" align="outside"/>
+<itemList/>
+<AutoCustomTextFont>
+<textFontAutoCustom auto="true"/>
+<FRFont name="Adelle Basic" style="0" size="72">
+<foreground>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+</AutoCustomTextFont>
+</Label>
+<EAutoLink>
+<attr intervaltime="15.0"/>
+</EAutoLink>
+<AttrBackground>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-15329992" hor="-1" ver="-1"/>
+</color>
+</Background>
+<Attr gradientType="normal" shadow="false" autoBackground="false" themed="false">
+<gradientStartColor>
+<FineColor color="-12146441" hor="-1" ver="-1"/>
+</gradientStartColor>
+<gradientEndColor>
+<FineColor color="-9378161" hor="-1" ver="-1"/>
+</gradientEndColor>
+</Attr>
+</AttrBackground>
+<AttrBorder>
+<Attr lineStyle="0" isRoundBorder="false" roundRadius="0"/>
+<newColor autoColor="false" themed="false">
+<borderColor>
+<FineColor color="-16777216" hor="-1" ver="-1"/>
+</borderColor>
+</newColor>
+</AttrBorder>
+<AttrAlpha>
+<Attr alpha="1.0"/>
+</AttrAlpha>
+<GroupMapGraphic>
+<Attr groupMapSubType="point" pointGraphicType="bubble" opacity="1.0">
+<pointMapThemeColor>
+<FineColor color="-8595761" hor="-1" ver="-1"/>
+</pointMapThemeColor>
+<columnMapThemeColor>
+<FineColor color="-8595761" hor="-1" ver="-1"/>
+</columnMapThemeColor>
+<areaMapThemeColor>
+<FineColor color="-8595761" hor="-1" ver="-1"/>
+</areaMapThemeColor>
+<lineMapThemeColor>
+<FineColor color="-8595761" hor="-1" ver="-1"/>
+</lineMapThemeColor>
+</Attr>
+</GroupMapGraphic>
+<GroupMapGeo>
+<Combined3DMapTypeAttr geoUrl="assets/map/geographic/world/China.json" autoPerspectiveDistance="true" perspectiveDistance="2000.0"/>
+</GroupMapGeo>
+<GroupMapChartAttr fontFamily="Microsoft YaHei" tooltipScale="1.0">
+<mapColor>
+<FineColor color="-16229988" hor="-1" ver="-1"/>
+</mapColor>
+</GroupMapChartAttr>
+</SubChart>
+</Chart>
+</O>
+<PrivilegeControl/>
+<Expand>
+<cellSortAttr/>
+</Expand>
+</C>
+</CellElementList>
+<ReportAttrSet>
+<ReportSettings headerHeight="0" footerHeight="0">
+<PaperSetting/>
+<FollowingTheme background="false"/>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</color>
+</Background>
+</ReportSettings>
+<Header reportPageType="0">
+<Background name="NullBackground"/>
+<LeftList/>
+<CenterList/>
+<RightList/>
+</Header>
+<Footer reportPageType="0">
+<Background name="NullBackground"/>
+<LeftList/>
+<CenterList/>
+<RightList/>
+</Footer>
+</ReportAttrSet>
+<PrivilegeControl/>
+</Report>
+<ReportParameterAttr>
+<Attributes showWindow="true" delayPlaying="true" windowPosition="1" align="0" useParamsTemplate="true" currentIndex="0"/>
+<PWTitle>
+<![CDATA[Parameter]]></PWTitle>
+</ReportParameterAttr>
+<StyleList/>
+<DesensitizationList/>
+<DesignerVersion DesignerVersion="LAA"/>
+<PreviewType PreviewType="0"/>
+<TemplateThemeAttrMark class="com.fr.base.iofile.attr.TemplateThemeAttrMark">
+<TemplateThemeAttrMark name="Compatible Theme" dark="false"/>
+</TemplateThemeAttrMark>
+<ForkIdAttrMark class="com.fr.base.iofile.attr.ForkIdAttrMark">
+<ForkIdAttrMark forkId="172a68c2-2b37-432c-b0a0-9c9414fea364"/>
+</ForkIdAttrMark>
+<TemplateIdAttMark class="com.fr.base.iofile.attr.TemplateIdAttrMark">
+<TemplateIdAttMark TemplateId="172a68c2-2b37-432c-b0a0-9c9414fea364"/>
+</TemplateIdAttMark>
+</WorkBook>

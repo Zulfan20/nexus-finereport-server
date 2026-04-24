@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.0742145955726,
+          29.96212489950014
+        ]
+      },
+      "properties": {
+        "name": "Al Uwayqilah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.62614359529171,
+          31.27769514950012
+        ]
+      },
+      "properties": {
+        "name": "Arar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.35543012672014,
+          29.207970650000078
+        ]
+      },
+      "properties": {
+        "name": "Rafha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.975523530554504,
+          31.49772245000014
+        ]
+      },
+      "properties": {
+        "name": "Turaif"
+      }
+    }
+  ]
+}

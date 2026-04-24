@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.59429302130518,
+          24.1814909900001
+        ]
+      },
+      "properties": {
+        "name": "Abu Dhabi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.286167183923226,
+          23.711030006500067
+        ]
+      },
+      "properties": {
+        "name": "Al Ain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.34232236808787,
+          23.554552204000146
+        ]
+      },
+      "properties": {
+        "name": "Al Gharbia"
+      }
+    }
+  ]
+}

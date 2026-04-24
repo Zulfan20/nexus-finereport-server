@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCReportTemplateStubAttr xmlVersion="20211223" releaseVersion="11.5.0" status="SUCCEED">
+<SCRecordsAttrMark sc_version="10">
+<Records>
+<SCRecordImpl id="01001" level="ADVICE" type="INFO">
+<SCRecordItemList>
+<SCRecordItem class="com.fr.nx.shadow.record.item.impl.SCDataSourceRecordItem" pluginID="com.fr.plugin.assistant" plugin-version="1.3.0">
+<SCMetricTypeHolder type="01" detail="001"/>
+<SCDataSourceRecordItem ds="ds_supplier_products" message="PRODUCTTYPE,COUNTRY,PRODUCERNAME,PRODUCTID,PRODUCTNAME,PRODUCERID"/>
+</SCRecordItem>
+</SCRecordItemList>
+</SCRecordImpl>
+<SCRecordImpl id="06001" level="QUESTION" type="INFO" sheetName="sheet1">
+<SCRecordItemList>
+<SCRecordItem class="com.fr.nx.shadow.record.item.impl.SCCellRecordItem" pluginID="com.fr.plugin.assistant" plugin-version="1.3.0">
+<SCMetricTypeHolder type="06" detail="001"/>
+<SCCellRecordItem cr="Z1" ct="FORMULA"/>
+</SCRecordItem>
+</SCRecordItemList>
+</SCRecordImpl>
+</Records>
+</SCRecordsAttrMark>
+</SCReportTemplateStubAttr>

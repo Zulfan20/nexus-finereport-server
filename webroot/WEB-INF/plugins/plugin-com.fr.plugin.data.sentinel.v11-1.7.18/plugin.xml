@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<plugin>
+    <id>com.fr.plugin.data.sentinel.v11</id>
+    <name><![CDATA[数据预警]]></name>
+    <active>yes</active>
+    <version>1.7.18</version>
+    <env-version>11.0~11.0</env-version>
+    <jartime>2024-08-01</jartime>
+    <group>bi</group>
+    <bijartime>2023-05-22</bijartime>
+    <bi-env-version>6.0.17~</bi-env-version>
+    <vendor>finereport</vendor>
+    <function-points>
+        <function-point>40</function-point>
+    </function-points>
+    <description><![CDATA[监控模版数据指标，触发预警值时通知。]]></description>
+    <change-notes><![CDATA[
+      [2025-08-04]修复一些问题<br/>
+      [2025-06-17]支持telegram通知<br/>
+      [2025-04-23]修复一些问题<br/>
+      [2025-03-25]适配line群组推送功能<br/>
+      [2025-01-14]修复一些问题<br/>
+      [2024-12-01]修复一些问题<br/>
+      [2024-10-31]修复一些问题<br/>
+      [2024-08-05]预警接收人权限优化<br/>
+      [2024-07-03]修复一些问题<br/>
+      [2024-04-25]预警运维监控埋点日志补充<br/>
+      [2024-03-21]修复预警影响模板表格样式<br/>
+      [2024-03-08]修复一些问题<br/>
+      [2024-02-28]修复一些问题<br/>
+      [2023-12-07]插件国际化,预警动态接收人数据动态处理<br/>
+      [2023-10-24]预警支持启停、立即执行<br/>
+      [2023-10-09]优化line official推送的交互<br/>
+      [2023-08-31]支持line official通知<br/>
+      [2023-08-28]支持重复通知免打扰功能<br/>
+      [2023-08-03]预警支持动态时间，预警适配fvs<br/>
+      [2023-06-13]支持line通知<br/>
+      [2023-06-01]预警卡片界面优化，BI支持多种预警条件，支持动态接收人等<br/>
+      [2023-04-24]支持Lark通知<br/>
+      [2023-03-03]交互优化，支持更多预警规则<br/>
+      [2023-02-07]支持闭环<br/>
+      [2022-12-31]支持明细频率设置，新增通知到微信、钉钉、飞书客户端，历史数据查看等<br/>
+      [2022-10-30]支持所有类型的报表和大部分图表，新增短信通知方式<br/>
+      [2022-08-30]分页计算兼容性<br/>
+      [2022-05-10]初始化插件。<br/>
+    ]]></change-notes>
+
+    <main-package>com</main-package>
+    <function-recorder class="com.fr.data.sentinel.locale.SentinelLocaleFinder"/>
+    <function-recorder class="com.finebi.plugin.SentinelBIAnalysisResource"/>
+    <function-recorder class="com.finebi.plugin.SentinelBISubjectResource"/>
+    <function-recorder class="com.finebi.plugin.SentinelBIDesignResource"/>
+    <function-recorder class="com.finebi.plugin.SentinelBIShowResource"/>
+
+    <lifecycle-monitor class="com.fr.data.sentinel.DataSentinelPlugin"/>
+    <extra-core>
+        <LocaleFinder class="com.fr.data.sentinel.locale.SentinelLocaleFinder"/>
+        <DBAccessProvider class="com.fr.data.sentinel.db.SentinelDB"/>
+    </extra-core>
+
+    <extra-decision>
+        <ControllerRegisterProvider class="com.fr.data.sentinel.controller.SentinelControllers"/>
+        <WebResourceProvider class="com.fr.data.sentinel.js.resource.SentinelDecisionResource"/>
+        <WebResourceProvider class="com.finebi.plugin.SentinelBIAnalysisResource"/>
+        <WebResourceProvider class="com.finebi.plugin.SentinelBISubjectResource"/>
+        <WebResourceProvider class="com.finebi.plugin.SentinelBIDesignResource"/>
+        <WebResourceProvider class="com.finebi.plugin.SentinelBIShowResource"/>
+        <SystemOptionProvider class="com.fr.data.sentinel.system.SentinelOption"/>
+        <StableKeyArgsProvider class="com.fr.data.sentinel.metric.SentinelMetric"/>
+    </extra-decision>
+
+    <extra-report>
+        <JavaScriptFileHandler class="com.fr.data.sentinel.js.JavaScriptFile"/>
+    </extra-report>
+
+    <extra-designer>
+    </extra-designer>
+    <plugin-xml-i18n resource="fr-plugin-data-sentinel-*.jar" location="com.fr.data.sentinel.locale">
+        <name key="Plugin-Xml-I18n-DataSentinel_Name"/>
+        <description key="Plugin-Xml-I18n-DataSentinel_Description"/>
+        <change-notes key="Plugin-Xml-I18n-DataSentinel_Change_Notes"/>
+    </plugin-xml-i18n>
+
+    <!--插件生命周期-->
+    <conditional-trigger class = "com.fr.data.sentinel.DataSentinelConditionalTrigger"/>
+
+</plugin>

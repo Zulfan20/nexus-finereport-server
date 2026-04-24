@@ -1,0 +1,211 @@
+[09:58:22] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/Template3.fvs
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. getSyncState error: 
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because before open tpl
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 34 ms
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248256
+[09:58:22] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:23] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template3.fvs. end open fvs: reportlets/Template3.fvs
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. getSyncState error: 
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because before open tpl
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 43 ms
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248256
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:29] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[09:58:32] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. getSyncState error: 
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because before open tpl
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 207 ms
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248256
+[09:58:33] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[09:58:35] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. getSyncState error: 
+[09:58:35] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because before open tpl
+[09:58:35] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:36] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 48 ms
+[09:58:36] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248256
+[09:58:36] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[09:58:36] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:23:43] http-nio-8075-exec-9_1776997423780__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:26:06] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:06] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997566505
+[10:26:13] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997573087[10:26:13] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+
+[10:26:15] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:15] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997575632
+[10:26:18] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:18] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997578958
+[10:26:24] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:24] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997584258
+[10:26:45] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:45] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997605110
+[10:26:46] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:46] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997606125
+[10:26:55] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:26:55] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997615625
+[10:27:10] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:27:10] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997630899
+[10:27:28] http-nio-8075-exec-7[FVS Template]: delete resource: c4523419-4328-4001-9355-ce46ae49a68d.webp
+[10:27:28] http-nio-8075-exec-7[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997648441
+[10:27:30] http-nio-8075-exec-10[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: 9823250f-711b-46e4-ad63-464c59ce8918.webp
+[10:27:30] http-nio-8075-exec-10[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650151
+[10:27:30] http-nio-8075-exec-8[FVS Template]: delete resource: b735b98f-b8ad-42a3-a0f6-df5bafe5a4ad.json
+[10:27:30] http-nio-8075-exec-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650183
+[10:27:30] http-nio-8075-exec-8[FVS Template]: delete resource: 561df8ac-f7b8-4fe8-a192-37cdbede4e89.chart
+[10:27:30] http-nio-8075-exec-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650186
+[10:27:30] http-nio-8075-exec-8[FVS Template]: delete resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[10:27:30] http-nio-8075-exec-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650189
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650297
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: write resource: store.json
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650301
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: write resource: editor.tpl
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650323
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997650336
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 9 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 24 ms
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 31 ms
+[10:27:30] AbstractJSCallJavaBridge.saveStore-212-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[10:27:37] http-nio-8075-exec-3_1776997656945__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:28:06] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:28:06] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997686268
+[10:28:07] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:28:07] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997687755
+[10:28:12] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:28:12] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997692632
+[10:28:22] http-nio-8075-exec-2[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997702583
+[10:28:22] http-nio-8075-exec-2[FVS Template]: delete resource: 9823250f-711b-46e4-ad63-464c59ce8918.webp
+[10:28:23] http-nio-8075-exec-6[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: 2bf18f09-c865-44cf-9398-bb45332554c0.webp
+[10:28:23] http-nio-8075-exec-6[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997703815
+[10:28:24] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997704414
+[10:28:24] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:28:25] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:28:25] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997705420
+[10:28:41] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:28:41] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997721102
+[10:28:42] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[10:28:42] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997722359
+[10:29:00] http-nio-8075-exec-7[FVS Template]: delete resource: 2bf18f09-c865-44cf-9398-bb45332554c0.webp
+[10:29:00] http-nio-8075-exec-7[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997740316
+[10:29:01] http-nio-8075-exec-1[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: c2b1ae74-3e75-4ad2-895f-5c482b8ba868.webp
+[10:29:01] http-nio-8075-exec-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997741531
+[10:29:07] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:07] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997747180
+[10:29:08] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:08] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997748186
+[10:29:14] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:14] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997754424
+[10:29:18] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:18] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997758885
+[10:29:20] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:20] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997760338
+[10:29:21] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:21] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997761343
+[10:29:22] DebouncedRunnable.operation-181-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:22] DebouncedRunnable.operation-181-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997762396
+[10:29:23] DebouncedRunnable.debounce-180-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[10:29:23] DebouncedRunnable.debounce-180-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997763401
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997769020
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: write resource: store.json
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997769024
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: write resource: editor.tpl
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997769031
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776997769034
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 9 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 11 ms
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 15 ms
+
+[10:29:29] AbstractJSCallJavaBridge.saveStore-289-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[10:29:31] http-nio-8075-exec-10_1776997771344__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998615135
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: write resource: store.json
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998615140
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: write resource: editor.tpl
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998615151
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998615163
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 9 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 14 ms
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 21 ms
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[10:43:35] AbstractJSCallJavaBridge.saveStore-324-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[10:43:36] http-nio-8075-exec-5_1776998616354__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:46:32] http-nio-8075-exec-4_1776998792773__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[10:47:22] http-nio-8075-exec-7[FVS Template]: delete resource: c2b1ae74-3e75-4ad2-895f-5c482b8ba868.webp
+[10:47:22] http-nio-8075-exec-7[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998842621
+[10:47:23] http-nio-8075-exec-9[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: 79d8c1d9-66a5-431c-a6b9-843923d68f52.webp
+[10:47:23] http-nio-8075-exec-9[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998843770
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs; isSaveAs: true; isInitial: false
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: start deleteUnusedResource: D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: end deleteUnusedResource: D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: delete resource: precomputeAttributes.json
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998890516
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: write resource: store.json
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998890518
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: write resource: editor.tpl
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998890522
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: write resource: precomputeAttributes.json
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776998890527
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: cache dir contains 9 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 7 ms
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: end fvs save: D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because when tpl save as
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: tpl path is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs. writeFolder assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs spend time 10 ms
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs,  timestamp is 1776998890536
+[10:48:10] SwingWorker-pool-6-thread-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[10:48:10] SwingWorker-pool-6-thread-1[FVS Template]: fvs reloadUrl: http://localhost:8075/webroot/decision/view/duchamp?viewlet=D%253A%255CFanruan%255CNexus%2BRetail%2B3D%2BCommand%2BCenter%255CTemplate3.fvs&isEdit=true&isAbsolutePath=true&fr_locale=en_US
+[10:48:11] http-nio-8075-exec-1_1776998891727_/decision/view/duchamp/compute/attribute_D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs[ZIP IO]: tpl path is 60fa2fae-67b6-47e6-9d30-556ac05ef877_D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs. zip file not exist reportlets/D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs , absolute path is C:\FineReport_11.0\webapps\webroot\WEB-INF\reportlets\D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: start fvs save: from D:\Fanruan\Nexus Retail 3D Command Center\Template3.fvs to reportlets/Template3.fvs; isSaveAs: true; isInitial: false
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: delete resource: precomputeAttributes.json
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs,  timestamp is 1777001836019
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: write resource: store.json
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs,  timestamp is 1777001836021
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: write resource: editor.tpl
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs,  timestamp is 1777001836025
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: write resource: precomputeAttributes.json
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs,  timestamp is 1777001836028
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 9 files, cache path is assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs to temp.fvs spend time 6 ms
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 9 ms
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: end fvs save: reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center/Template3.fvs success because when tpl save as
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: delete dir: assets/fvs/edit_cache/D/Fanruan/Nexus Retail 3D Command Center success because it is Empty
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: delete dir: assets/fvs/edit_cache/D/Fanruan success because it is Empty
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: delete dir: assets/fvs/edit_cache/D success because it is Empty
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 9 ms
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1777001836037
+[11:37:16] SwingWorker-pool-6-thread-8[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[11:37:16] SwingWorker-pool-6-thread-8[FVS Template]: fvs reloadUrl: http://localhost:8075/webroot/decision/view/duchamp?viewlet=reportlets%252FTemplate3.fvs&isEdit=true&isAbsolutePath=false&fr_locale=en_US
+[11:37:18] http-nio-8075-exec-5_1777001838230__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 

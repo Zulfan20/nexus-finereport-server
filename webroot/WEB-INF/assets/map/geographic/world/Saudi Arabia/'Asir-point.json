@@ -1,0 +1,226 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.471860834662415,
+          18.402165000000053
+        ]
+      },
+      "properties": {
+        "name": "Abha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.8607621332998,
+          18.114015049500125
+        ]
+      },
+      "properties": {
+        "name": "Ahad Rifaydah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.277730786284636,
+          19.272350100000125
+        ]
+      },
+      "properties": {
+        "name": "Al-Namas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.59467673930132,
+          18.33796800000013
+        ]
+      },
+      "properties": {
+        "name": "Al Birk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.50031899241006,
+          18.03125010050016
+        ]
+      },
+      "properties": {
+        "name": "Al Harjah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.9668163873519,
+          19.145275050000066
+        ]
+      },
+      "properties": {
+        "name": "Al Majardah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.96211763916283,
+          19.719327401000157
+        ]
+      },
+      "properties": {
+        "name": "Balqarn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.826558247337715,
+          18.902350000000098
+        ]
+      },
+      "properties": {
+        "name": "Bareq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.551421901428625,
+          19.792485649500122
+        ]
+      },
+      "properties": {
+        "name": "Bisha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.816731394051885,
+          18.634990050000113
+        ]
+      },
+      "properties": {
+        "name": "Khamis Mushayt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.91419255580215,
+          18.365580000000108
+        ]
+      },
+      "properties": {
+        "name": "Muhayil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.212002538429346,
+          18.104000004500136
+        ]
+      },
+      "properties": {
+        "name": "Rijal Alma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.09320676810078,
+          17.99000509950008
+        ]
+      },
+      "properties": {
+        "name": "Sarat Ubaida"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.20034016453614,
+          19.01477895000008
+        ]
+      },
+      "properties": {
+        "name": "Tanomah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.298417200828794,
+          18.845685550500036
+        ]
+      },
+      "properties": {
+        "name": "Tarib"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.53090186059897,
+          19.527935100500002
+        ]
+      },
+      "properties": {
+        "name": "Tathlith"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.457221386285525,
+          17.620129349500047
+        ]
+      },
+      "properties": {
+        "name": "Zahran Al-Janub"
+      }
+    }
+  ]
+}

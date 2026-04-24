@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<plugin>
+    <id>com.fr.plugin.wysiwyg.v11</id>
+    <name><![CDATA[FineVis数据可视化]]></name>
+    <active>yes</active>
+    <version>4.6.0</version>
+    <env-version>11.0~11.0</env-version>
+    <jartime>2023-11-14</jartime>
+    <vendor>finereport.chart</vendor>
+    <main-package>com</main-package>
+    <function-points>
+        <function-point>26</function-point>
+        <function-point>27</function-point>
+        <function-point>47</function-point>
+        <function-point>52</function-point>
+        <function-point>53</function-point>
+        <function-point>54</function-point>
+        <function-point>55</function-point>
+        <function-point>56</function-point>
+        <function-point>57</function-point>
+    </function-points>
+    <description><![CDATA[FineVis数据可视化工具（简称：fvs），满足PC/移动端驾驶舱、大屏看板、3D可视化需求]]></description>
+   <change-notes><![CDATA[
+    <p>[2026-01-08]<a>三维组件编辑场景相机参数面板粘贴替换和恢复默认视角操作支持撤销还原</a></p>
+    <p>[2025-12-22]<a>修复一些已知问题</a></p>
+    <p>[2025-12-10]<a>新增控件-级联选择</a></p>
+    <p>[2025-11-25]<a>修复一些已知问题</a></p>
+    <p>[2025-11-13]<a>新增模型优化工具；支持画布滚动加载；FVS查询面板内控件支持jsapi</a></p>
+    <p>[2025-10-24]<a>修复一些已知问题</a></p>
+    <p>[2025-10-11]<a>新增7个内置主题；三维数据图层初始化不再支持websocket；三维模型检测规则优化；三维依赖BJS版本升级</a></p>
+    <p>[2025-09-02]<a>修复一些已知问题</a></p>
+    <p>[2025-08-06]<a>转换工具支持frm重布局转化为fvs移动端流式布局，同时支持组件顺序的转换; 三维城市组件、三维自定义组件支持内部保存; </a></p>
+    <p>[2025-07-24]<a>修复一些已知问题</a></p>
+    <p>[2025-07-17]<a>选值切换后，支持自动清空被联动控件不在新选项中的已选值；三维场景tab全部功能支持撤销还原；三维网页链接/弹出框支持插入动态值；</a></p> 
+    <p>[2025-06-16]<a>三维自定义场景组件数据图层支持websocket数据来源；三维自定义场景和三维城市场景仅刷新数据变更为数据图层数据集支持设置刷新频率；三维自定义场景组件支持场景孪生功能；三维组件场景支持多个环境效果；三维新增模型检测功能；三维数据tab、模型动画管理以及三维城市配置面板支持撤销还原；组件报错界面优化；查询面板支持分页不同控件；FVS移动端流式布局PC转移动端成组引导；FVS移动端流式布局支持自动成组</a></p>
+    <p>[2025-05-14]<a>适配应用共享插件V2.2.0</a></p>
+    <p>[2025-04-29]<a>三维城市地面背景GIS底图配置优化；三维漫游动画配置优化；FVS模板编辑状态优化；FVS移动端流式布局体验优化；组件图层列表支持自动滚动</a></p>
+    <p>[2025-04-16]<a>修复一些已知问题</a></p>
+    <p>[2025-04-03]<a>三维新增公共视角的jsAPI；三维的相机设置项、部分环境设置项支持撤销还原；三维漫游动画视点规则优化；事件和动作支持右键复制；组件粘贴逻辑优化；组件支持创建副本；优化下拉框初始计算请求；组件层级移动、画布缩放到100%支持快捷键操作；查询面板日期区间的宽度变宽、快捷按钮显示不下自动换行；标题组件、时间组件支持竖直方向上的对齐方式设置；组件新建允许直接拖拽添加到画布外创建组件</a></p>
+    <p>[2025-03-21]<a>修复一些已知问题</a></p>
+    <p>[2025-03-11]<a>三维glb模型支持替换；模型节点重命名和显隐支持撤销还原；glb模型的属性配置支持撤销还原；新增日期区间控件；日期时间控件新增年、年-季格式；优化计算请求合并逻辑；富文本组件支持格式刷功能；富文本组件动态值支持使用图标；组件按住shift拖动任意控制点实现锁定比例缩放；组件按住shift直线平移；下拉框、按钮组选项支持排序；文件存放路径优化；网页链接/弹出框支持post请求方式；FRM移动端自适应支持转换到FVS；移动端图表/表格支持放大功能</a></p>
+    <p>[2025-02-21]<a>修复一些已知问题</a></p>
+    <p>[2025-01-24]<a>场景地图支持模板参数；修复一些已知问题</a></p>
+    <p>[2025-01-15]<a>修复一些已知问题</a></p>
+    <p>[2025-01-02]<a>FVS三维组件模型列表交互优化；组件支持单独显示；画布中组件支持锁定和解锁；组件选中逻辑优化；画布逻辑优化；主题管理逻辑变动；移动端表格支持懒加载；图片、在线视频、监控视频、网页框，网页链接/弹出框支持插入动态值</a></p>
+    <p>[2024-12-13]<a>修复一些已知问题</a></p>
+    <p>[2024-12-02]<a>FVS模板数据集支持快捷替换；移动端支持悬浮工具栏和导航定位功能</a></p>
+    <p>[2024-11-18]<a>修复一些已知问题</a></p>
+    <p>[2024-11-08]<a>修复一些已知问题</a></p>
+    <p>[2024-11-04]<a>支持FRM转FVS，增加取消组件悬停的api；优化FVS内置字体，优化分页栏缩略图，优化资源逻辑</a></p>
+    <p>[2024-10-21]<a>修复安全问题</a></p>
+    <p>[2024-10-11]<a>修复一些已知问题</a></p>
+    <p>[2024-09-18]<a>三维模型动画管理和应用优化；FVS组件交互事件优化；tab标签页支持重名；控件分类、合并；仪表板框架调整；移动端表格组件新增双指缩放配置项</a></p>
+    <p>[2024-08-30]<a>修复一些已知问题</a></p>
+    <p>[2024-08-19]<a>移动端支持流式布局、Tab组件默认不开启自动轮播</a></p>
+    <p>[2024-08-16]<a>修复安全问题</a></p>
+    <p>[2024-08-12]<a>修复一些已知问题</a></p>
+    <p>[2024-08-04]<a>修复安全问题；适配FR11.0.29版本安全改动</a></p>
+    <p>[2024-07-24]<a>修复安全问题</a></p>
+    <p>[2024-07-23]<a>修复一些已知问题</a></p>
+    <p>[2024-07-09]<a>合并计算请求；优化移动端图表交互样式、移动端网页框弹出内容在外层显示等功能</a></p>
+    <p>[2024-07-02]<a>优化复用资源中心交互</a></p>
+    <p>[2024-06-24]<a>修复一些已知问题</a></p>
+    <p>[2024-06-23]<a>支持性能模式预览模板；移动端查询面板支持顶部式样式；表格动态参数不刷新整个页面；控件拆分绑定参数和组件名称；修复一些已知问题</a></p>
+    <p>[2024-06-14]<a>修复一些已知问题</a></p>
+    <p>[2024-06-07]<a>支持配置模板和组件加载效果；新增扩展组件；标题和富文本支持动态值设置；图片增加更多色彩调整项：饱和度、对比度、亮度；三维组件支持仅刷新数据</a></p>
+    <p>[2024-05-22]<a>修复一些已知问题</a></p>
+    <p>[2024-04-30]<a>支持移动端TAB关闭切换动画、TAB懒计算、FVS模板初始化计算缓存；新增FVS主题管理功能；优化PC端移动端弹窗交互；</a></p>
+    <p>[2024-04-15]<a>移动端APP接口优化；修复一些已知问题</a></p>
+    <p>[2024-04-01]<a>数据集名称修改后FVS组件联动修改；单选按钮组图文按钮补充删除功能；使用ws替换http,支持同时播放多个监控；FVS组件报错提示优化；FVS移动端工具栏支持收藏；</a></p>
+    <p>[2024-03-18]<a>三维城市组件增加雾的开关配置项；优化图表存储方式，优化相机panningSensibility逻辑，优化三维视角绑定的模型选中逻辑</a></p>
+    <p>[2024-03-04]<a>三维组件抗锯齿的msaa默认开启，视角设置绑定模型交互优化；新增模板页、tab、表格的页相关JSAPI</a></p>
+    <p>[2024-02-04]<a>悬浮暂停逻辑修改；修复一些已知问题</a></p>
+    <p>[2024-01-30]<a>修复外部参数传参不生效的问题</a></p>
+    <p>[2024-01-22]<a>FVS支持定时调度，轮播器改造为tab组件，增加查询按钮，三维glb使用indexedDB缓存；优化三维自定义视角、漫游动画；部分功能重构</a></p>
+    <p>[2024-01-09]<a>修复三维背景问题和三维空场景无法保存问题</a></p>
+    <p>[2024-01-02]<a>新增组件显隐事件，新增控件查询面板；优化三维组件标签和预警效果，优化编辑器列表交互，图片、视频素材支持预览；修复模板损坏问题</a></p>
+    <p>[2023-12-18]<a>新增绝对画布组件；我的资源标签支持保留；扩展日期&单复选下拉框控件样式</a></p>
+    <p>[2023-12-04]<a>新增时间组件；自动播放/旋转类功能支持暂停；画布中组件支持按图层层级选中；三维场景支持添加相机视角；三维组件内支持设置相机的垂直角度和缩放限制</a></p>
+    <p>[2023-11-21]<a>支持分页设置隐藏/显示、画布全屏模式；新增桌面端移动端布局切换；三维模型的移动、旋转、缩放操作支持撤销还原；三维模型操作能力增强；修复一些已知问题</a></p>
+    <p>[2023-11-06]<a>三维城市建筑生成优化；本地视频检测优化；showDialogAPI支持宽高百分比设置；字体组件支持搜索；支持双击尺寸热区创建可视化看板；部分性能优化；修复一些已知问题</a></p>
+    <p>[2023-10-23]<a>FVS图表支持单独导出，组件控件支持边框线、控件支持字符样式，移动端适配视图树和下拉树，showDialog接口支持配置牵引线，增加获取组件位置API，增加自定义模型跟随弹窗API；优化三维标签性能、三维城市瓦片地图，优化分页复制粘贴；解决跑马灯已知BUG</a></p>
+    <p>[2023-09-27]<a>支持三维背景；支持根据数据源变动刷新组件；多选类控件支持设置不允许全选；模板预览支持导航；页面加载支持背景色；图表组件支持绑定单元格数据；表格支持导出jsapi；支持FVS模板URL后参数导出和JSAPI导出pdf、pptx、png；优化三维组件功能结构；优化模型上传管理；优化弹出框样式；优化FVS轮播器tab样式</a></p>
+    <p>[2023-09-15]<a>修复场景地图跳转页面接口不生效等问题</a></p>
+    <p>[2023-09-08]<a>完善轮播三维组合地图十段线绘制,修复一些已知问题</a></p>
+    <p>[2023-08-28]<a>修复轮播器按钮位置问题</a></p>
+    <p>[2023-08-25]<a>支持跨模板复制组件或分页时复制各种资源、支持三维场景内自定义漫游动画、支持图表组件绑定单元格数据、支持导出扩展图表组件、支持模型批量上传、轮播组件支持懒加载；合并配置项到FVS模板设置中</a></p>
+    <p>[2023-08-14]<a>三维城市geojson上传限制优化；新增模板exitFullscreen接口；部分组件支持开启降级渲染；跑马灯支持单元格图表</a></p>
+    <p>[2023-08-04]<a>修复安全问题</a></p>
+    <p>[2023-07-31]<a>新增模板数据预警、表格组件放大、下拉树和视图树控件等功能；模板预览支持框选放大；资源中心在线zip支持下载到本地；优化组件角标逻辑</a></p>
+    <p>[2023-07-14]<a>支持移动端预览、三维组件（除Unity）新增帧率检测，流畅渲染模式、监控视频支持RTSP和RTMP协议、模板新增水印设置、表格支持setValue、网页框组件支持和页面进行通信；优化closeDialog接口</a></p>
+    <p>[2023-07-03]<a>优化geojson检测规则；新增数据图层相关接口：subscribeMarkerData、updateMarkerData；网页链接、弹出框，监控视频支持插入公式；模板支持导出</a></p>
+    <p>[2023-06-16]<a>优化三维组件的数据标签渲染，新增表格排序功能，FVS分页跳转支持传递参数、标题组件支持getValueJSAPI，三维城市和自定义模型组件新增仅刷新数据API</a></p>
+    <p>[2023-06-02]<a>优化场景地图自动简化逻辑，支持图表组件部分JSAPI, 分页支持跨模板复制粘贴，开放FRM应用版本管理入口，优化FTP预览机制，修复一些已知问题</a></p>
+    <p>[2023-05-22]<a>修复tomcat预览模板报错</a></p>
+    <p>[2023-05-19]<a>设计器支持打开多个FVS模板；支持remoteEvaluate API；优化三维模型运动API、聚焦API；三维模型环境反射默认关闭；控件数据字典弹窗改为前端实现</a></p>
+    <p>[2023-05-05]<a>修复jquery兼容问题</a></p>
+    <p>[2023-04-27]<a>新增fvs超链在平台内新页签打开、网页框传参支持动态值、组件复制保留组件之间的动态关系、默认翻页效果JSAPI；优化Unity组件资源不合理提示</a></p>
+    <p>[2023-04-14]<a>新增三维组件模型控制JSAPI、跑马灯产品化；FVS组件支持alt快速复制；删除组件监控刷新loading</a></p>
+    <p>[2023-03-31]<a>新增画布辅助线；新增表格组分翻页JSAPI；快捷键粘贴优化；修复一些已知问题</a></p>
+    <p>[2023-03-17]<a>新增三维时间体系、双向铺满自适应提示；优化三维模型发光设计、组件复制粘贴逻辑；支持83版本chrome浏览器</a></p>
+    <p>[2023-03-10]<a>新增离屏控制功能</a></p>
+    <p>[2023-03-03]<a>修复一些已知问题</a></p>
+    <p>[2023-02-17]<a>新增资源复用、支持模型和光源选中、支持FRM的扩展图表复制粘贴到FVS</a></p>
+    <p>[2023-01-13]<a>新增三维滤镜、支持FRM的表格和图表组件复制粘贴到FVS；优化色彩区间元件</a></p>
+    <p>[2023-01-09]<a>修改三维城市简约风格效果的BUG</a></p>
+    <p>[2022-12-29]<a>自定义模型组件新增动态地面效果，表格组件支持分页和导出，控件筛选对三维组件生效；优化自定义模型环境、光源阴影效果</a></p>
+    <p>[2022-12-12]<a>新增商用免费字体、支持tab块场景</a></p>
+    <p>[2022-11-28]<a>优化文件选中和hover样式，新增版本兼容提示</a></p>
+    <p>[2022-11-14]<a>优化组件未编辑时的默认效果，refresh接口支持传参</a></p>
+    <p>[2022-11-1]<a>新增模板关闭按钮，新增导出内置数据集模板功能，新增模板加载动画，优化自定义模型场景列表结构</a></p>
+    <p>[2022-10-17]<a>Unity组件支持多场景</a></p>
+    <p>[2022-9-28]<a>修改lic注册功能</a></p>
+    <p>[2022-9-27]<a>新增预览时支持组件隐藏、对齐了新前端FRM的JSAPI、双向铺满自适应等功能</a></p>
+    <p>[2022-9-23]<a>修复偶发重启后编辑器中展示空白的bug</a></p>
+    <p>[2022-9-13]<a>新增fvs表格支持当前决策报表对象、fvs模板支持定时刷新等功能</a></p>
+    <p>[2022-8-31]<a>修复轮播图表轮播间隔不准确和兼容问题 </a></p>
+    <p>[2022-8-29]<a>三维组件新增线框风格动画、优化了组件面板和input_number控件、富文本支持垂直居中等功能</a></p>
+    <p>[2022-8-15]<a>优化了组件lic报错、三维组件复制逻辑、三维组件位移工具等功能</a></p>
+    <p>[2022-8-1]<a>新增unity组件、优化geojson和glb模型限制等功能</a></p>
+    <p>[2022-7-20]<a>修复表格中图表字体自适应问题</a></p>
+    <p>[2022-7-15]<a>丰富组件、标题等样式，优化了三维组件的交互</a></p>
+    <p>[2022-7-8]<a>新增控件、网页链接/弹出框支持选择当前目录模板等功能，优化了三维组件的性能</a></p>
+    <p>[2022-6-1]<a>修复快速保存导致内容丢失、自适应兼容、多模型渲染等问题</a></p>
+    <p>[2022-5-24]<a>新增三维城市标签的富文本自定义功能和标签预警功能</a></p>
+    <p>[2022-4-22]<a>修复场景地图标签显示不全和图表默认配色不对的问题</a></p>
+    <p>[2022-4-15]<a>优化了fvs模版读写的逻辑，升级了使用的chrome内核版本</a></p>
+	 <p>[2022-2-28]<a>国际化更新</a></p>
+    <p>[2022-3-14]<a>修复自定义模型组件数据图层只配置一个字段引起的问题</a></p>
+    <p>[2022-3-8]<a>修复地图边界无法选择模板参数，高分辨率下无法将组件置于最左侧等问题</a></p>
+    <p>[2022-1-20]<a>修复初次启动时表格组件报错没有权限，jdk11图表配置界面错位等问题</a></p>
+    <p>[2022-1-12]<a>新增自定义模型组件，fvs组件支持跨模板复用</a></p>
+    <p>[2021-12-9]<a>修复网页链接全屏问题、优化三维城市建筑</a></p>
+    <p>[2021-12-6]<a>修复cpt组件概率性内容丢失的问题</a></p>
+    <p>[2021-12-3]<a>修复弹出框全屏、会话超时无请求时模板报错等问题</a></p>
+    <p>[2021-11-19]<a>新增弹出框、js控制显示隐藏三维城市图层等功能,平台预览适配</a></p>
+    <p>[2021-11-03]<a>修复组件动画设置下拉框无法弹出的问题</a></p>
+    <p>[2021-11-02]<a>修复点击撤销会导致cpt内容丢失等问题</a></p>
+    <p>[2021-10-22]<a>修复在没有网络连接的情况下，不显示编辑器icon的问题</a></p>
+    <p>[2021-10-16]<a>适配10.0，发布大屏编辑器模板插件</a></p>
+    <p>[2021-11-19]<a>新增弹出框、js控制三维城市图层显示隐藏等功能</a></p>
+    <p>[2021-11-15]<a>FVS插件适配11.0</a></p>
+    ]]></change-notes>
+
+    <prefer-packages>
+        <prefer-package>org.h2.*</prefer-package>
+        <prefer-package>okhttp3.*</prefer-package>
+        <prefer-package>okio.*</prefer-package>
+    </prefer-packages>
+
+    <function-recorder class="com.fr.plugin.wysiwyg.DuchampTemplate"/>
+
+    <lifecycle-monitor class="com.fr.plugin.wysiwyg.PluginLifecycleMonitor"/>
+
+    <extra-core>
+        <IOFileAttrMark class="com.fr.plugin.wysiwyg.version.TemplateVersionAttrMark"/>
+        <LocaleFinder class="com.fr.plugin.wysiwyg.locale.DesignerLocaleFinder"/>
+        <LocaleFinder class="com.fr.plugin.wysiwyg.locale.LocaleFinder"/>
+        <LocaleFinder class="com.fr.plugin.wysiwyg.reuse.locale.ReuseLocaleFinder"/>
+        <LocaleFinder class="com.fr.plugin.wysiwyg.chart.locale.EChartFinder"/>
+        <LocaleFinder class="com.fr.plugin.transform.locale.LocaleFinder"/>
+        <DSModifyProvider class="com.fr.plugin.wysiwyg.web.compute.DuchampEditDSModify"/>
+
+        <!--应用复用相关的扩展点-->
+        <LocaleFinder class="com.fvs.plugin.app.reuse.locale.AppShareLocaleFinder"/>
+
+    </extra-core>
+    <extra-decision>
+        <ControllerRegisterProvider class="com.fr.plugin.wysiwyg.web.controller.ControllerRegister"/>
+        <SystemOptionProvider class="com.fr.plugin.transform.web.TransformToolOption"/>
+        <Preview class="com.fr.plugin.wysiwyg.web.preview.FvsPreview"/>
+    </extra-decision>
+
+    <extra-report>
+        <ReportSupportedFileProvider class="com.fr.plugin.wysiwyg.report.ReportSupportDuchampFile"/>
+        <ExportOperateProvider class="com.fr.plugin.wysiwyg.web.export.DuchampChartExportOperate"/>
+    </extra-report>
+
+    <extra-designer>
+        <MenuHandler class="com.fr.plugin.wysiwyg.menu.DuchampTemplateMenuHandler"/>
+        <MenuHandler class="com.fr.plugin.wysiwyg.menu.reuse.UpdateReuseResourceMenuHandler"/>
+        <MenuHandler class="com.fr.plugin.wysiwyg.menu.theme.ThemeManagerMenuHandler"/>
+        <DesignerApp class="com.fr.plugin.wysiwyg.report.DuchampApp"/>
+        <MenuHandler class="com.fr.plugin.wysiwyg.menu.DuchampLoadEventMenuHandler"/>
+        <ReportSupportedFileUIProvider class="com.fr.plugin.wysiwyg.report.DuchampSupportedFileUIImpl"/>
+        <DefaultValueAdjustProvider class="com.fr.plugin.wysiwyg.report.DuchampDefaultValueAdjustImpl"/>
+
+    </extra-designer>
+
+    <extra-chart>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.u3d.geoland.UGeoLandChartType"
+                           chartID="DUCHAMP_UGeoLandChart" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.globe.bar3D.Bar3DOnGlobeChartType"
+                           chartID="MAP_ECHARTS_BAR_3D_ON_GLOBE" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.globe.scatter3D.Scatter3DOnGlobeChartType"
+                           chartID="MAP_ECHARTS_SCATTER_3D_ON_GLOBE" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.globe.lines3D.Lines3DOnGlobeChartType"
+                           chartID="MAP_ECHARTS_LINES_3D_ON_GLOBE" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.map.slideshowmap.SlideShowMapChartType"
+                           chartID="SLIDE_SHOW_MAP" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.map.groupmap.GroupMapChartType"
+                           chartID="GROUP_MAP" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.meter.MeterChartType"
+                           chartID="METER_LUMOS" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.fluid.FluidChartType"
+                           chartID="WATER_FLOW" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.pixelgrid.PixelGridChartType"
+                           chartID="PIXEL_GRID" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.kpi.KPI1ChartType"
+                           chartID="KPI_CARD_SHINE" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.kpi.KPI2ChartType"
+                           chartID="KPI_CARD_ELECTRON" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.particlecounter.ParticleCounterChartType"
+                           chartID="PARTICLE_COUNTER_CHART" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.time.TimeGearChartType"
+                           chartID="TIME_CHART_GEAR" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.column.arccolumn.ArcColumnChartType"
+                           chartID="ARC_COLUMN_CHART" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.column.shapecolumn.ShapeColumnChartType"
+                           chartID="SHAPE_COLUMN_CHART" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.column.carouselbar.CarouselBarChartType"
+                           chartID="CAROUSEL_BAR_CHART" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.pie.carouselpie.CarouselPieChartType"
+                           chartID="CAROUSEL_PIE_CHART" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.catalog.CatalogChartType"
+                           chartID="CATALOG_GEAR" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.wisdomtree.WisdomTreeElectronChartType"
+                           chartID="WISDOM_TREE_ELECTRON" showInDesigner="false"/>
+        <ChartTypeProvider class="com.fr.plugin.wysiwyg.chart.wisdomtree.WisdomTreeModelChartType"
+                           chartID="WISDOM_TREE_MODEL" showInDesigner="false"/>
+
+    </extra-chart>
+
+    <extra-chart-designer>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.u3d.designer.geoland.UGeoLandChartTypeUI"
+                             chartID="DUCHAMP_UGeoLandChart"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.globe.Bar3DOnGlobeChartTypeUI"
+                             chartID="MAP_ECHARTS_BAR_3D_ON_GLOBE"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.globe.Scatter3DOnGlobeChartTypeUI"
+                             chartID="MAP_ECHARTS_SCATTER_3D_ON_GLOBE"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.globe.Lines3DOnGlobeChartTypeUI"
+                             chartID="MAP_ECHARTS_LINES_3D_ON_GLOBE"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.slideshowmap.SlideShowMapChartTypeUI"
+                             chartID="SLIDE_SHOW_MAP"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.groupmap.GroupMapChartTypeUI"
+                             chartID="GROUP_MAP"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.meter.MeterChartTypeUI"
+                             chartID="METER_LUMOS"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.fluid.FluidChartTypeUI"
+                             chartID="WATER_FLOW"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.pixelgrid.PixelGridChartTypeUI"
+                             chartID="PIXEL_GRID"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.kpi.KPI1ChartTypeUI"
+                             chartID="KPI_CARD_SHINE"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.kpi.KPI2ChartTypeUI"
+                             chartID="KPI_CARD_ELECTRON"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.particlecounter.ParticleCounterChartTypeUI"
+                             chartID="PARTICLE_COUNTER_CHART"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.time.TimeGearChartTypeUI"
+                             chartID="TIME_CHART_GEAR"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.arccolumn.ArcColumnChartTypeUI"
+                             chartID="ARC_COLUMN_CHART"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.shapecolumn.ShapeColumnChartTypeUI"
+                             chartID="SHAPE_COLUMN_CHART"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.carouselbar.CarouselBarChartTypeUI"
+                             chartID="CAROUSEL_BAR_CHART"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.pie.carouselpie.CarouselPieChartTypeUI"
+                             chartID="CAROUSEL_PIE_CHART"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.catalog.CatalogChartTypeUI"
+                             chartID="CATALOG_GEAR"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.wisdomtree.WisdomTreeElectronChartTypeUI"
+                             chartID="WISDOM_TREE_ELECTRON"/>
+        <ChartTypeUIProvider class="com.fr.plugin.wysiwyg.chart.designer.wisdomtree.WisdomTreeModelChartTypeUI"
+                             chartID="WISDOM_TREE_MODEL"/>
+    </extra-chart-designer>
+  <plugin-xml-i18n resource="plugin-com.fr.plugin.wysiwyg.v11-" location="com.fr.plugin.wysiwyg.designer.i18n">
+      <name key="Plugin-Xml-I18n-FineVis_Name"/>
+      <description key="Plugin-Xml-I18n-FineVis_Description"/>
+      <change-notes key="Plugin-Xml-I18n-FineVis_Change_Notes"/>
+    </plugin-xml-i18n>
+
+</plugin>

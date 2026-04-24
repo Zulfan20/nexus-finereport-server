@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.51927669992106,
+          29.67192999950015
+        ]
+      },
+      "properties": {
+        "name": "Duma al-Jandal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79963909357831,
+          31.102966150500123
+        ]
+      },
+      "properties": {
+        "name": "Qurayyat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.686300276802115,
+          30.24786489950006
+        ]
+      },
+      "properties": {
+        "name": "Sakaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.24891752679999,
+          29.968832500500127
+        ]
+      },
+      "properties": {
+        "name": "Tubarjal"
+      }
+    }
+  ]
+}

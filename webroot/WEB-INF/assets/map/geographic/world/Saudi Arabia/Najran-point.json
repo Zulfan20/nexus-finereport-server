@@ -1,0 +1,96 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.73868544858411,
+          17.844870100000037
+        ]
+      },
+      "properties": {
+        "name": "Badr Al Janub"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.043565380791975,
+          17.751555100000132
+        ]
+      },
+      "properties": {
+        "name": "Hubuna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.28855599475638,
+          17.870829950500138
+        ]
+      },
+      "properties": {
+        "name": "Khubash"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.249468366137705,
+          17.622520550500184
+        ]
+      },
+      "properties": {
+        "name": "Najran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.975445389992544,
+          18.138874449500065
+        ]
+      },
+      "properties": {
+        "name": "Sharurah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.8270312664457,
+          18.229045099500098
+        ]
+      },
+      "properties": {
+        "name": "Thar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.101371966769435,
+          18.816065100000117
+        ]
+      },
+      "properties": {
+        "name": "Yadamah"
+      }
+    }
+  ]
+}

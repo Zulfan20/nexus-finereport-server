@@ -1,0 +1,3356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkBook xmlVersion="20211223" releaseVersion="11.5.0">
+<TableDataMap>
+<TableData name="ds_info" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[Workcode,,.,,Name,,.,,Sex,,.,,Birthday,,.,,NativePlace,,.,,LeaderCode,,.,,InJstiDate]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[1GIn^8kdOmoM*P$"g[\k'8n=T%!<6m/M/P7r=\_-1@rq:'YH17o?rOi3=QCZeJK/@=98I~
+]]></RowData>
+</TableData>
+<TableData name="ds_study" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[StudyDate,,.,,StudyType,,.,,SchoolRecord,,.,,School,,.,,Professional]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[D9bES_CuOTiH9I(>bH0iU:=4hY&:6E(rFpc[#%I(MRPMU(D^7?rf:+_5Qs5Rg)=@)_8`#)30
+kAPaR%:`1^5[?LcQ*mC9O5$,W"c@*5_?(8n'm&j;esQpeoimeY\_PSC-6IpV0B<DYc[Cg\@@
+'Oef\35c.SdUlN9*&6/M([?utLW9iXW~
+]]></RowData>
+</TableData>
+<TableData name="ds_work" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[OnDutyDate,,.,,Company,,.,,Position]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[NR,9F_E\Y8i&Z.@/JZe40acL+U1b)?p8_?6M=/3++g5fXCrGJIC$&pFC9<aZ0F$:.=gCM_)A
+rm3$OmHZdSE?:%j_X)jLaGeR-\R2?=:a;@j4M!Y#0N%+]ADrG'XHgcnta]ABTHC0KCd0=HH4a^
+'oJ\0s7X'`pXVZ3)?f9uI#3S#F(4.6`4`tpLJtp]A9Q,Fj5WuiV]A9bafT-G]Ap,OKg!T!r~
+]]></RowData>
+</TableData>
+<TableData name="ds_title" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[TitleType,,.,,TitleName,,.,,SetDate]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[$cssA8`^@Uc-+<a;K0lRccf$V/`QCpbUZC=W`1\%;(saZ1^!d~
+]]></RowData>
+</TableData>
+<TableData name="ds_training" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[TrainingContent,,.,,TrainingDate,,.,,Trainer,,.,,TrainingPlace]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[FjeNTdkD=<n?_^#HX^C&l.?:[g>5Af&41)(*15*BO>lkkZK0/+dW"2'GWhXOo`p>/)(lubo#
+a2qGGh/Z#p6Q8-qlE"Z\9-[`juM1:19,NWJ!X+=VQmT%c7'+<t=6A+cN.?!c`<&7Dnm0?\9:
+qa'chsF(L:>i>q=0GCl71>I:=TDhHaeYM>QS(lu_An3UbJ_TIZkCnF>GFd99Y>mO#.Y6u7B)
+s7InX@^+,,pCKQ@3)FD8[8[BmaoX?#]AB/4F4PYq<Nu*6@FA;^Y/c$kCXU7R2oUA;IGr>9,)"
+:\06@Em@Sa$"fnOtUr$=0FB'TrD+tqUiP:=\1CQphA(lbH>#5>55)E6tGH0&^aK6pR'^ne:X
+\pq$cUCEtWU`YFlJT&KC^qr'1D4m4sn;nT[*<dt,bI^`aTZX5Ml5/cE-\@\/ASEXRjsJklV4
+,"DcY%S^BSeG;3Ycd(6<.Z6(G=M1dI%;OXZ%;l-__C.mU.L)NansL7bk>in=H+dWAFO;C-i*
+Edj&e0AdmgtZ(iTk8eR#1+AZ^3"]A)&W5'gFAkD;q7Sd':NEZIh5R;P8+Jl8V<.]AI.]A$`I:/N
+AB0!VOgc@FK(\Z2VX2@dd&OD`*#KPhWG<=,!Bu6*r~
+]]></RowData>
+</TableData>
+<TableData name="ds_praise" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[PraiseName,,.,,PraiseItem,,.,,PraiseDate,,.,,PraiseLevel,,.,,PraiseOrder,,.,,CertificateCode,,.,,InOrOut]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[F%S#:;$b97btV2W/5IfhiInF@;N!?[o/M.3Miok1N-#bm$k,ijh(jn=M?A_kX&:qe$phrjY9
+^M(0/3\3~
+]]></RowData>
+</TableData>
+<TableData name="ds_specialissue" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[IssueName,,.,,IssueNo,,.,,Inventer,,.,,ApplyDate,,.,,NoticeDate]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[F%a^b.S\,c#Y6L<bq%a00]AXe1cV7-V:T<Ds/57cL/l==P;(saZ1u\(!bUZC=WeBq;!<~
+]]></RowData>
+</TableData>
+<TableData name="ds_paper" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[PaperName,,.,,PublishJournal,,.,,PublishDate,,.,,Author]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[SWhB?g-?(dcf?PI!'-jGk0P=ikW"b9N6P&BW\%W%H=_9-$,0stDqZS<(-I-SQ^X-<N:d"C:X
+Zn+'siUQ>nA).1$jGB+BsHgB*h4hZ=_uZ.4?O!WR/N7U$[F<:j,.')9iPV*O'7[k-0i%0m\_
+cKCAR(p#4*Shm`@-1LU_0A]At'*_k<,)lRkb?>AB2NR1o.n2h;$(1o(>X7G2a(777@a[Hn';%
+GQ,$.YC"+;,=\+%;t,K2b@AmNS>G4%:G^qdE]A`+<kk6d)@s&ckp.,((]A0b7%JZ;_k]AQo`>uJ
+YEL@L-"K:IPD2,3(j#aXQ#aO*ujZPU"=eE2WF!/1WD5=NE[cC?hncNX9!,,Pu.DAr)2dFS]A9
+>o5+Maa9(Wl1kiiP+F61"X]AKc?f`/!F\.1X*PT"Q@ZNBr[*qf6dFD$1ppX,U[o,`6?MutLe-
+mWRF'#EHrXCdpBo;ep;GY="%J&VpST!Ejlm*KR-a91D9)X.kn7lK\Tf1E+If~
+]]></RowData>
+</TableData>
+<TableData name="ds_book" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[BookName,,.,,Press,,.,,PublishDate,,.,,ExcuteDate,,.,,Editor]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[4j(#:!\k)`d(+Xg&#aLr%^$9_,)D#,HaM`?`)P0\rk;-f&)M-1`5?!j/bgN4Pa:8Jik,oh,]A
+KT(2.p2MTGG')ecT/<=_IT,$.T(lk-tf.kAS2A7\b&4,oAFSL2i^VYse1J%u%^N(B~
+]]></RowData>
+</TableData>
+<TableData name="ds_academic" class="com.fr.data.impl.EmbeddedTableData">
+<Desensitizations desensitizeOpen="false"/>
+<Parameters/>
+<DSName>
+<![CDATA[null]]></DSName>
+<ColumnNames>
+<![CDATA[MeetingName,,.,,MeetingTheme,,.,,Organizer,,.,,MeetingDate,,.,,MeetingPlace]]></ColumnNames>
+<ColumnTypes>
+<![CDATA[java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String]]></ColumnTypes>
+<RowData ColumnTypes="java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String">
+<![CDATA[KojVU_E\ZfcfHV<jJb!g#c?BF,fTs2i'FoUmB@T^1M5<oE:Yr74eKYAM4jCSD)48'^>ClH13
+l1G@#X<+D)=$7JmfMU(2J2&,Pu.2Mf++U)\;?%(tr]ATKtQ;7PO,lQVGYrH0WIQH%/5KKdc#I
+;a9BEa4CM*le7//+#ZR.:,)1qZ63e9kYdJeX#Wa+pf?Cp,N74@AD7lW1.g)T4cF0Ud3016!T
+*'NJN6qN!4"qUiHJhhKM=,mS'3W@0,qZ?T8$f%\KO]A8(YE.!VN\(.S37KVUVK?@LU^755@6D
+!+)NVu\Qfl^BZGlJe\g(O)V.<0K;p$LQg&)EdSJ[+HlL=dgZ'XY=0s"??eJP/_)SNWg^XPsd
+2sS*X~
+]]></RowData>
+</TableData>
+</TableDataMap>
+<ReportWebAttr>
+<ServerPrinter/>
+<WebPageContent>
+<ToolBars>
+<ToolBarManager>
+<Location>
+<Embed position="1"/>
+</Location>
+<ToolBar>
+<Widget class="com.fr.report.web.button.page.First">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('ReportServerP-First')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[first]]></IconName>
+</Widget>
+<Widget class="com.fr.report.web.button.page.Previous">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('ReportServerP-Previous')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[previous]]></IconName>
+</Widget>
+<Widget class="com.fr.report.web.button.page.PageNavi">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="-1.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+</Widget>
+<Widget class="com.fr.report.web.button.page.Next">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('ReportServerP-Next')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[next]]></IconName>
+</Widget>
+<Widget class="com.fr.report.web.button.page.Last">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('ReportServerP-Last')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[last]]></IconName>
+</Widget>
+<Widget class="com.fr.report.web.button.Print">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Print')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[print]]></IconName>
+<PrintButtons/>
+</Widget>
+<Widget class="com.fr.report.web.button.Export">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Export')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[export]]></IconName>
+<Buttons pdf="true" excelP="false" excelO="true" excelS="true" word="true" image="true" html="true"/>
+</Widget>
+</ToolBar>
+</ToolBarManager>
+</ToolBars>
+<WebPage isPage="true" showAsImage="false" autoScale="false" tdHeavy="false" pageFixedRow="false" pageFixedRowCount="30"/>
+</WebPageContent>
+<WebViewContent>
+<ToolBars>
+<ToolBarManager>
+<Location>
+<Embed position="1"/>
+</Location>
+<ToolBar>
+<Widget class="com.fr.report.web.button.Print">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Print')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[print]]></IconName>
+<PrintButtons/>
+</Widget>
+<Widget class="com.fr.report.web.button.Export">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Export')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[export]]></IconName>
+<Buttons pdf="true" excelP="true" excelO="true" excelS="true" word="true" image="true" html="true"/>
+</Widget>
+</ToolBar>
+</ToolBarManager>
+</ToolBars>
+<SortFuncCheck check="true"/>
+<ConditionFuncCheck check="true"/>
+<ListFuncCheck check="true"/>
+</WebViewContent>
+<WebWriteContent>
+<ToolBars>
+<ToolBarManager>
+<Location>
+<Embed position="1"/>
+</Location>
+<ToolBar>
+<Widget class="com.fr.report.web.button.Print">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Print')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[print]]></IconName>
+<PrintButtons/>
+</Widget>
+<Widget class="com.fr.report.web.button.Export">
+<WidgetAttr aspectRatioLocked="false" aspectRatioBackup="0.0" description="">
+<MobileBookMark useBookMark="false" bookMarkName="" frozen="false" index="-1" oldWidgetName=""/>
+<PrivilegeControl/>
+</WidgetAttr>
+<Text>
+<![CDATA[${i18n('Export')}]]></Text>
+<Hotkeys>
+<![CDATA[]]></Hotkeys>
+<IconName>
+<![CDATA[export]]></IconName>
+<Buttons pdf="true" excelP="true" excelO="true" excelS="true" word="true" image="true" html="true"/>
+</Widget>
+</ToolBar>
+</ToolBarManager>
+</ToolBars>
+<EditRowColor setColor="false"/>
+<WebWrite SheetPosition="3"/>
+<RptLocation isShowAtLeft="true"/>
+<UnloadCheck/>
+<ShowWidgets/>
+<OtherAttr autoStash="false"/>
+</WebWriteContent>
+<Background name="ImageBackground" layout="1"/>
+</ReportWebAttr>
+<ElementCaseMobileAttr>
+<ElementCaseMobileAttrProvider horizontal="1" vertical="1" zoom="true" refresh="false" isUseHTML="false" isMobileCanvasSize="false" appearRefresh="false" allowFullScreen="false" allowDoubleClickOrZoom="true" functionalWhenUnactivated="false"/>
+</ElementCaseMobileAttr>
+<Report class="com.fr.report.worksheet.WorkSheet" name="sheet1">
+<ReportPageAttr>
+<HR F="0" T="2"/>
+<FR/>
+<HC/>
+<FC/>
+<USE REPEAT="false" PAGE="false" WRITE="false"/>
+</ReportPageAttr>
+<ColumnPrivilegeControl/>
+<RowPrivilegeControl/>
+<RowHeight defaultValue="723900">
+<![CDATA[2887578,144378,0,979200,979200,1728000,419100,1728000,228600,952500,952500,1051200,1051200,1051200,457200,952500,952500,936000,936000,936000,457200,952500,952500,979200,979200,457200,979200,979200,979200,979200,979200,495300,979200,979200,979200,979200,979200,533400,979200,979200,979200,979200,979200,979200,533400,979200,979200,979200,979200,979200,419100,979200,979200,979200,979200,979200,457200,979200,979200,979200,979200,979200,979200,533400,723900]]></RowHeight>
+<ColumnWidth defaultValue="2743200">
+<![CDATA[182880,822960,243840,1889760,1857375,2057400,2743200,1981200,2895600,1752600,3320715,1010652,2743200]]></ColumnWidth>
+<CellElementList>
+<C c="0" r="0" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="0" cs="5" s="1">
+<O t="XMLable" class="com.fr.general.ImageWithSuffix">
+<FineImage fm="png" imageId="__ImageCache__91D226DD7037F1D912433200A3D171BF">
+<IM>
+<![CDATA[lO<9(kN.ld@UNU%p%320!n(_3fSP4i84q44N+-1&Z1`9Z%&oWcG-5c8<<j,FC<aEnm!=F'Fr
+.6b^**<)a[O3!\DWLm*0)B)kQ"-)*!'c9Q4peIR\unIj7fRTT4H!6F\2Vol<Pnfs#U%'1+0s
+j9?T(KL2AJs(cW4S)Al#A%_OhZBC>eFmqhtAh6$KOBXRI#0-a]Aehj$EEY+>Rio#o#Om)u6Om
+p@$7ZU8GdesY[iqu8g5QLAYGq<c;e=\"sgO(98gg&M*-<7\tjmkm^$lV\`LDFenk-RV]AZUiT
+f%R#@M-DoZsLC#_+6IqaZ8L$`G\ileLlOpR_"H$B8Q9'rGk2d!.Rh&p]AiL$-pNNB7P4k"$K?
+na8=agf2Oe$<4SnW)'8Qmon2s2YE[+q+G%k(FDVrb?<%t]ASM8WT#&*re&S=4g9)m0Io,#Lo^
+)(pq(Ie8O$?h=rbR'nb=8]A$7[=?V2^_\!kJ+ajU6a,0).Cc.Z0)A"SSR?lea[E-QWbH:kBVY
+K@T:=-In:90<t(SM\fN`dPj3AOFje`/=-\-V]A/+qcGpMbIalE6B6`*<H"1=>(eA)!fi%NqNc
+']AgPn$=Dpo=ED+Q:tTJ5,3Y[^I9bpO$u_#R>ieimp4NaGk"0n3m@q7fe]AmEAYT"&fr@0/kCq
+H4oH-6\21<Ch3Fd3tbifqn/1OSDIX_&;Z)aX]Alg>p[qd+8F$9h'Gfg2rnh;S=\EcU/MD)]AjP
+kItl`C#--se`WLQ6cNc/_-Qrgn&H\H[CeWNYN/X$m-GY;nhDFXn<heDm>pDe^+CE*AS\@0kP
+NsshJ9,2B?Y2Ngh[tn[6$78C[mQ>POoT<?<C4!ba(A%fk'[<,8\C1Q>NY'7G3hs9kG8:PP9"
+%CjjtcI#(:ra6LY@[4L!9anJ`3R]AGKW.:&9$U["%-7j-(Td$&8AO,e+<#uC7hgsZupCT$mRj
+l$jO8\;ljTkYg6`d[-nYM4)cXqob#b3"D-qf9T[-$/3SmAKYR`"OL]AaNK!FF?Q\!8$1r_kc-
+3s`>jesE$d47S(AT=DiQSSne<frhUGO@j_H3B\'42;mWi$%pJ<!;-sLS\a^VF2kT+:q7Es&;
+Bl:DI/cE9OVpgUKkX-lW2k@5H%]Aa>jXqgkX`iZ,j[Fs/TLM_I6'D_@[1:d&s]AG'2H&:8M66!
+cS7N0LE?T3>:Hf'><1IWkRVDgS"`\@kVeW?"d9H?S!)Q-\$20&lTrW5R0;a\lobkC),;os%]A
+GoTA@8987f\00J#o*-B=`>Oq@JlLbO_AZq?M\iJC#gEalC6#XDJ>hd?eTYF^hfWN.E3ZH__\
+M"oXGV+/6AY[o*HQUoc\GtAr,s?l);1D]Ae=P-dl4t%?N9+qM*=$N$o:'jVp~
+]]></IM>
+</FineImage>
+</O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="0" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="0" cs="4" s="2">
+<O>
+<![CDATA[Personal Files]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="1" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="1" cs="10" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="2" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="2" cs="10" s="3">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="3" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Basic Information]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="3" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="3" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="3" cs="5" s="6">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="4" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="4" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="4" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="4" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="4" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="4" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="4" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="5" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="5" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="5" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="5" s="10">
+<O>
+<![CDATA[No.]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="5" cs="2" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="LeaderCode"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="6" r="5" s="12">
+<O>
+<![CDATA[Name]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="5" cs="2" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="Name"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="9" r="5" s="12">
+<O>
+<![CDATA[Gender]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="5" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="Sex"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="0" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="6" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="7" s="0">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="7" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="7" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="7" s="10">
+<O>
+<![CDATA[Native Place]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="7" cs="2" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="NativePlace"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="6" r="7" s="12">
+<O>
+<![CDATA[Age]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="7" cs="2" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="Birthday"/>
+<Condition class="com.fr.data.condition.ListCondition"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Result>
+<![CDATA[IF(ISNULL($$$),'',DATEDIF(TODATE($$$),TODAY(),'Y'))]]></Result>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="9" r="7" s="12">
+<O>
+<![CDATA[Length of Service]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="7" s="11">
+<O t="DSColumn">
+<Attributes dsName="ds_info" columnName="InJstiDate"/>
+<Condition class="com.fr.data.condition.ListCondition"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Result>
+<![CDATA[ROUND(IF(ISNULL($$$),'',DATEDIF(TODATE($$$),TODAY(),'M'))/12,1)]]></Result>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="0" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="8" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="9" cs="4" rs="2" s="13">
+<O>
+<![CDATA[Educational Background]]></O>
+<PrivilegeControl/>
+<HighlightList>
+<Highlight class="com.fr.report.cell.cellattr.highlight.DefaultHighlight">
+<Name>
+<![CDATA[Condition Attribute1]]></Name>
+<Condition class="com.fr.data.condition.FormulaCondition">
+<Formula>
+<![CDATA[len(D12) = 0]]></Formula>
+</Condition>
+<HighlightAction class="com.fr.report.cell.cellattr.highlight.RowHeightHighlightAction"/>
+</Highlight>
+</HighlightList>
+<Expand/>
+</C>
+<C c="4" r="9" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="9" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="9" cs="5" s="6">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="10" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="10" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="10" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="10" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="10" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="10" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="10" s="8">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="11" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="11" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="11" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="11" cs="4" s="15">
+<O t="DSColumn">
+<Attributes dsName="ds_study" columnName="StudyDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper">
+<Attr divideMode="1"/>
+</RG>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<HighlightList>
+<Highlight class="com.fr.report.cell.cellattr.highlight.DefaultHighlight">
+<Name>
+<![CDATA[Row Height]]></Name>
+<Condition class="com.fr.data.condition.FormulaCondition">
+<Formula>
+<![CDATA[len(D12) = 0]]></Formula>
+</Condition>
+<HighlightAction class="com.fr.report.cell.cellattr.highlight.RowHeightHighlightAction"/>
+</Highlight>
+</HighlightList>
+<Expand dir="0"/>
+</C>
+<C c="7" r="11" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="11" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="11" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="11" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="12" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="12" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="12" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="12" cs="4" s="16">
+<O t="DSColumn">
+<Attributes dsName="ds_study" columnName="Professional"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+<cellSortAttr/>
+</O>
+<PrivilegeControl/>
+<HighlightList>
+<Highlight class="com.fr.report.cell.cellattr.highlight.DefaultHighlight">
+<Name>
+<![CDATA[Condition Attribute1]]></Name>
+<Condition class="com.fr.data.condition.FormulaCondition">
+<Formula>
+<![CDATA[len(D12) = 0]]></Formula>
+</Condition>
+<HighlightAction class="com.fr.report.cell.cellattr.highlight.RowHeightHighlightAction"/>
+</Highlight>
+</HighlightList>
+<Expand dir="0" leftParentDefault="false" left="D12"/>
+</C>
+<C c="7" r="12" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="12" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="12" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="12" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="13" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="13" s="9">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="13" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="13" cs="3" s="16">
+<O t="DSColumn">
+<Attributes dsName="ds_study" columnName="School"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper">
+<Attr divideMode="1"/>
+</RG>
+<Parameters/>
+<cellSortAttr/>
+</O>
+<PrivilegeControl/>
+<HighlightList>
+<Highlight class="com.fr.report.cell.cellattr.highlight.DefaultHighlight">
+<Name>
+<![CDATA[Condition Attribute1]]></Name>
+<Condition class="com.fr.data.condition.FormulaCondition">
+<Formula>
+<![CDATA[len(D12) = 0]]></Formula>
+</Condition>
+<HighlightAction class="com.fr.report.cell.cellattr.highlight.RowHeightHighlightAction"/>
+</Highlight>
+</HighlightList>
+<Expand dir="0" leftParentDefault="false" left="D12"/>
+</C>
+<C c="6" r="13" s="17">
+<O>
+<![CDATA[Degree]]></O>
+<PrivilegeControl/>
+<Expand leftParentDefault="false" left="D12"/>
+</C>
+<C c="7" r="13" cs="2" s="18">
+<O t="DSColumn">
+<Attributes dsName="ds_study" columnName="SchoolRecord"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper">
+<Attr divideMode="1"/>
+</RG>
+<Parameters/>
+<cellSortAttr/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D12"/>
+</C>
+<C c="9" r="13" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="13" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="14" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="14" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="15" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Work Experience]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="15" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="15" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="16" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="16" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="17" cs="4" s="20">
+<O t="DSColumn">
+<Attributes dsName="ds_work" columnName="OnDutyDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="17" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="17" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="18" cs="4" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_work" columnName="Company"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D18"/>
+</C>
+<C c="7" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="18" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="18" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="19" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_work" columnName="Position"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D18"/>
+</C>
+<C c="5" r="19" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="19" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="19" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="19" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="20" s="14">
+<PrivilegeControl/>
+<Expand leftParentDefault="false" left="D18"/>
+</C>
+<C c="4" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="20" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="20" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="21" cs="4" rs="2" s="23">
+<O>
+<![CDATA[Professional Title]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="21" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="21" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="22" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="22" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="23" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_title" columnName="TitleType"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="5" r="23" cs="2" s="24">
+<O t="DSColumn">
+<Attributes dsName="ds_title" columnName="TitleName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="23" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="23" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="24" cs="2" s="21">
+<O>
+<![CDATA[Date Obtained]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="24" cs="2" s="25">
+<O t="DSColumn">
+<Attributes dsName="ds_title" columnName="SetDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D24"/>
+</C>
+<C c="7" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="24" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="24" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="25" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="25" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="26" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Training Record]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="26" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="26" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="27" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="27" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="28" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="28" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="28" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="28" cs="7" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_training" columnName="TrainingContent"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="10" r="28" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="29" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="29" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="29" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="29" cs="4" s="20">
+<O t="DSColumn">
+<Attributes dsName="ds_training" columnName="TrainingDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D29"/>
+</C>
+<C c="7" r="29" cs="2" s="17">
+<O t="DSColumn">
+<Attributes dsName="ds_training" columnName="Trainer"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D29"/>
+</C>
+<C c="9" r="29" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="29" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="30" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="30" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="30" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="30" cs="7" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_training" columnName="TrainingPlace"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D29"/>
+</C>
+<C c="10" r="30" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="31" s="14">
+<PrivilegeControl/>
+<Expand leftParentDefault="false" left="D29"/>
+</C>
+<C c="4" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="31" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="31" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="32" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Honors]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="32" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="32" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="33" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="33" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="34" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_praise" columnName="PraiseItem"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="5" r="34" cs="2" s="24">
+<O t="DSColumn">
+<Attributes dsName="ds_praise" columnName="PraiseName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+<cellSortAttr/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="34" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="34" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="35" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_praise" columnName="PraiseLevel"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D35"/>
+</C>
+<C c="5" r="35" s="24">
+<O t="DSColumn">
+<Attributes dsName="ds_praise" columnName="InOrOut"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D35"/>
+</C>
+<C c="6" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="35" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="35" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="36" cs="2" s="21">
+<O>
+<![CDATA[Date of Award]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="36" cs="2" s="25">
+<O t="DSColumn">
+<Attributes dsName="ds_praise" columnName="PraiseDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D35"/>
+</C>
+<C c="7" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="36" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="36" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="37" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="37" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="38" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Patent]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="38" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="38" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="39" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="39" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="40" cs="2" s="16">
+<O t="DSColumn">
+<Attributes dsName="ds_specialissue" columnName="IssueNo"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="5" r="40" cs="2" s="24">
+<O t="DSColumn">
+<Attributes dsName="ds_specialissue" columnName="IssueName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="40" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="40" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="41" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_specialissue" columnName="Inventer"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D41"/>
+</C>
+<C c="5" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="41" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="41" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="42" cs="2" s="21">
+<O>
+<![CDATA[Filing Date]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="42" cs="2" s="25">
+<O t="DSColumn">
+<Attributes dsName="ds_specialissue" columnName="ApplyDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="42" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="42" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="43" cs="2" s="21">
+<O>
+<![CDATA[Grant Date]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="43" cs="2" s="25">
+<O t="DSColumn">
+<Attributes dsName="ds_specialissue" columnName="NoticeDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="43" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="43" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="44" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="44" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="45" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Academic Paper]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="45" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="45" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="46" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="46" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="47" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="47" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="47" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="47" cs="8" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_paper" columnName="PaperName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="0" r="48" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="48" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="48" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="48" cs="4" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_paper" columnName="PublishJournal"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D48"/>
+</C>
+<C c="7" r="48" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="48" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="48" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="48" s="26">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="49" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="49" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="49" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="49" cs="2" s="20">
+<O t="DSColumn">
+<Attributes dsName="ds_paper" columnName="PublishDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D48"/>
+</C>
+<C c="5" r="49" cs="2" s="17">
+<O t="DSColumn">
+<Attributes dsName="ds_paper" columnName="Author"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D48"/>
+</C>
+<C c="7" r="49" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="49" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="49" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="49" s="26">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="50" s="14">
+<PrivilegeControl/>
+<Expand leftParentDefault="false" left="D48"/>
+</C>
+<C c="4" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="50" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="50" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="51" cs="4" rs="2" s="4">
+<O>
+<![CDATA[Writing]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="51" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="51" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="52" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="52" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="53" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="53" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="53" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="53" cs="7" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_book" columnName="BookName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="10" r="53" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="54" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="54" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="54" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="54" cs="3" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_book" columnName="Press"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D54"/>
+</C>
+<C c="6" r="54" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="54" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="54" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="54" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="54" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="55" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="55" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="55" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="55" cs="2" s="20">
+<O t="DSColumn">
+<Attributes dsName="ds_book" columnName="PublishDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D54"/>
+</C>
+<C c="5" r="55" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="55" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="55" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="55" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="55" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="55" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="56" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="56" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="57" cs="4" rs="2" s="13">
+<O>
+<![CDATA[Academic Conference]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="57" s="19">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="57" s="5">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="58" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="58" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="59" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="59" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="59" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="59" cs="4" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_academic" columnName="MeetingName"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+<cellSortAttr/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0"/>
+</C>
+<C c="7" r="59" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="59" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="59" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="59" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="60" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="60" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="60" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="60" cs="4" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_academic" columnName="MeetingTheme"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D60"/>
+</C>
+<C c="7" r="60" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="8" r="60" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="9" r="60" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="60" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="61" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="61" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="61" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="61" cs="2" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_academic" columnName="Organizer"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D60"/>
+</C>
+<C c="5" r="61" cs="4" s="27">
+<O t="DSColumn">
+<Attributes dsName="ds_academic" columnName="MeetingDate"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D60"/>
+</C>
+<C c="9" r="61" s="22">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="10" r="61" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="62" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="62" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="62" s="14">
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="62" cs="7" s="21">
+<O t="DSColumn">
+<Attributes dsName="ds_academic" columnName="MeetingPlace"/>
+<Complex/>
+<RG class="com.fr.report.cell.cellattr.core.group.FunctionGrouper"/>
+<Parameters/>
+</O>
+<PrivilegeControl/>
+<Expand dir="0" leftParentDefault="false" left="D60"/>
+</C>
+<C c="10" r="62" s="7">
+<PrivilegeControl/>
+<Expand/>
+</C>
+</CellElementList>
+<ReportAttrSet>
+<ReportSettings headerHeight="0" footerHeight="864000">
+<PaperSetting>
+<PaperSize width="20563200" height="36576000"/>
+<Margin top="1440000" left="288000" bottom="1440000" right="288000"/>
+</PaperSetting>
+<FollowingTheme background="false"/>
+<Background name="ColorBackground">
+<color>
+<FineColor color="-1" hor="-1" ver="-1"/>
+</color>
+</Background>
+</ReportSettings>
+<Header reportPageType="0">
+<Background name="NullBackground"/>
+<LeftList/>
+<CenterList/>
+<RightList/>
+</Header>
+<Footer reportPageType="0">
+<Background name="NullBackground"/>
+<LeftList/>
+<CenterList>
+<HFElement className="com.fr.base.headerfooter.FormulaHFElement">
+<FRFont name="SimSun" style="0" size="72"/>
+<Formula content="&quot;Page &quot; + $$page_number + &quot;/&quot; + $$totalPage_number" text="Page 1/100"/>
+</HFElement>
+</CenterList>
+<RightList/>
+</Footer>
+</ReportAttrSet>
+<WorkSheetAttr/>
+<PrivilegeControl/>
+</Report>
+<ReportParameterAttr>
+<Attributes showWindow="true" delayPlaying="true" windowPosition="1" align="0" useParamsTemplate="false" currentIndex="0"/>
+<PWTitle>
+<![CDATA[Parameter]]></PWTitle>
+</ReportParameterAttr>
+<StyleList>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei UI" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="4">
+<FRFont name="SimSun" style="0" size="72"/>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="4" imageLayout="1">
+<FRFont name="Microsoft YaHei UI" style="0" size="104">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei UI" style="1" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="88">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom style="1">
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei UI" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom style="1">
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top style="1">
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="simhei" style="0" size="72"/>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="SimSun" style="1" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom style="2">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="1" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom style="5">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="80">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="2" imageLayout="1" paddingLeft="10">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left style="5">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style horizontal_alignment="2" imageLayout="1" paddingLeft="10">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left style="5">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style horizontal_alignment="2" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom style="1">
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-3355444" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1" paddingLeft="10">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left style="5">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1" paddingLeft="10">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left style="5">
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style horizontal_alignment="0" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-13421773" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+<Style imageLayout="1">
+<FRFont name="SimSun" style="0" size="72">
+<foreground>
+<FineColor color="-14474461" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+<Style imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="72">
+<foreground>
+<FineColor color="-6710887" hor="-1" ver="-1"/>
+</foreground>
+</FRFont>
+<Background name="NullBackground"/>
+<Border>
+<Top>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Top>
+<Bottom>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Bottom>
+<Left>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Left>
+<Right>
+<color>
+<FineColor color="-14635547" hor="-1" ver="-1"/>
+</color>
+</Right>
+</Border>
+</Style>
+</StyleList>
+<DesensitizationList/>
+<DesignerVersion DesignerVersion="LAA"/>
+<PreviewType PreviewType="0"/>
+<TemplateThemeAttrMark class="com.fr.base.iofile.attr.TemplateThemeAttrMark">
+<TemplateThemeAttrMark name="Compatible Theme" dark="false"/>
+</TemplateThemeAttrMark>
+<ForkIdAttrMark class="com.fr.base.iofile.attr.ForkIdAttrMark">
+<ForkIdAttrMark forkId="5fcf2a79-82ae-49dc-93bf-db1a429412d1"/>
+</ForkIdAttrMark>
+<TemplateIdAttMark class="com.fr.base.iofile.attr.TemplateIdAttrMark">
+<TemplateIdAttMark TemplateId="5fcf2a79-82ae-49dc-93bf-db1a429412d1"/>
+</TemplateIdAttMark>
+</WorkBook>

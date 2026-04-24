@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.70162163048825,
+          25.481252500000068
+        ]
+      },
+      "properties": {
+        "name": "Umm al-Qaywayn"
+      }
+    }
+  ]
+}

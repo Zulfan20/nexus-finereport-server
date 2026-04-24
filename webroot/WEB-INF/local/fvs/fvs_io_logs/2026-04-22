@@ -1,0 +1,41 @@
+[15:58:13] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/Template2.fvs
+[15:58:14] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. getSyncState error: 
+[15:58:21] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because before open tpl
+[15:58:21] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:21] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 80 ms
+[15:58:21] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:21] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[15:58:21] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. end open fvs: reportlets/Template2.fvs
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. getSyncState error: 
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because before open tpl
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 30 ms
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. resource not exist, zip path is reportlets/Template2.fvs, resource name is auth.license 
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. getSyncState error: 
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because before open tpl
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 39 ms
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:24] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. resource not exist, zip path is reportlets/Template2.fvs, resource name is auth.license 
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. getSyncState error: 
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because before open tpl
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 17 ms
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:58:28] ServerStarter-59-worker-1[ZIP IO]: tpl path is reportlets/Template2.fvs. resource not exist, zip path is reportlets/Template2.fvs, resource name is auth.license 
+[15:58:52] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. start whenClose: reportlets/Template2.fvs
+[15:58:52] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because when close tpl
+[15:58:53] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. end whenClose: reportlets/Template2.fvs
+[17:55:44] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/10. FVS Dashboard.fvs
+[17:55:44] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/10. FVS Dashboard.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/10. FVS Dashboard.fvs
+[17:55:44] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/10. FVS Dashboard.fvs. writeFolder assets/fvs/edit_cache/10. FVS Dashboard.fvs spend time 52 ms
+[17:55:44] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/10. FVS Dashboard.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/10. FVS Dashboard.fvs,  timestamp is 1775629925783
+[17:55:44] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/10. FVS Dashboard.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/10. FVS Dashboard.fvs
+[17:55:44] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/10. FVS Dashboard.fvs. end open fvs: reportlets/10. FVS Dashboard.fvs
+[18:26:47] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/10. FVS Dashboard.fvs. start whenClose: reportlets/10. FVS Dashboard.fvs
+[18:26:47] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/10. FVS Dashboard.fvs. delete invalid cache: assets/fvs/edit_cache/10. FVS Dashboard.fvs success because when close tpl
+[18:26:48] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/10. FVS Dashboard.fvs. end whenClose: reportlets/10. FVS Dashboard.fvs

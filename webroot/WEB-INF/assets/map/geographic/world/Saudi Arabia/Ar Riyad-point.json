@@ -1,0 +1,317 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.944187104692304,
+          23.901493049500004
+        ]
+      },
+      "properties": {
+        "name": "Ad Dilam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.41537536626474,
+          24.8676899000001
+        ]
+      },
+      "properties": {
+        "name": "Ad Diriyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.15766283076198,
+          24.634484900000047
+        ]
+      },
+      "properties": {
+        "name": "Ad Duwadimi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.78284468629123,
+          23.57596500050016
+        ]
+      },
+      "properties": {
+        "name": "Afif"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.74516439571124,
+          22.087635100500137
+        ]
+      },
+      "properties": {
+        "name": "Al Aflaj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.90416555102937,
+          25.940349900000086
+        ]
+      },
+      "properties": {
+        "name": "Al Ghat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.02116085416317,
+          23.40452010000007
+        ]
+      },
+      "properties": {
+        "name": "Al Hariq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.68334070351063,
+          23.82838010050017
+        ]
+      },
+      "properties": {
+        "name": "Al Kharj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.77654668638651,
+          26.53901489900008
+        ]
+      },
+      "properties": {
+        "name": "Al Majmaah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.25041579157611,
+          24.103925100000083
+        ]
+      },
+      "properties": {
+        "name": "Al Muzahimiyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.23868136816645,
+          23.299475099500086
+        ]
+      },
+      "properties": {
+        "name": "Al Quwayiyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.28582708983657,
+          23.09084115050007
+        ]
+      },
+      "properties": {
+        "name": "Ar Rayn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.598113483965115,
+          20.341440100500108
+        ]
+      },
+      "properties": {
+        "name": "As Sulayyil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.489004060804845,
+          26.035900000500135
+        ]
+      },
+      "properties": {
+        "name": "Ash Shimasiyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.69676245222797,
+          26.49173990050008
+        ]
+      },
+      "properties": {
+        "name": "Az Zulfi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.04884241649357,
+          24.669639900000107
+        ]
+      },
+      "properties": {
+        "name": "Duruma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.66438448513857,
+          23.269860100000074
+        ]
+      },
+      "properties": {
+        "name": "Hawtat Bani Tamim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.32248543774667,
+          25.230994249500014
+        ]
+      },
+      "properties": {
+        "name": "Huraymila"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.44754009074657,
+          24.83215490000015
+        ]
+      },
+      "properties": {
+        "name": "Marat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.17623447885748,
+          24.74385490000006
+        ]
+      },
+      "properties": {
+        "name": "Riyadh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.05449832597508,
+          25.80215989950011
+        ]
+      },
+      "properties": {
+        "name": "Rumah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.240477342537204,
+          25.370304901000083
+        ]
+      },
+      "properties": {
+        "name": "Shaqra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.99597123931118,
+          25.489944900000154
+        ]
+      },
+      "properties": {
+        "name": "Thadiq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.398541506105104,
+          20.929900100500078
+        ]
+      },
+      "properties": {
+        "name": "Wadi Ad Dawasir"
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.32958886456018,
+          25.280932341000067
+        ]
+      },
+      "properties": {
+        "name": "Sector 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.43988265683547,
+          25.244772911000155
+        ]
+      },
+      "properties": {
+        "name": "Sector 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.247411080666936,
+          25.15874958100008
+        ]
+      },
+      "properties": {
+        "name": "Sector 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.39194539783391,
+          25.200800896500084
+        ]
+      },
+      "properties": {
+        "name": "Sector 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.077962250378675,
+          24.934751511000087
+        ]
+      },
+      "properties": {
+        "name": "Sector 5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.29636828161951,
+          25.079751014000067
+        ]
+      },
+      "properties": {
+        "name": "Sector 6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.597236401670855,
+          25.098802566500098
+        ]
+      },
+      "properties": {
+        "name": "Sector 7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.58302966961271,
+          24.962226868000016
+        ]
+      },
+      "properties": {
+        "name": "Sector 8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.36870599659786,
+          24.86324405700006
+        ]
+      },
+      "properties": {
+        "name": "Sector 9"
+      }
+    }
+  ]
+}

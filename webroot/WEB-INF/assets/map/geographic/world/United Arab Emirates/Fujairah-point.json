@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.265078839024575,
+          25.151202202000064
+        ]
+      },
+      "properties": {
+        "name": "Central"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.236674465087205,
+          25.43415169000008
+        ]
+      },
+      "properties": {
+        "name": "North"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.30943448875678,
+          24.928065258500055
+        ]
+      },
+      "properties": {
+        "name": "South"
+      }
+    }
+  ]
+}

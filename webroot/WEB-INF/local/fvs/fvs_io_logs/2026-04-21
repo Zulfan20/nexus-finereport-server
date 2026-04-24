@@ -1,0 +1,53 @@
+[11:25:45] AWT-EventQueue-0[FVS Template]: tpl path is Template1. start create fvs: Template1
+[11:25:45] AWT-EventQueue-0[FVS Template]: tpl path is Template1. write resource: store.json
+[11:25:45] AWT-EventQueue-0[ZIP IO]: tpl path is Template1. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/5ccc9e56-1eea-46d1-b763-1d677113e475.fvs,  timestamp is 1776741945501
+[11:25:45] AWT-EventQueue-0[FVS Template]: tpl path is Template1. write resource: editor.tpl
+[11:25:45] AWT-EventQueue-0[FVS Template]: tpl path is Template1. end create fvs: Template1
+[11:25:45] AWT-EventQueue-0[ZIP IO]: tpl path is Template1. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/5ccc9e56-1eea-46d1-b763-1d677113e475.fvs,  timestamp is 1776741945505
+[14:53:08] AWT-EventQueue-0[FVS Template]: tpl path is Template2. start create fvs: Template2
+[14:53:08] AWT-EventQueue-0[FVS Template]: tpl path is Template2. write resource: store.json
+[14:53:08] AWT-EventQueue-0[ZIP IO]: tpl path is Template2. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754388166
+[14:53:08] AWT-EventQueue-0[FVS Template]: tpl path is Template2. write resource: editor.tpl
+[14:53:08] AWT-EventQueue-0[ZIP IO]: tpl path is Template2. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754388169
+[14:53:08] AWT-EventQueue-0[FVS Template]: tpl path is Template2. end create fvs: Template2
+[14:53:23] Render Thread: 71a63d35-b7e1-4a22-b654-f07cf550ea4c[FVS Template]: write resource: store.json
+[14:53:23] Render Thread: 71a63d35-b7e1-4a22-b654-f07cf550ea4c[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754403876
+[14:53:23] Render Thread: 71a63d35-b7e1-4a22-b654-f07cf550ea4c[FVS Template]: write resource: editor.tpl
+[14:53:23] Render Thread: 71a63d35-b7e1-4a22-b654-f07cf550ea4c[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754403877
+[14:53:35] http-nio-8075-exec-1_1776754415657_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs[FVS Template]: tpl path is b36e7bcb-06e7-4183-a1a4-c27c1da75fa2_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs. write resource: 8e454560-ee5e-403e-a0b9-e0aec5fe8c5e.chart
+[14:53:35] http-nio-8075-exec-1_1776754415657_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs[ZIP IO]: tpl path is b36e7bcb-06e7-4183-a1a4-c27c1da75fa2_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754415667
+[14:53:35] http-nio-8075-exec-4_1776754415819_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs[FVS Template]: tpl path is b36e7bcb-06e7-4183-a1a4-c27c1da75fa2_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs. write resource: 8e454560-ee5e-403e-a0b9-e0aec5fe8c5e.chart
+[14:53:35] http-nio-8075-exec-4_1776754415819_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs[ZIP IO]: tpl path is b36e7bcb-06e7-4183-a1a4-c27c1da75fa2_assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776754415851
+[15:07:28] AWT-EventQueue-0[FVS Template]: tpl path is Template3. start create fvs: Template3
+[15:07:28] AWT-EventQueue-0[FVS Template]: tpl path is Template3. write resource: store.json
+[15:07:28] AWT-EventQueue-0[ZIP IO]: tpl path is Template3. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/47293dbb-d8a1-4967-9e90-6517d39c536b.fvs,  timestamp is 1776755248098
+[15:07:28] AWT-EventQueue-0[FVS Template]: tpl path is Template3. write resource: editor.tpl
+[15:07:28] AWT-EventQueue-0[ZIP IO]: tpl path is Template3. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/47293dbb-d8a1-4967-9e90-6517d39c536b.fvs,  timestamp is 1776755248101
+[15:07:28] AWT-EventQueue-0[FVS Template]: tpl path is Template3. end create fvs: Template3
+[15:07:31] AWT-EventQueue-0[FVS Template]: tpl path is Template3. start whenClose: Template3
+[15:07:32] AWT-EventQueue-0[FVS Template]: tpl path is Template3. end whenClose: Template3
+[15:12:07] AbstractJSCallJavaBridge.pasteFiles-173-worker-1[FVS Template]: write resource: __from__reuse__/1a60d97f-417d-42d2-a55d-527b6537bfa9.png
+[15:12:07] AbstractJSCallJavaBridge.pasteFiles-173-worker-1[FVS Template]: write resource: __from__reuse__/1a60d97f-417d-42d2-a55d-527b6537bfa9.png
+[15:12:07] AbstractJSCallJavaBridge.pasteFiles-173-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776755527044
+[19:08:18] AWT-EventQueue-0[FVS Template]: start fvs save: from assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs to reportlets/Template2.fvs; isSaveAs: false; isInitial: true
+[19:08:18] AWT-EventQueue-0[FVS Template]: start deleteUnusedResource: reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[FVS Template]: end deleteUnusedResource: reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[FVS Template]: delete resource: precomputeAttributes.json
+[19:08:18] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776769698063
+[19:08:18] AWT-EventQueue-0[FVS Template]: write resource: store.json
+[19:08:18] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776769698070
+[19:08:18] AWT-EventQueue-0[FVS Template]: write resource: editor.tpl
+[19:08:18] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776769698076
+[19:08:18] AWT-EventQueue-0[FVS Template]: write resource: precomputeAttributes.json
+[19:08:18] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs,  timestamp is 1776769698092
+[19:08:18] AWT-EventQueue-0[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. cache dir contains 6 files, cache path is assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. cache assets/fvs/initial_temp/fc955fbe-3eb7-4dde-b218-973168887598.fvs to temp.fvs spend time 29 ms
+[19:08:18] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. temp.fvs to reportlets/Template2.fvs spend time 35 ms
+[19:08:18] AWT-EventQueue-0[FVS Template]: end fvs save: reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 17 ms
+[19:08:18] AWT-EventQueue-0[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[19:08:18] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[19:08:18] AWT-EventQueue-0[FVS Template]: fvs reloadUrl: http://localhost:8075/webroot/decision/view/duchamp?viewlet=reportlets%252FTemplate2.fvs&isEdit=true&isAbsolutePath=false&fr_locale=en_US

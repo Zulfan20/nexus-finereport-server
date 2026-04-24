@@ -1,0 +1,1888 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GroupList xmlVersion="20211223" releaseVersion="11.5.0">
+<Group name="Default Group">
+<ElementCaseModule filename="KPI Card_Single.9619cc6a-3d02-49e8-9b7a-eddb1a80303b.reu">
+<id>
+<![CDATA[9619cc6a-3d02-49e8-9b7a-eddb1a80303b]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[KPI Card_Single]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1. The condition attribute is set for the background color of the value of the previous day/earlier year. Values greater than 0 display green, and values less than 0 display orange
+2. Tab bar hiding: tabpane> mobile terminal is the setting, uncheck the display title, check the support sliding switch and rounded corner indicator]]></guideInfo>
+<width>
+<![CDATA[500]]></width>
+<height>
+<![CDATA[320]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[KPI Card_Single.9619cc6a-3d02-49e8-9b7a-eddb1a80303b.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Detailed Report - Light Blue.ecd3fd9e-c9b9-48ed-b2dd-c47116180037.reu">
+<id>
+<![CDATA[ecd3fd9e-c9b9-48ed-b2dd-c47116180037]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Detailed Report - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Text and background color: #6bc4ff
+The data comes from the data set: Detailed report - sales
+Condition attributes of H4 cell, operator conditions can be adjusted according to actual needs]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[明细表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Detailed Report - Light Blue.ecd3fd9e-c9b9-48ed-b2dd-c47116180037.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Graphical Table_Dark.5b88f18c-c1b4-4060-ade3-84b9252e7b40.reu">
+<id>
+<![CDATA[5b88f18c-c1b4-4060-ade3-84b9252e7b40]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Graphical Table_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[840]]></width>
+<height>
+<![CDATA[406]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[明细表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Graphical Table_Dark.5b88f18c-c1b4-4060-ade3-84b9252e7b40.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Dashboard Plaid Title.80507b02-b30f-47ff-a00e-3e8713863c42.reu">
+<id>
+<![CDATA[80507b02-b30f-47ff-a00e-3e8713863c42]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Dashboard Plaid Title]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[747]]></width>
+<height>
+<![CDATA[34]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Dashboard Plaid Title.80507b02-b30f-47ff-a00e-3e8713863c42.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Bar Chart - Light.f5ab4723-ec36-49c2-a9ae-5360d2ab9be5.reu">
+<id>
+<![CDATA[f5ab4723-ec36-49c2-a9ae-5360d2ab9be5]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Bar Chart - Light]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the Background color of body as #F4F5F7 and that of this component as #FFFFFF. 
+Note: This diagram uses JavaScript to customize the tooltip]]></guideInfo>
+<width>
+<![CDATA[453]]></width>
+<height>
+<![CDATA[363]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[柱形图/条形图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Bar Chart - Light.f5ab4723-ec36-49c2-a9ae-5360d2ab9be5.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Marquee Title.ee6b3c3d-5c29-446b-bb99-c457b59fa008.reu">
+<id>
+<![CDATA[ee6b3c3d-5c29-446b-bb99-c457b59fa008]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Marquee Title]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Change the background color of body to #F4F5F7.
+Change the dataset which is inserted to cell B2 and set B2 as no expansion.]]></guideInfo>
+<width>
+<![CDATA[966]]></width>
+<height>
+<![CDATA[322]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[综合应用]]></parentClassify>
+<childClassify>
+<![CDATA[标题头]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Marquee Title.ee6b3c3d-5c29-446b-bb99-c457b59fa008.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Drill-down Map_Light.bd44e700-e9d4-4bcd-8d37-3e1a0c8fa953.reu">
+<id>
+<![CDATA[bd44e700-e9d4-4bcd-8d37-3e1a0c8fa953]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Drill-down Map_Light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #F4F5F7.
+2) The component data comes from the data set: the number of employees in each region.
+3) Please modify Type>Basic>Map point range, zoom level and center point according to the content of the data.
+4) According to the actual data, the user needs to set the data to be specified separately for each level or summarized by the bottom data.
+5) The user needs to select the legend, modify the value of the color interval, and it will still take effect after canceling the display of the legend. The color matching in the legend takes precedence over the color matching in the series.
+6) The user should modify the format of the value of Style>Prompt according to the definition of the data.]]></guideInfo>
+<width>
+<![CDATA[574]]></width>
+<height>
+<![CDATA[388]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[地图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Drill-down Map_Light.bd44e700-e9d4-4bcd-8d37-3e1a0c8fa953.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Change Waterfall_Dark.0c13bf9c-d922-4418-9c4e-aaa46989eaa3.reu">
+<id>
+<![CDATA[0c13bf9c-d922-4418-9c4e-aaa46989eaa3]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Change Waterfall_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #00142E. The component background can be modified to the color #011D3D.
+2) Chart>Special Effects>Conditional Attributes, modify the chart color and column color.]]></guideInfo>
+<width>
+<![CDATA[450]]></width>
+<height>
+<![CDATA[300]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[柱形图/条形图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Change Waterfall_Dark.0c13bf9c-d922-4418-9c4e-aaa46989eaa3.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Graphical Table_light.538b882f-4bd6-4110-aad6-23eda4d3fe20.reu">
+<id>
+<![CDATA[538b882f-4bd6-4110-aad6-23eda4d3fe20]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Graphical Table_light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Large screen background color: #F4F5F7
+The data comes from the data set: market share
+The chart data is taken from the data in the cell on the left, if it is taken directly from the data set, it cannot be expanded
+The axis of the chart needs to be set to the maximum value, otherwise the range of the expanded chart will be different]]></guideInfo>
+<width>
+<![CDATA[745]]></width>
+<height>
+<![CDATA[475]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[明细表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Graphical Table_light.538b882f-4bd6-4110-aad6-23eda4d3fe20.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Matrix Diagram.a7a262c5-3783-426b-9506-65a465d58290.reu">
+<id>
+<![CDATA[a7a262c5-3783-426b-9506-65a465d58290]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Matrix Diagram]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #00142E. The component background can be modified to the color #011D3D.
+2) The JS event of the report block realizes the dark and light color effect of the matrix diagram.
+3) The JS event of the report block realizes the prompt box of the cell.]]></guideInfo>
+<width>
+<![CDATA[410]]></width>
+<height>
+<![CDATA[215]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Matrix Diagram.a7a262c5-3783-426b-9506-65a465d58290.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Bar Chart - Dark.5e475142-e486-4d2c-949c-35c0db0b8af9.reu">
+<id>
+<![CDATA[5e475142-e486-4d2c-949c-35c0db0b8af9]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Bar Chart - Dark]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the background color of body as #00142E.
+Note: JavaScript is used to customize the tooltip of the chart]]></guideInfo>
+<width>
+<![CDATA[457]]></width>
+<height>
+<![CDATA[284]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[柱形图/条形图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Bar Chart - Dark.5e475142-e486-4d2c-949c-35c0db0b8af9.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Rolling Title_Dark.ba239d3a-e547-49f6-844b-68fd5b27efca.reu">
+<id>
+<![CDATA[ba239d3a-e547-49f6-844b-68fd5b27efca]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Rolling Title_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[BG color: #00142E]]></guideInfo>
+<width>
+<![CDATA[916]]></width>
+<height>
+<![CDATA[133]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Rolling Title_Dark.ba239d3a-e547-49f6-844b-68fd5b27efca.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Dashboard Luminous Title.f81df275-3f62-4d69-847d-ee6add116452.reu">
+<id>
+<![CDATA[f81df275-3f62-4d69-847d-ee6add116452]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Dashboard Luminous Title]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #00142E. The component background can be modified to the color #011D3D.
+2) The JS event of the report block controls the lighting effect of the title, and the user can modify the code to adjust the size and color of the aperture.]]></guideInfo>
+<width>
+<![CDATA[588]]></width>
+<height>
+<![CDATA[116]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Dashboard Luminous Title.f81df275-3f62-4d69-847d-ee6add116452.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Basic Area Chart_light.424831ed-b0ca-4977-aae2-ae0a4b287d9d.reu">
+<id>
+<![CDATA[424831ed-b0ca-4977-aae2-ae0a4b287d9d]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Basic Area Chart_light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #F4F5F7
+Chart style>tip>text format needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[350]]></width>
+<height>
+<![CDATA[250]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[折线图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Basic Area Chart_light.424831ed-b0ca-4977-aae2-ae0a4b287d9d.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Change Waterfall Chart_light.4cefd5ad-5b02-4ed6-9a4d-52b63e71336d.reu">
+<id>
+<![CDATA[4cefd5ad-5b02-4ed6-9a4d-52b63e71336d]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Change Waterfall Chart_light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #F4F5F7. The component background can be modified to the color #FFFFFF.
+2) Chart>Special Effects>Conditional Attributes, modify the chart color and column color.]]></guideInfo>
+<width>
+<![CDATA[450]]></width>
+<height>
+<![CDATA[300]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[柱形图/条形图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Change Waterfall Chart_light.4cefd5ad-5b02-4ed6-9a4d-52b63e71336d.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Multi-layer Pie.d47fea3b-611f-4aef-9cbf-1ce29fa02e4e.reu">
+<id>
+<![CDATA[d47fea3b-611f-4aef-9cbf-1ce29fa02e4e]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Multi-layer Pie]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #F4F5F7]]></guideInfo>
+<width>
+<![CDATA[350]]></width>
+<height>
+<![CDATA[250]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[饼图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Multi-layer Pie.d47fea3b-611f-4aef-9cbf-1ce29fa02e4e.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Rose Pie Chart_Dark.4e45fd59-d021-4084-951f-9b3dd1c7bbb7.reu">
+<id>
+<![CDATA[4e45fd59-d021-4084-951f-9b3dd1c7bbb7]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Rose Pie Chart_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #00142E
+The format of chart style>label>text needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[350]]></width>
+<height>
+<![CDATA[250]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[饼图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Rose Pie Chart_Dark.4e45fd59-d021-4084-951f-9b3dd1c7bbb7.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Horizontal - Light.21987666-2867-4efd-b5d7-c85c95c073c2.reu">
+<id>
+<![CDATA[21987666-2867-4efd-b5d7-c85c95c073c2]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Horizontal - Light]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the background color of body as #F4F5F7.]]></guideInfo>
+<width>
+<![CDATA[650]]></width>
+<height>
+<![CDATA[299]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[其他图表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Horizontal - Light.21987666-2867-4efd-b5d7-c85c95c073c2.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="KPI Card - Blue.5bc96f9d-da73-45e8-b4f9-8cf039bf4158.reu">
+<id>
+<![CDATA[5bc96f9d-da73-45e8-b4f9-8cf039bf4158]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[KPI Card - Blue]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the background color of body as #F4F5F7.]]></guideInfo>
+<width>
+<![CDATA[259]]></width>
+<height>
+<![CDATA[143]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[综合应用]]></parentClassify>
+<childClassify>
+<![CDATA[指标卡]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[KPI Card - Blue.5bc96f9d-da73-45e8-b4f9-8cf039bf4158.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Column - Light Blue.2bde0ab5-3086-4a54-8f71-63314cd63e4d.reu">
+<id>
+<![CDATA[2bde0ab5-3086-4a54-8f71-63314cd63e4d]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Column - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Text color: #6bc4ff
+The component uses a data set: Column - sales increase]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[柱形图/条形图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Column - Light Blue.2bde0ab5-3086-4a54-8f71-63314cd63e4d.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Word Cloud_Dark.9a51ea95-1350-46a8-a428-ad12e099a0c2.reu">
+<id>
+<![CDATA[9a51ea95-1350-46a8-a428-ad12e099a0c2]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Word Cloud_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[525]]></width>
+<height>
+<![CDATA[338]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Word Cloud_Dark.9a51ea95-1350-46a8-a428-ad12e099a0c2.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Drill-down Map_Dark.4678c8e1-ca98-4e72-b1e9-c0babe2eac35.reu">
+<id>
+<![CDATA[4678c8e1-ca98-4e72-b1e9-c0babe2eac35]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Drill-down Map_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #00142E.
+2) The component data comes from the data set: the number of employees in each region.
+3) Please modify Type>Basic>Map point range, zoom level and center point according to the content of the data.
+4) According to the actual data, the user needs to set the data to be specified separately for each level or summarized by the bottom data.
+5) The user needs to select the legend, modify the value of the color interval, and it will still take effect after canceling the display of the legend. The color matching in the legend takes precedence over the color matching in the series.
+6) The user should modify the format of the value of Style>Prompt according to the definition of the data.]]></guideInfo>
+<width>
+<![CDATA[600]]></width>
+<height>
+<![CDATA[400]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[地图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Drill-down Map_Dark.4678c8e1-ca98-4e72-b1e9-c0babe2eac35.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="KPI Card_Multi.cdf09954-9256-4cb4-9062-5874db85fc48.reu">
+<id>
+<![CDATA[cdf09954-9256-4cb4-9062-5874db85fc48]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[KPI Card_Multi]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Conditional attributes are set for the value and icon of the previous day/beginning of the month: the value is greater than 0, the upward arrow is displayed, red; otherwise, the downward arrow is displayed, green]]></guideInfo>
+<width>
+<![CDATA[500]]></width>
+<height>
+<![CDATA[280]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[KPI Card_Multi.cdf09954-9256-4cb4-9062-5874db85fc48.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Point Map - Light Blue.3f529345-e99f-441a-9142-80563f097873.reu">
+<id>
+<![CDATA[3f529345-e99f-441a-9142-80563f097873]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Point Map - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) Set the text color to #6bc4ff
+2) The component data comes from the data set: Point map - sales
+3) Please modify Type>Basic>Map point range, map layer, zoom level and center point according to the content of the data.
+4) The user can select the legend, modify the maximum and minimum values of the interval configuration, and it will still take effect after canceling the display.
+5) The user should modify the format of the value of Style>tooltips according to the definition of the data.]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[地图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Point Map - Light Blue.3f529345-e99f-441a-9142-80563f097873.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Horizontal - Dark.79fc079b-713b-4489-8768-a5ca6e1b1e12.reu">
+<id>
+<![CDATA[79fc079b-713b-4489-8768-a5ca6e1b1e12]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Horizontal - Dark]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the backgound color of body as #00142E.]]></guideInfo>
+<width>
+<![CDATA[607]]></width>
+<height>
+<![CDATA[285]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[其他图表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Horizontal - Dark.79fc079b-713b-4489-8768-a5ca6e1b1e12.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Progress Table_Light.adac7eeb-9793-4486-bd9c-bff747c96204.reu">
+<id>
+<![CDATA[adac7eeb-9793-4486-bd9c-bff747c96204]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Progress Table_Light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Large screen background color: #F4F5F7
+The data comes from the data set: sales progress
+The chart data is taken from the cell data, if it is taken directly from the data set, it cannot be expanded
+The axis of the chart needs to be set to the maximum value, otherwise the range of the expanded chart will be different]]></guideInfo>
+<width>
+<![CDATA[685]]></width>
+<height>
+<![CDATA[478]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Progress Table_Light.adac7eeb-9793-4486-bd9c-bff747c96204.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Basic Flow Chart_Dark.5c36aead-3302-4c34-8fad-b8244fd4bc8f.reu">
+<id>
+<![CDATA[5c36aead-3302-4c34-8fad-b8244fd4bc8f]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Basic Flow Chart_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[523]]></width>
+<height>
+<![CDATA[373]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[地图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Basic Flow Chart_Dark.5c36aead-3302-4c34-8fad-b8244fd4bc8f.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Radar Chart - Light.c25d7f1b-d22e-4f1c-81da-1921335ab22e.reu">
+<id>
+<![CDATA[c25d7f1b-d22e-4f1c-81da-1921335ab22e]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Radar Chart - Light]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[None.]]></guideInfo>
+<width>
+<![CDATA[398]]></width>
+<height>
+<![CDATA[300]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[其他图表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Radar Chart - Light.c25d7f1b-d22e-4f1c-81da-1921335ab22e.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Vertical - Light.c6a6655e-0dd5-4383-a116-c06b1d676df6.reu">
+<id>
+<![CDATA[c6a6655e-0dd5-4383-a116-c06b1d676df6]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Vertical - Light]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[Set the background color of body as #F4F5F7.
+The data of the gauge come from cells, so remember to change the data settings if you enter data in other cells.]]></guideInfo>
+<width>
+<![CDATA[545]]></width>
+<height>
+<![CDATA[351]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[其他图表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Vertical - Light.c6a6655e-0dd5-4383-a116-c06b1d676df6.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Time Series Gauge_Dark.f679611e-94df-4965-8f94-faa912dbbf78.reu">
+<id>
+<![CDATA[f679611e-94df-4965-8f94-faa912dbbf78]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Time Series Gauge_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #00142E
+The data of the dashboard is taken from the cell data, if there is any change, please pay attention to the adjustment]]></guideInfo>
+<width>
+<![CDATA[485]]></width>
+<height>
+<![CDATA[350]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Time Series Gauge_Dark.f679611e-94df-4965-8f94-faa912dbbf78.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Gear Indicator Card.d6b86376-6bed-467e-aaa1-c5945d7c2ec7.reu">
+<id>
+<![CDATA[d6b86376-6bed-467e-aaa1-c5945d7c2ec7]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Gear Indicator Card]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[When using this component, set the background color of body as #000000.]]></guideInfo>
+<width>
+<![CDATA[180]]></width>
+<height>
+<![CDATA[180]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[综合应用]]></parentClassify>
+<childClassify>
+<![CDATA[指标卡]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Gear Indicator Card.d6b86376-6bed-467e-aaa1-c5945d7c2ec7.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Time Series Gauge_Light.1ad16afa-1bdd-4a94-9d10-00b357e94a72.reu">
+<id>
+<![CDATA[1ad16afa-1bdd-4a94-9d10-00b357e94a72]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Time Series Gauge_Light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #F4F5F7
+The data of the dashboard is taken from the cell data, if there is any change, please pay attention to the adjustment]]></guideInfo>
+<width>
+<![CDATA[485]]></width>
+<height>
+<![CDATA[350]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[null]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Time Series Gauge_Light.1ad16afa-1bdd-4a94-9d10-00b357e94a72.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Page Turning.794c102b-434d-477d-be22-2b0d30303e27.reu">
+<id>
+<![CDATA[794c102b-434d-477d-be22-2b0d30303e27]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Page Turning]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[1) The background color of the body style of the decision report is set to #00142E. The component background can be modified to the color #011D3D.
+2) A2 cell> conditional properties, to realize the paging of the line report.
+3) The JS event of the report block realizes automatic page turning at a fixed time.]]></guideInfo>
+<width>
+<![CDATA[400]]></width>
+<height>
+<![CDATA[248]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[明细表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Page Turning.794c102b-434d-477d-be22-2b0d30303e27.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Pie - Light Blue.a58e44e3-361b-44a3-8c35-86cf93773049.reu">
+<id>
+<![CDATA[a58e44e3-361b-44a3-8c35-86cf93773049]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Pie - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The text color is set to #6bc4ff
+The format of chart style>label>text needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[饼图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Pie - Light Blue.a58e44e3-361b-44a3-8c35-86cf93773049.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Ring Pie - Light Blue.347e27f3-a176-40b5-a225-4b0ff7ba6fd8.reu">
+<id>
+<![CDATA[347e27f3-a176-40b5-a225-4b0ff7ba6fd8]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Ring Pie - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The text color is set to #6bc4ff
+The format of chart style>label>text needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[饼图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Ring Pie - Light Blue.347e27f3-a176-40b5-a225-4b0ff7ba6fd8.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Dashboard Title - Light Blue.c6b63321-62f9-4572-8782-c1a194a2a975.reu">
+<id>
+<![CDATA[c6b63321-62f9-4572-8782-c1a194a2a975]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Dashboard Title - Light Blue]]></name>
+<vendor>
+<![CDATA[null]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[1152]]></width>
+<height>
+<![CDATA[645]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[2]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[基础控件]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Dashboard Title - Light Blue.c6b63321-62f9-4572-8782-c1a194a2a975.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Radar Chart - Dark.5609b439-f66b-42a5-93c0-084bf2577aa1.reu">
+<id>
+<![CDATA[5609b439-f66b-42a5-93c0-084bf2577aa1]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Radar Chart - Dark]]></name>
+<vendor>
+<![CDATA[ConnieWang]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[None]]></guideInfo>
+<width>
+<![CDATA[576]]></width>
+<height>
+<![CDATA[335]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[其他图表]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Radar Chart - Dark.5609b439-f66b-42a5-93c0-084bf2577aa1.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Basic Area Chart_Dark.9f2e45dd-7755-40a0-8446-d6a32f796410.reu">
+<id>
+<![CDATA[9f2e45dd-7755-40a0-8446-d6a32f796410]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Basic Area Chart_Dark]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #00142E
+Chart style>tip>text format needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[456]]></width>
+<height>
+<![CDATA[318]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[折线图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Basic Area Chart_Dark.9f2e45dd-7755-40a0-8446-d6a32f796410.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Rose Pie Chart_Light.7a9d5b2f-eead-4994-bc8a-01372d734861.reu">
+<id>
+<![CDATA[7a9d5b2f-eead-4994-bc8a-01372d734861]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Rose Pie Chart_Light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[The background color of the decision report body style is set to #F4F5F7
+The format of chart style>label>text needs to be adjusted according to the actual data content]]></guideInfo>
+<width>
+<![CDATA[350]]></width>
+<height>
+<![CDATA[250]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[null]]></parentClassify>
+<childClassify>
+<![CDATA[饼图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Rose Pie Chart_Light.7a9d5b2f-eead-4994-bc8a-01372d734861.reu]]></filename>
+</ElementCaseModule>
+<ElementCaseModule filename="Basic Flow Chart_Light.ce629314-f778-44a8-9f58-c640c8eca4df.reu">
+<id>
+<![CDATA[ce629314-f778-44a8-9f58-c640c8eca4df]]></id>
+<version>
+<![CDATA[1.0]]></version>
+<name>
+<![CDATA[Basic Flow Chart_Light]]></name>
+<vendor>
+<![CDATA[FRInternational]]></vendor>
+<styleTheme>
+<![CDATA[null]]></styleTheme>
+<guideInfo>
+<![CDATA[null]]></guideInfo>
+<width>
+<![CDATA[523]]></width>
+<height>
+<![CDATA[373]]></height>
+<summary>
+<![CDATA[null]]></summary>
+<displayDevice>
+<![CDATA[3]]></displayDevice>
+<parentClassify>
+<![CDATA[基础元素]]></parentClassify>
+<childClassify>
+<![CDATA[地图]]></childClassify>
+<involvePlugins>
+<![CDATA[null]]></involvePlugins>
+<priceExpect>
+<![CDATA[null]]></priceExpect>
+<designerVersion>
+<![CDATA[10.0]]></designerVersion>
+<originStatus>
+<![CDATA[transform]]></originStatus>
+<source>
+<![CDATA[local]]></source>
+<cover>
+<![CDATA[]]></cover>
+<vendorUid>
+<![CDATA[0]]></vendorUid>
+<createTime>
+<![CDATA[0]]></createTime>
+<suitableTemplateTheme>
+<![CDATA[]]></suitableTemplateTheme>
+<filename>
+<![CDATA[Basic Flow Chart_Light.ce629314-f778-44a8-9f58-c640c8eca4df.reu]]></filename>
+</ElementCaseModule>
+</Group>
+</GroupList>

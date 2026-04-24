@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.77612410645912,
+          20.4103982500001
+        ]
+      },
+      "properties": {
+        "name": "Al Aqiq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.47702662638896,
+          20.020827750000137
+        ]
+      },
+      "properties": {
+        "name": "Al Bahah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.99229776863446,
+          20.134492300500085
+        ]
+      },
+      "properties": {
+        "name": "Al Hajrah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.36643639469344,
+          19.74377720000004
+        ]
+      },
+      "properties": {
+        "name": "Al Makhwah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.236158508772604,
+          20.247575100500086
+        ]
+      },
+      "properties": {
+        "name": "Al Mandaq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.333949907641355,
+          20.476845099000116
+        ]
+      },
+      "properties": {
+        "name": "Al Qari"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.7104268180489,
+          19.998805100000055
+        ]
+      },
+      "properties": {
+        "name": "Baljurashi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.36920852676006,
+          20.08636904950015
+        ]
+      },
+      "properties": {
+        "name": "Bani Hasan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.152717415191375,
+          19.92626509950017
+        ]
+      },
+      "properties": {
+        "name": "Qilwah"
+      }
+    }
+  ]
+}

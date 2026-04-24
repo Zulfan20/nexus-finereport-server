@@ -1,0 +1,96 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0088032120859,
+          28.47692644300011
+        ]
+      },
+      "properties": {
+        "name": "Al Bad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.732306804589044,
+          26.500186701000132
+        ]
+      },
+      "properties": {
+        "name": "Al Wajh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.093095285254336,
+          27.562356000000136
+        ]
+      },
+      "properties": {
+        "name": "Duba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.36401775490231,
+          29.03697345000012
+        ]
+      },
+      "properties": {
+        "name": "Haqil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.021690542103066,
+          28.638114200000047
+        ]
+      },
+      "properties": {
+        "name": "Tabuk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.81768584836365,
+          27.835504900000046
+        ]
+      },
+      "properties": {
+        "name": "Tayma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.50004622914366,
+          25.231144000000114
+        ]
+      },
+      "properties": {
+        "name": "Umluj"
+      }
+    }
+  ]
+}

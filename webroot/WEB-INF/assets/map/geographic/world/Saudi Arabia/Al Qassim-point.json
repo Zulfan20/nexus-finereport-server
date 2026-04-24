@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3666403984584,
+          27.396831450000093
+        ]
+      },
+      "properties": {
+        "name": "Al Asyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.757801510241464,
+          25.817544900500053
+        ]
+      },
+      "properties": {
+        "name": "Al Badayea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.07556094572781,
+          26.40799790000014
+        ]
+      },
+      "properties": {
+        "name": "Al Bukayriyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.42206984869668,
+          25.644999900500096
+        ]
+      },
+      "properties": {
+        "name": "Al Mithnab"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.736717294248464,
+          25.53357010000005
+        ]
+      },
+      "properties": {
+        "name": "An Nabhaniyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.5838269363921,
+          25.57321994950007
+        ]
+      },
+      "properties": {
+        "name": "Ar Rass"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.637881162181834,
+          26.925227450000108
+        ]
+      },
+      "properties": {
+        "name": "Buraidah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.58618036085115,
+          24.928134600000163
+        ]
+      },
+      "properties": {
+        "name": "Dariyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.32148869383063,
+          26.337648382000054
+        ]
+      },
+      "properties": {
+        "name": "Riyadh Al Khabra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.96091473981189,
+          25.917464899500146
+        ]
+      },
+      "properties": {
+        "name": "Unaizah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.78752804797058,
+          25.6118101000001
+        ]
+      },
+      "properties": {
+        "name": "Uqlat As Suqur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.299667578382014,
+          26.662130000000104
+        ]
+      },
+      "properties": {
+        "name": "Uyun Al Jiwa"
+      }
+    }
+  ]
+}

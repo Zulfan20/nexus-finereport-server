@@ -1,0 +1,1274 @@
+[13:35:44] AWT-EventQueue-0[FVS Template]: tpl path is Template3. start create fvs: Template3
+[13:35:44] AWT-EventQueue-0[FVS Template]: tpl path is Template3. write resource: store.json
+[13:35:44] AWT-EventQueue-0[ZIP IO]: tpl path is Template3. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776922544575
+[13:35:44] AWT-EventQueue-0[FVS Template]: tpl path is Template3. write resource: editor.tpl
+[13:35:44] AWT-EventQueue-0[FVS Template]: tpl path is Template3. end create fvs: Template3
+[13:35:44] AWT-EventQueue-0[ZIP IO]: tpl path is Template3. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776922544581
+[13:36:56] Render Thread: 64a81c0b-0c83-49cf-a140-ad45898d0a8e[FVS Template]: write resource: store.json
+[13:36:56] Render Thread: 64a81c0b-0c83-49cf-a140-ad45898d0a8e[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776922616255
+[13:36:56] Render Thread: 64a81c0b-0c83-49cf-a140-ad45898d0a8e[FVS Template]: write resource: editor.tpl
+[13:36:56] Render Thread: 64a81c0b-0c83-49cf-a140-ad45898d0a8e[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776922616260
+[14:05:37] http-nio-8075-exec-5[FVS Template]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: b735b98f-b8ad-42a3-a0f6-df5bafe5a4ad.json
+[14:05:37] http-nio-8075-exec-5[ZIP IO]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924337590
+[14:09:02] http-nio-8075-exec-1_1776924542625_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:09:02] http-nio-8075-exec-1_1776924542625_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924542634
+[14:09:03] http-nio-8075-exec-5_1776924543042_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:09:03] http-nio-8075-exec-5_1776924543042_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924543074
+[14:10:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:10:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924618797
+[14:10:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:10:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924619890
+[14:10:21] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:10:21] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924621845
+[14:10:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:10:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924624999
+[14:11:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:11:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924664150
+[14:11:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:11:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924704271
+[14:11:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:11:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924708158
+[14:11:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:11:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924711029
+[14:12:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924731986
+[14:12:30] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:30] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924750559
+[14:12:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924761413
+[14:12:41] http-nio-8075-exec-1_1776924761473_/decision/view/duchamp/compute/attribute_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. zip file not exist reportlets/assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs , absolute path is C:\FineReport_11.0\webapps\webroot\WEB-INF\reportlets\assets\fvs\initial_temp\2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs
+[14:12:42] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:42] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924762421
+[14:12:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924776094
+[14:12:59] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:12:59] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924779324
+[14:13:12] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:12] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924792533
+[14:13:40] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:40] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924820647
+[14:13:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924829293
+[14:13:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924831641
+[14:13:57] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:57] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924837270
+[14:13:58] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:58] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924838287
+[14:13:59] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:13:59] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924839369
+[14:14:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:14:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924884950
+[14:14:45] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:14:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924885971
+[14:14:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924887669[14:14:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+
+[14:15:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:15:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924924576
+[14:15:33] http-nio-8075-exec-9[FVS Template]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 7cddac04-78cc-442b-9ff3-4ad2bc68e10c.webp
+[14:15:33] http-nio-8075-exec-9[ZIP IO]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924933245
+[14:16:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:16:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924989778
+[14:16:33] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:16:33] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776924993888
+[14:16:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:16:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925015176
+[14:17:02] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:17:02] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925022939
+[14:17:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:17:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925025541
+[14:17:09] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:17:09] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925029455
+[14:19:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:19:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925156809
+[14:19:28] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:19:28] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925168799
+[14:19:31] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:19:31] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925171536
+[14:19:43] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:19:43] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925183868
+[14:19:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:19:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925193115
+[14:20:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:20:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925213112
+[14:20:26] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:20:26] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925226889
+[14:20:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:20:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925238364
+[14:20:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:20:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925247260
+[14:20:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:20:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925255743
+[14:21:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:21:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925265237
+[14:21:30] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:21:30] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925290386
+[14:21:31] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:21:31] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925291503
+[14:21:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:21:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925302288
+[14:21:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:21:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925311730
+[14:22:02] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:02] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925322531
+[14:22:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925327338
+[14:22:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925337276
+[14:22:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925362125
+[14:22:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925367635
+[14:22:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925373434
+[14:22:55] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:22:55] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925375272
+[14:23:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925385234
+[14:23:06] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:06] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925386245
+[14:23:09] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:09] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925389083
+[14:23:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925415065
+[14:23:40] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:40] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925420562
+[14:23:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925428661
+[14:23:50] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:50] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925430331
+[14:23:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:23:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925431917
+[14:24:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925456487
+[14:24:23] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:23] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925463281
+[14:24:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925465817
+[14:24:27] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:27] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925467511
+[14:24:28] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:28] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925468761
+[14:24:30] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:30] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925470851
+[14:24:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925487699
+[14:24:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925489011
+[14:24:50] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:50] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925490674
+[14:24:52] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:52] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925492444
+[14:24:54] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:24:54] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925494208
+[14:25:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[14:25:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925525046
+[14:30:46] http-nio-8075-exec-1_1776925846632_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:30:46] http-nio-8075-exec-1_1776925846632_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925846637
+[14:30:46] http-nio-8075-exec-6_1776925846765_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:30:46] http-nio-8075-exec-6_1776925846765_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925846781
+[14:30:47] http-nio-8075-exec-4[FVS Template]: delete resource: 7cddac04-78cc-442b-9ff3-4ad2bc68e10c.webp
+[14:30:47] http-nio-8075-exec-4[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925847032
+[14:30:48] http-nio-8075-exec-10[FVS Template]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: d4ee6ab5-305e-4d07-ae9e-301ecede077d.webp
+[14:30:48] http-nio-8075-exec-10[ZIP IO]: tpl path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925848182
+[14:31:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:31:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925878616
+[14:31:19] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:31:19] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925879621
+[14:31:27] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:31:27] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925887077
+[14:31:36] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:31:36] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925896146
+[14:32:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:32:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925936806
+[14:32:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:32:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925949813
+[14:32:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:32:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925958526
+[14:32:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:32:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925975613
+[14:33:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776925999128
+[14:33:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926001662
+[14:33:23] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:23] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926003487
+[14:33:24] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:24] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926004497
+[14:33:25] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:25] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926005799
+[14:33:27] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:27] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926007198
+[14:33:46] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926026566
+[14:33:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:33:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926029966
+[14:34:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:34:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926046860
+[14:34:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:34:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926055697
+[14:34:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:34:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926057438
+[14:34:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:34:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926059028
+[14:34:23] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:34:23] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926063046
+[14:35:17] http-nio-8075-exec-7_1776926117470_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 561df8ac-f7b8-4fe8-a192-37cdbede4e89.chart
+[14:35:17] http-nio-8075-exec-7_1776926117470_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926117471
+[14:35:17] http-nio-8075-exec-10_1776926117573_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 561df8ac-f7b8-4fe8-a192-37cdbede4e89.chart
+[14:35:17] http-nio-8075-exec-10_1776926117573_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926117576
+[14:35:48] http-nio-8075-exec-9_1776926148073_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:35:48] http-nio-8075-exec-9_1776926148073_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926148075
+[14:35:48] http-nio-8075-exec-4_1776926148247_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:35:48] http-nio-8075-exec-4_1776926148247_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926148249
+[14:36:01] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:36:01] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926161753
+[14:36:02] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:36:02] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926162768
+[14:36:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:36:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926177090
+[14:36:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:36:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926184531
+[14:36:26] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 645c224f-a6f8-4bee-aaa8-5423ca00c8a9.chart
+[14:36:26] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926186448
+[14:36:32] http-nio-8075-exec-2_1776926191999_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:32] http-nio-8075-exec-2_1776926191999_/decision/view/duchamp/widget/create_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926192001
+[14:36:32] http-nio-8075-exec-10_1776926192103_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[FVS Template]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:32] http-nio-8075-exec-10_1776926192103_/decision/view/duchamp/theme/apply/widgetStyle_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs[ZIP IO]: tpl path is 0e13a684-ab40-479c-b40f-6443c5c04e77_assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs. updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926192106
+[14:36:36] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:36] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926196276
+[14:36:37] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:37] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926197282
+[14:36:46] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926206315
+[14:36:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926211444
+[14:36:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926215599
+[14:36:57] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:36:57] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926217526
+[14:37:03] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:03] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926223217
+[14:37:04] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:04] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926224223
+[14:37:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926235262
+[14:37:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926236628
+[14:37:18] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:18] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926238106
+[14:37:39] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:39] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926259076
+[14:37:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926262523
+[14:37:43] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:43] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926263532
+[14:37:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926269245
+[14:37:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:37:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926278055
+[14:38:00] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:00] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926280733
+[14:38:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926287823
+[14:38:08] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:08] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926288830
+[14:38:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926291520
+[14:38:12] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:12] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926292529
+[14:38:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926295644
+[14:38:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926297971
+[14:38:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926302396
+[14:38:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926304327
+[14:38:43] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:43] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926323233
+[14:38:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926335925
+[14:38:57] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:57] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926337407
+[14:38:58] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:38:58] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926338592
+[14:39:03] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:39:03] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926343530
+[14:39:26] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:39:26] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926366541
+[14:39:32] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:39:32] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926372837
+[14:39:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:39:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926382708
+[14:39:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:39:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926388133
+[14:40:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926404452
+[14:40:09] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:09] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926409069
+[14:40:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926411179
+[14:40:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926413877
+[14:40:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926416782
+[14:40:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926418891
+[14:40:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926424223
+[14:40:25] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:25] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926425992
+[14:40:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926435279
+[14:40:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926451621
+[14:40:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:40:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926453891
+[14:42:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:42:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926542526
+[14:42:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:42:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926544668
+[14:42:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:42:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926549411
+[14:44:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:44:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926647820
+[14:44:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:44:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926684189
+[14:44:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:44:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926696123
+[14:45:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:45:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926715755
+[14:45:46] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:45:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926746917
+[14:45:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:45:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926748334
+[14:45:49] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:45:49] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926749843
+[14:45:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:45:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926755755
+[14:46:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:46:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926766608
+[14:46:23] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:46:23] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926783534
+[14:46:36] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:46:36] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926796348
+[14:46:39] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:46:39] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926799483
+[14:46:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:46:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926809219
+[14:47:00] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:47:00] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926820524
+[14:47:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:47:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926827733
+[14:47:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:47:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926878671
+[14:47:59] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:47:59] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926879830
+[14:48:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:48:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926901203
+[14:48:50] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:48:50] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926930922
+[14:48:54] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:48:54] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926934605
+[14:48:56] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:48:56] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926936446
+[14:49:03] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:49:03] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926943298
+[14:49:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:49:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926946427
+[14:49:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:49:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926953422
+[14:49:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:49:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926959819
+[14:49:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:49:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776926962166
+[14:52:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927125883
+[14:52:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927138036
+[14:52:36] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:36] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927156335
+[14:52:38] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:38] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927158252
+[14:52:39] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:39] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927159287
+[14:52:40] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:40] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927160748
+[14:52:42] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:42] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927162169
+[14:52:43] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:43] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927163737
+[14:52:45] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:45] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927165379
+[14:52:54] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:52:54] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927174976
+[14:53:00] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:53:00] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927180866
+[14:53:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[14:53:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927229737
+[14:54:31] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:31] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927271917
+[14:54:34] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:34] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927274516
+[14:54:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927275935
+[14:54:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927278532
+[14:54:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927295942
+[14:54:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:54:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927298896
+[14:55:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:55:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927304676
+[14:55:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:55:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927318367
+[14:55:19] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:55:19] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927319489
+[14:55:20] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:55:20] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927320707
+[14:55:33] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:55:33] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927333852
+[14:57:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927449248
+[14:57:34] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:34] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927454191
+[14:57:36] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:36] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927456145
+[14:57:37] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:37] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927457741
+[14:57:38] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:38] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927458919
+[14:57:45] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:45] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927465612
+[14:57:46] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:46] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927466788
+[14:57:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927469848
+[14:57:54] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:54] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927474173
+[14:57:55] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:55] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927475193
+[14:57:57] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:57] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927477443
+[14:57:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:57:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927478892
+[14:58:00] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:00] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927480469
+[14:58:02] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:02] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927482104
+[14:58:03] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:03] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927483316
+[14:58:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927484480
+[14:58:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927486115
+[14:58:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927493795
+[14:58:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927495317
+[14:58:17] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:17] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927497093
+[14:58:26] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:26] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927506142
+[14:58:28] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:28] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927508121
+[14:58:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927509213
+[14:58:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927515503
+[14:58:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:58:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927518977
+[14:59:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:59:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927581339
+[14:59:43] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[14:59:43] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927583142
+[15:01:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927677263
+[15:01:18] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:19] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927678996
+[15:01:20] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:20] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927680336
+[15:01:21] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:21] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927681365
+[15:01:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927702469
+[15:01:52] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:52] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927712435
+[15:01:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:01:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927718455
+[15:02:50] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:02:50] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927770355
+[15:02:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:02:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927776962
+[15:03:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:03:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927784875
+[15:03:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:03:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927793484
+[15:03:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:03:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927821871
+[15:03:45] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:03:45] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927825914
+[15:03:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:03:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927829286
+[15:04:10] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:10] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927850203
+[15:04:11] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:11] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927851209
+[15:04:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927875128
+[15:04:40] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:40] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927880897
+[15:04:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927884842
+[15:04:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:04:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927887741
+[15:05:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927922195
+[15:05:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927924167
+[15:05:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927925966
+[15:05:27] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:27] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927927572
+[15:05:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927947454
+[15:05:48] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:48] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927948466
+[15:05:57] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:05:57] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927957797
+[15:06:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927964387
+[15:06:17] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:17] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927977884
+[15:06:18] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:18] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927978890
+[15:06:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927981663
+[15:06:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927985099
+[15:06:27] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:27] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927987388
+[15:06:33] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:33] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927993939
+[15:06:34] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:34] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776927994943
+[15:06:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776928008523
+[15:06:49] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:06:49] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776928009626
+[15:07:14] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:07:14] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776928034402
+[15:07:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:07:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776928036782
+[15:07:17] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:07:17] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776928037787
+[15:30:56] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/Template2.fvs
+[15:30:56] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:30:56] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. writeFolder assets/fvs/edit_cache/Template2.fvs spend time 8 ms
+[15:30:56] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template2.fvs,  timestamp is 1776769698150
+[15:30:56] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template2.fvs
+[15:30:56] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. end open fvs: reportlets/Template2.fvs
+[15:30:59] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/The First FVS Dashboard.fvs
+[15:30:59] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/The First FVS Dashboard.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/The First FVS Dashboard.fvs
+[15:30:59] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/The First FVS Dashboard.fvs. writeFolder assets/fvs/edit_cache/The First FVS Dashboard.fvs spend time 23 ms
+[15:30:59] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/The First FVS Dashboard.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/The First FVS Dashboard.fvs,  timestamp is 1774494920000
+[15:30:59] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/The First FVS Dashboard.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/The First FVS Dashboard.fvs
+[15:30:59] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/The First FVS Dashboard.fvs. end open fvs: reportlets/The First FVS Dashboard.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: start fvs save: from assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: true
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776929533902
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: write resource: store.json
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776929533904
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: write resource: editor.tpl
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776929533910
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs,  timestamp is 1776929533921
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/initial_temp/2aa33ab7-5a15-4d30-bb00-b653c493f4a5.fvs to temp.fvs spend time 21 ms
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 25 ms
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 12 ms
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776929533945
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[ZIP IO]: end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[15:32:13] AbstractJSCallJavaBridge.saveStore-933-worker-1[FVS Template]: fvs reloadUrl: http://localhost:8075/webroot/decision/view/duchamp?viewlet=reportlets%252FTemplate3.fvs&isEdit=true&isAbsolutePath=false&fr_locale=en_US
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: write resource: store.json
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930337861
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930337865
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: write resource: editor.tpl
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930337871
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930337876
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 9 ms
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 15 ms
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:45:37] AbstractJSCallJavaBridge.saveStore-975-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:45:44] http-nio-8075-exec-8_1776930344517__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930693487
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: write resource: store.json
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930693489
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: write resource: editor.tpl
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930693495
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930693504
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 9 ms
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 13 ms
+[15:51:33] AbstractJSCallJavaBridge.saveStore-1000-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:51:36] http-nio-8075-exec-4_1776930696037__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930824045
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: write resource: store.json
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930824047
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: write resource: editor.tpl
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930824051
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776930824054
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 7 ms
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 12 ms
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:53:44] AbstractJSCallJavaBridge.saveStore-1023-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:53:47] http-nio-8075-exec-4_1776930827445__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931005511
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: write resource: store.json
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931005514
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: write resource: editor.tpl
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931005516
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931005528
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 16 ms
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 22 ms
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:56:45] AbstractJSCallJavaBridge.saveStore-1051-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:56:46] http-nio-8075-exec-6_1776931006454__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931087993
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: write resource: store.json
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931087994
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: write resource: editor.tpl
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931087996
+[15:58:07] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931087999
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 9 ms
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 13 ms
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:58:08] AbstractJSCallJavaBridge.saveStore-1074-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:58:08] http-nio-8075-exec-5_1776931088868__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[15:58:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:58:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931118890
+[15:58:40] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:58:40] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931120496
+[15:58:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[15:58:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931124523
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931135694
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: write resource: store.json
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931135696
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: write resource: editor.tpl
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931135698
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776931135701
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 7 ms
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 11 ms
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[15:58:55] AbstractJSCallJavaBridge.saveStore-1105-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[15:58:58] http-nio-8075-exec-8_1776931137931__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[16:44:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:44:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933864653
+[16:44:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:44:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933865817
+[16:44:26] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:44:26] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933866841
+[16:46:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933971427
+[16:46:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933973533
+[16:46:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933976563
+[16:46:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933979842
+[16:46:21] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:21] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933981237
+[16:46:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933984132
+[16:46:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933995640
+[16:46:37] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:37] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776933997693
+[16:46:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:46:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934016910
+[16:47:00] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:00] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934020234
+[16:47:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934024564
+[16:47:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934025647
+[16:47:06] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:06] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934026753
+[16:47:08] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:08] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934028036
+[16:47:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934031643
+[16:47:12] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:12] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934032677
+[16:47:15] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:15] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934035598
+[16:47:16] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:16] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934036630
+[16:47:20] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:20] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934040292
+[16:47:39] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:39] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934059841
+[16:47:42] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:42] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934062041
+[16:47:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934073730
+[16:47:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:47:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934076555
+[16:48:20] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:48:20] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934100908
+[16:48:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:48:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934102725
+[16:48:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:48:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934105636
+[16:48:27] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:48:27] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934107370
+[16:49:12] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:49:12] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934152345
+[16:49:14] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:49:14] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934154122
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934176470
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: write resource: store.json
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934176472
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: write resource: editor.tpl
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934176476
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934176479
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 11 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 13 ms
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 17 ms
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[16:49:36] AbstractJSCallJavaBridge.saveStore-1221-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[16:55:57] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:55:57] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934557529
+[16:55:59] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:55:59] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934559508
+[16:56:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:56:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934564616
+[16:56:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:56:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934581243
+[16:56:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[16:56:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934582306
+[16:57:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: f22989c8-8771-49bd-8ce5-1a0466e899e2.chart
+[16:57:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934636515
+[16:57:58] http-nio-8075-exec-1_1776934678164_/decision/view/duchamp/widget/create_reportlets/Template3.fvs[FVS Template]: tpl path is 05a6016b-4f38-4b4f-bb5f-f49c1fb3bd17_reportlets/Template3.fvs. write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:57:58] http-nio-8075-exec-1_1776934678164_/decision/view/duchamp/widget/create_reportlets/Template3.fvs[ZIP IO]: tpl path is 05a6016b-4f38-4b4f-bb5f-f49c1fb3bd17_reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934678166
+[16:57:58] http-nio-8075-exec-8_1776934678403_/decision/view/duchamp/theme/apply/widgetStyle_reportlets/Template3.fvs[FVS Template]: tpl path is 05a6016b-4f38-4b4f-bb5f-f49c1fb3bd17_reportlets/Template3.fvs. write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:57:58] http-nio-8075-exec-8_1776934678403_/decision/view/duchamp/theme/apply/widgetStyle_reportlets/Template3.fvs[ZIP IO]: tpl path is 05a6016b-4f38-4b4f-bb5f-f49c1fb3bd17_reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934678405
+[16:58:10] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:10] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934690567
+[16:58:11] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:11] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934691572
+[16:58:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934696350
+[16:58:17] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:17] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934697957
+[16:58:26] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:26] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934706224
+[16:58:28] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:28] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934708513
+[16:58:35] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 7df9ee5e-e877-4b46-99fc-f691c2431f53.chart
+[16:58:35] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934715734
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934739632
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: write resource: store.json
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934739635
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: write resource: editor.tpl
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934739639
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934739643
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 13 ms
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[16:58:59] AbstractJSCallJavaBridge.saveStore-1291-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 18 ms
+[16:59:08] http-nio-8075-exec-6_1776934748923__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:00:16] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:00:16] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934816585
+[17:00:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:00:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934841521
+[17:00:49] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:00:49] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934849288
+[17:01:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:01:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934871278
+[17:01:28] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:01:28] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934888265
+[17:01:30] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:01:30] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934890517
+[17:01:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:01:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934908200
+[17:02:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:02:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934926182
+[17:02:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:02:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934927697
+[17:02:39] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:02:39] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934959834
+[17:03:03] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:03:03] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776934983243
+[17:03:40] http-nio-8075-exec-2[FVS Template]: delete resource: d4ee6ab5-305e-4d07-ae9e-301ecede077d.webp
+[17:03:40] http-nio-8075-exec-2[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935020142
+[17:03:41] http-nio-8075-exec-1[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: cbb35784-55dc-4ec7-9749-20e57fb83787.webp
+[17:03:41] http-nio-8075-exec-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935021339
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935021447
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: write resource: store.json
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935021450
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: write resource: editor.tpl
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935021453
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935021458
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 13 ms
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 18 ms
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:03:41] AbstractJSCallJavaBridge.saveStore-1349-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:03:48] http-nio-8075-exec-8_1776935028087__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:07:10] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:07:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:07:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. writeFolder assets/fvs/edit_cache/11. FanRuan Smart Park Monitoring.fvs spend time 241 ms
+[17:07:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/11. FanRuan Smart Park Monitoring.fvs,  timestamp is 1775703982252
+[17:07:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:07:10] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. end open fvs: reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:07:18] http-nio-8075-exec-10_1776935238362__11. FanRuan Smart Park Monitoring.fvs[ZIP IO]: tpl path is 11. FanRuan Smart Park Monitoring.fvs. resource not exist, zip path is reportlets/11. FanRuan Smart Park Monitoring.fvs, resource name is auth.license 
+[17:07:35] http-nio-8075-exec-6[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. resource not exist, zip path is reportlets/11. FanRuan Smart Park Monitoring.fvs, resource name is __from__reuse__/fa86b042-2129-4c92-a238-22c6dc141eee.png 
+[17:09:40] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. start whenClose: reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:09:40] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. delete invalid cache: assets/fvs/edit_cache/11. FanRuan Smart Park Monitoring.fvs success because when close tpl
+[17:09:40] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/11. FanRuan Smart Park Monitoring.fvs. end whenClose: reportlets/11. FanRuan Smart Park Monitoring.fvs
+[17:10:08] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:08] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935408937
+[17:10:14] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:14] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935414173
+[17:10:19] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:19] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935419314
+[17:10:34] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:34] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935434008
+[17:10:38] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:38] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935438609
+[17:10:46] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:10:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935446720
+[17:11:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935478467
+[17:11:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935484143
+[17:11:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935501738
+[17:11:46] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935506698
+[17:11:46] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:48] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:48] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935508404
+[17:11:54] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:54] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935514464
+[17:11:56] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:56] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935516167
+[17:11:57] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:57] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935517199
+[17:11:58] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:11:58] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935518941
+[17:12:00] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:00] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935520901
+[17:12:06] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:06] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935526641
+[17:12:08] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:08] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935528452
+[17:12:09] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:09] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935529481
+[17:12:11] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:11] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935531226
+[17:12:12] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:12] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935532946
+[17:12:14] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:14] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935534791
+[17:12:16] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:16] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935536608
+[17:12:26] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:26] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935546601
+[17:12:32] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:32] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935552374
+[17:12:41] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:41] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935561549
+[17:12:43] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:43] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935563501
+[17:12:44] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:44] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935564770
+[17:12:46] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:46] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935566418
+[17:12:47] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:47] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935567854
+[17:12:49] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:49] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935569596
+[17:12:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935571753
+[17:12:52] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:52] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935572759
+[17:12:54] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:12:54] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935574669
+[17:16:37] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:16:37] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935797986
+[17:16:38] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:16:38] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935798990
+[17:16:40] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:16:40] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935800105
+[17:16:41] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:16:41] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935801110
+[17:16:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:16:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935811416
+[17:16:58] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935818956
+[17:16:58] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:00] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:00] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935820683
+[17:17:05] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:05] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935825120
+[17:17:06] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:06] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935826127
+[17:17:08] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:08] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935828063
+[17:17:09] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:09] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935829357
+[17:17:10] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:10] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935830675
+[17:17:11] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:11] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935831778
+[17:17:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:17:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935833269
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935845534
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: write resource: store.json
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935845537
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: write resource: editor.tpl
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935845555
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776935845564
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 19 ms
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 28 ms
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:17:25] AbstractJSCallJavaBridge.saveStore-1510-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:17:35] http-nio-8075-exec-1_1776935855862__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:20:57] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:20:57] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936057425
+[17:21:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936064286
+[17:21:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936071893
+[17:21:13] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:13] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936073364
+[17:21:43] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:43] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936103112
+[17:21:44] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:44] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936104126
+[17:21:47] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:47] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936107973
+[17:21:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936113831
+[17:21:55] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:21:55] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936115835
+[17:22:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:22:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936138503
+[17:22:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:22:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936144373
+[17:22:34] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:22:34] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936154571
+[17:22:45] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:22:45] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936165738
+[17:22:51] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:22:51] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936171104
+[17:23:11] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:11] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936191015
+[17:23:12] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:12] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936192634
+[17:23:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936201290
+[17:23:22] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:22] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936202305
+[17:23:24] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:24] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936204364
+[17:23:25] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:25] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936205967
+[17:23:29] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:29] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936209984
+[17:23:36] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:36] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936216214
+[17:23:37] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:23:37] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936217703
+[17:24:04] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:24:04] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936244351
+[17:24:21] http-nio-8075-exec-3[FVS Template]: delete resource: cbb35784-55dc-4ec7-9749-20e57fb83787.webp
+[17:24:21] http-nio-8075-exec-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936261442
+[17:24:22] http-nio-8075-exec-1[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: 22e4a278-697b-4704-9d7c-193c22039701.webp
+[17:24:22] http-nio-8075-exec-1[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936262630
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936262783
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: write resource: store.json
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936262785
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: write resource: editor.tpl
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936262789
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936262793
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 11 ms
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 16 ms
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:24:22] AbstractJSCallJavaBridge.saveStore-1598-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:24:31] http-nio-8075-exec-8_1776936271604__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:26:18] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:26:18] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936378094
+[17:26:23] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:26:23] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936383394
+[17:26:43] http-nio-8075-exec-2[FVS Template]: delete resource: 22e4a278-697b-4704-9d7c-193c22039701.webp
+[17:26:43] http-nio-8075-exec-2[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936403616
+[17:26:44] http-nio-8075-exec-9[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: 9bb85732-f582-48b1-b170-136c5becd235.webp
+[17:26:44] http-nio-8075-exec-9[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936404908
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936405064
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: write resource: store.json
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936405068
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: write resource: editor.tpl
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936405076
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936405083
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 25 ms
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 49 ms
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:26:45] AbstractJSCallJavaBridge.saveStore-1631-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:26:46] http-nio-8075-exec-5_1776936406170__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:27:30] http-nio-8075-exec-1_1776936450790__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:28:01] http-nio-8075-exec-8_1776936481492__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:29:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936561473
+[17:29:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:29:22] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:29:22] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936562484
+[17:30:21] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:30:21] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936621469
+[17:30:22] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: db8b5258-e86e-4156-8362-a9b5c16c311a.chart
+[17:30:22] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776936622480
+[17:37:44] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/The First FVS Dashboard.fvs. start whenClose: reportlets/The First FVS Dashboard.fvs
+[17:37:44] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/The First FVS Dashboard.fvs. delete invalid cache: assets/fvs/edit_cache/The First FVS Dashboard.fvs success because when close tpl
+[17:37:44] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/The First FVS Dashboard.fvs. end whenClose: reportlets/The First FVS Dashboard.fvs
+[17:37:45] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. start whenClose: reportlets/Template2.fvs
+[17:37:45] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template2.fvs. delete invalid cache: assets/fvs/edit_cache/Template2.fvs success because when close tpl
+[17:37:46] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template2.fvs. end whenClose: reportlets/Template2.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: delete resource: precomputeAttributes.json
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937076474
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: write resource: store.json
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937076477
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: write resource: editor.tpl
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937076481
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: write resource: precomputeAttributes.json
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937076490
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 15 ms
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 20 ms
+[17:37:56] SwingWorker-pool-6-thread-3[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:37:56] SwingWorker-pool-6-thread-3[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:37:56] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template3.fvs. start whenClose: reportlets/Template3.fvs
+[17:37:56] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. delete invalid cache: assets/fvs/edit_cache/Template3.fvs success because when close tpl
+[17:37:57] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template3.fvs. end whenClose: reportlets/Template3.fvs
+[17:38:10] AWT-EventQueue-0[FVS Template]: start open fvs: reportlets/Template3.fvs
+[17:38:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. really start ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[17:38:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. writeFolder assets/fvs/edit_cache/Template3.fvs spend time 27 ms
+[17:38:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937076510
+[17:38:10] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. end ZipSyncUtils.doZip2Cache, zipPath is reportlets/Template3.fvs
+[17:38:10] AWT-EventQueue-0[FVS Template]: tpl path is reportlets/Template3.fvs. end open fvs: reportlets/Template3.fvs
+[17:38:33] http-nio-8075-exec-4_1776937113282__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937214407
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: write resource: store.json
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937214411
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: write resource: editor.tpl
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937214418
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937214429
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 20 ms
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:40:14] AbstractJSCallJavaBridge.saveStore-1744-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 27 ms
+
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937232315
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: write resource: store.json
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937232317
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: write resource: editor.tpl
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937232321
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937232328
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 12 ms
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 18 ms
+[17:40:32] AbstractJSCallJavaBridge.saveStore-1765-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:40:36] http-nio-8075-exec-10_1776937236425__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: delete resource: precomputeAttributes.json
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937268119
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: write resource: store.json
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937268121
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: write resource: editor.tpl
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937268125
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: write resource: precomputeAttributes.json
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937268133
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 16 ms
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 22 ms
+[17:41:08] AbstractJSCallJavaBridge.saveStore-1788-worker-1[FVS Template]: end fvs save: reportlets/Template3.fvs
+[17:41:09] http-nio-8075-exec-7_1776937269307__Template3.fvs[ZIP IO]: tpl path is Template3.fvs. resource not exist, zip path is reportlets/Template3.fvs, resource name is auth.license 
+[17:46:31] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:46:31] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937591560
+[17:46:33] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:46:33] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937593486
+[17:46:53] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:46:53] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937613085
+[17:47:07] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:47:07] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937627103
+[17:47:14] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:47:14] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937634918
+[17:47:15] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:47:15] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937635934
+[17:47:27] DebouncedRunnable.operation-183-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:47:27] DebouncedRunnable.operation-183-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937647201
+[17:47:28] DebouncedRunnable.debounce-182-worker-1[FVS Template]: write resource: 6032ddef-777c-46b4-bfcb-c7f35ac000d2.chart
+[17:47:28] DebouncedRunnable.debounce-182-worker-1[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937648215
+[17:48:09] http-nio-8075-exec-3[FVS Template]: delete resource: 9bb85732-f582-48b1-b170-136c5becd235.webp
+[17:48:09] http-nio-8075-exec-3[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937689769
+[17:48:10] http-nio-8075-exec-10[FVS Template]: tpl path is reportlets/Template3.fvs. write resource: c4523419-4328-4001-9355-ce46ae49a68d.webp
+[17:48:10] http-nio-8075-exec-10[ZIP IO]: tpl path is reportlets/Template3.fvs. updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776937690890
+[17:57:28] AWT-EventQueue-0[FVS Template]: start fvs save: from reportlets/Template3.fvs to reportlets/Template3.fvs; isSaveAs: false; isInitial: false
+[17:57:28] AWT-EventQueue-0[FVS Template]: end deleteUnusedResource: reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[FVS Template]: start deleteUnusedResource: reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[FVS Template]: start check cache valid: reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[FVS Template]: end check cache valid: reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[FVS Template]: delete resource: precomputeAttributes.json
+[17:57:28] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248239
+[17:57:28] AWT-EventQueue-0[FVS Template]: write resource: store.json
+[17:57:28] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248240
+[17:57:28] AWT-EventQueue-0[FVS Template]: write resource: editor.tpl
+[17:57:28] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248243
+[17:57:28] AWT-EventQueue-0[FVS Template]: write resource: precomputeAttributes.json
+[17:57:28] AWT-EventQueue-0[ZIP IO]: updateCacheTimestamp, cachePath is assets/fvs/edit_cache/Template3.fvs,  timestamp is 1776938248246
+[17:57:28] AWT-EventQueue-0[ZIP IO]: start ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. cache dir contains 12 files, cache path is assets/fvs/edit_cache/Template3.fvs
+[17:57:28] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. cache assets/fvs/edit_cache/Template3.fvs to temp.fvs spend time 7 ms
+[17:57:28] AWT-EventQueue-0[ZIP IO]: tpl path is reportlets/Template3.fvs. temp.fvs to reportlets/Template3.fvs spend time 10 ms
+[17:57:28] AWT-EventQueue-0[ZIP IO]: end ZipSyncUtils.doCache2Zip, zipPath is reportlets/Template3.fvs
+[17:57:28] AWT-EventQueue-0[FVS Template]: end fvs save: reportlets/Template3.fvs

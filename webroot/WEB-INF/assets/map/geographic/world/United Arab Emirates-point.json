@@ -1,0 +1,96 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.70514949301314,
+          23.78932476050008
+        ]
+      },
+      "properties": {
+        "name": "Abu Dhabi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.54058104876172,
+          25.403221130500043
+        ]
+      },
+      "properties": {
+        "name": "Ajman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.3627274450776,
+          24.97516536700013
+        ]
+      },
+      "properties": {
+        "name": "Dubai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.236674465087205,
+          25.43415169000008
+        ]
+      },
+      "properties": {
+        "name": "Fujairah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.98151044470929,
+          25.711844500000126
+        ]
+      },
+      "properties": {
+        "name": "Ras Al-Khaimah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.82411112026517,
+          25.13033300000012
+        ]
+      },
+      "properties": {
+        "name": "Sharjah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.70162163048825,
+          25.481252500000068
+        ]
+      },
+      "properties": {
+        "name": "Umm al-Qaywayn"
+      }
+    }
+  ]
+}

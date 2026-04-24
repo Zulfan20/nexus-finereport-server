@@ -1,0 +1,174 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.972149713072476,
+          19.083060068500117
+        ]
+      },
+      "properties": {
+        "name": "'Asir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.385557324369444,
+          20.169495099500068
+        ]
+      },
+      "properties": {
+        "name": "Al Bahah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.684837946709884,
+          30.044074900000055
+        ]
+      },
+      "properties": {
+        "name": "Al Hudud ash Shamaliyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.665317551613434,
+          30.05581870050011
+        ]
+      },
+      "properties": {
+        "name": "Al Jawf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.96599037425193,
+          25.008854900500125
+        ]
+      },
+      "properties": {
+        "name": "Al Madinah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.22747154824758,
+          26.369412799500026
+        ]
+      },
+      "properties": {
+        "name": "Al Qassim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.209943490882566,
+          23.454985100500068
+        ]
+      },
+      "properties": {
+        "name": "Ar Riyad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.89389979835625,
+          24.07516009950004
+        ]
+      },
+      "properties": {
+        "name": "Ash-Sharqīyah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.486843897405095,
+          27.225400000000093
+        ]
+      },
+      "properties": {
+        "name": "Ḥaʼil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.77419885941799,
+          17.222550500000068
+        ]
+      },
+      "properties": {
+        "name": "Jizan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.373831958616805,
+          21.12858250000008
+        ]
+      },
+      "properties": {
+        "name": "Makkah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.013521474946565,
+          18.20133510000008
+        ]
+      },
+      "properties": {
+        "name": "Najran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.80306219944494,
+          27.267435000000063
+        ]
+      },
+      "properties": {
+        "name": "Tabuk"
+      }
+    }
+  ]
+}

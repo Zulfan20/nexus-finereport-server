@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<plugin>
+    <id>com.fr.plugin.request.filter</id>
+    <name><![CDATA[request filter]]></name>
+    <active>yes</active>
+    <version>1.0</version>
+    <env-version>10.0</env-version>
+    <jartime>2018-07-31</jartime>
+    <vendor>joe</vendor>
+    <description><![CDATA[filter requests to Eng]]></description>
+    <change-notes><![CDATA[
+      [2019-08-10]Initialized.<br/>
+    ]]></change-notes>
+    <main-package>com.fr.plugin.request.filter</main-package>
+    <function-recorder class="com.fr.plugin.request.filter.FRLoginFilter"/>
+
+    <extra-decision>
+        <GlobalRequestFilterProvider class="com.fr.plugin.request.filter.FRLoginFilter"/>
+    </extra-decision>
+
+</plugin>

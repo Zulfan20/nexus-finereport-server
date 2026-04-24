@@ -1,0 +1,895 @@
+/*! Mon Dec 08 2025 10:23:48 GMT+0800 (中国标准时间) */
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-title {
+  background-color: #3685f2;
+  color: #FFFFFF;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-conponents-progress .progess-content {
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  background-color: rgba(9, 30, 64, 0.11);
+}
+.dec-upm-plguin-conponents-progress .progess-content .progess-block {
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  background: linear-gradient(270deg, #2C60DB 0%, #49BEFF 100%);
+  color: #FFFFFF;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-list-header {
+  background-color: #EEF1F6;
+  font-weight: bold;
+  color: rgba(9, 30, 64, 0.66);
+  scrollbar-gutter: stable;
+}
+.dec-upm-list-row {
+  border-bottom: 1px solid #E6E9EF;
+  background: #fff;
+}
+.dec-upm-list-row:hover {
+  background-color: #E5EFFF;
+}
+.dec-upm-status-label-active .b-font:before {
+  font-size: 16px;
+  color: #248F2E;
+}
+.dec-upm-status-label-disable .b-font:before {
+  font-size: 16px;
+  color: #F0AC3C;
+}
+.dec-upm-list-row-odd {
+  background-color: #F8F9FC;
+}
+.row-font {
+  color: inherit;
+  font-size: 14px;
+}
+.row-font.delete-row-font .b-font:before {
+  content: "\e6c4";
+}
+.row-font.disable-row-font .b-font:before {
+  content: "\e648";
+}
+.row-font.update-row-font .b-font:before {
+  content: "\e72c";
+}
+.row-font.active-row-font .b-font:before {
+  content: "\e88c";
+}
+.plugin-tooltip-title {
+  color: #FFFFFF;
+  background-color: #5285EA;
+}
+.plugin-tooltip-title .plugin-tooltip-cost {
+  color: #FFFFFF;
+  background-color: #e65251;
+}
+.dec-upm-need-update-label {
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  border-radius: 2px;
+  color: #248F2E;
+  background-color: #DDF3DF;
+}
+.dec-upm-plugin-row-bubble .bi-bubble-arrow-wrapper {
+  display: none;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-login-title {
+  font-size: 18px;
+  color: #009DE3;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-login-foot .login-foot-text {
+  font-size: 12px;
+  color: #999999;
+}
+.dec-upm-login-foot .login-link {
+  font-size: 12px;
+  color: #009DE3;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-login-body .upm-login-button {
+  background-color: #009DE3;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-login {
+  border-color: #009DE3;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-installed .upm-installed-title {
+  color: #4582ee;
+  background-color: #F5FAFF;
+  -webkit-border-top-left-radius: 4px;
+  -moz-border-radius-topleft: 4px;
+  -webkit-border-top-right-radius: 4px;
+  -moz-border-radius-topright: 4px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.dialog-error-detail-title {
+  color: rgba(9, 30, 64, 0.66);
+}
+.bi-z-index-mask {
+  position: fixed !important;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-online {
+  background-color: #fff;
+}
+.dec-upm-plguin-online .upm-online-title {
+  color: #4582ee;
+  background-color: #F5FAFF;
+  border: 1px solid #B9D3FE;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+}
+.dec-upm-plguin-online .upm-online-title .version-message {
+  font-size: 12px;
+}
+.dec-upm-plguin-online .upm-online-title .update-message {
+  font-size: 12px;
+  color: #2C60DB;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plugin-online-foot {
+  background-color: #fff;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-content-filter-button {
+  background-color: #F8F9FC;
+}
+.dec-upm-content-filter-button:hover {
+  background-color: #E5EFFF;
+  color: #2C60DB;
+}
+.dec-upm-content-filter-button.active {
+  background-color: #E5EFFF;
+  color: #2C60DB;
+  font-weight: bold;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-online-content-filter-search .search-item-title {
+  color: rgba(9, 30, 64, 0.66);
+  font-weight: bold;
+}
+.dec-online-content-filter-search .search-item {
+  background-color: #E5EFFF;
+  color: #091E40;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+}
+.dec-online-content-filter-search .search-item:hover {
+  background-color: #B9D3FE;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plugin-online-content-filter .filter-type-title {
+  color: rgba(9, 30, 64, 0.66);
+  font-weight: bold;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-conponents-plugin .bubble-combo-triangle-bottom {
+  display: none;
+}
+.dec-upm-plguin-conponents-plugin .bubble-combo-triangle-top {
+  display: none;
+}
+.dec-upm-plguin-conponents-plugin .bubble-combo-triangle-left {
+  display: none;
+}
+.dec-upm-plguin-conponents-plugin .bubble-combo-triangle-right {
+  display: none;
+}
+.dec-upm-plguin-conponents-plugin .bi-bubble-arrow-wrapper {
+  display: none;
+}
+.dec-upm-plguin-conponents-plugin.active .plugin-item {
+  border-color: #3685f2;
+}
+.dec-upm-plguin-conponents-plugin .plugin-item {
+  background-color: #F8F9FC;
+}
+.dec-upm-plguin-conponents-plugin .plugin-item:hover {
+  border-color: #3685f2;
+}
+.dec-upm-plguin-conponents-plugin .plugin-version {
+  font-size: 12px;
+}
+.dec-upm-plguin-conponents-plugin .plugin-tooltip-title {
+  color: #FFFFFF;
+  background-color: #5285EA;
+}
+.dec-upm-plguin-conponents-plugin .plugin-tooltip-title .plugin-tooltip-cost {
+  color: #FFFFFF;
+  background-color: #e65251;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-plguin-component-loginbutton {
+  background-color: #F8F9FC;
+  border-color: #F8F9FC;
+  color: #2C60DB;
+}
+.user-button {
+  color: #091E40 !important;
+}
+.user-button:hover {
+  background-color: #E5EFFF !important;
+}
+
+.background-upm-close {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-upm-loading {
+  background: url(./img/login_loading.gif) no-repeat center center;
+}
+.background-plugin-need-update {
+  background: url(./img/icon_new.png) no-repeat center center;
+}
+.background-plugin-cant-use {
+  background: url(./img/icon_cantuse.png) no-repeat center center;
+}
+.background-plugin-is-disable {
+  background: url(./img/icon_disable.png) no-repeat center center;
+}
+.background-plugin-is-disable-new {
+  background: url(./img/icon_disable-new.png) no-repeat center center;
+}
+.background-plugin-selected {
+  background: url(./img/icon_marked.png) no-repeat center center;
+}
+.background-plugin-installed {
+  background: url(./img/tag_installed.png) no-repeat center center;
+}
+.background-shop-title-close {
+  background: url(./img/icon_close40x40_normal.png) no-repeat center center;
+}
+.background-dialog-confirm {
+  background: url(./img/warning.png) no-repeat center center;
+  background-size: contain;
+}
+.background-dialog-error-detail {
+  background: url(./img/error_detail.png) no-repeat center center;
+  background-size: contain;
+}
+.background-close-button {
+  background: url(./img/icon_close9x9_normal.png) no-repeat center center;
+}
+.background-close-button:hover {
+  background: url(./img/icon_close9x9_hover.png) no-repeat center center;
+}
+.dec-upm-top-bar {
+  background-color: #F8F9FC;
+}
+.upm-search-editor {
+  border-color: transparent transparent #e8eaed transparent;
+}
+.upm-search-editor:hover {
+  border-color: transparent transparent #2C60DB transparent;
+}
+.upm-search-editor:focus-within {
+  border-color: transparent transparent #2C60DB transparent;
+}
+
